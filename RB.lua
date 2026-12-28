@@ -1,1 +1,7761 @@
-return(function(...)local M={"*8nRJ8tQ=";"*HPFGptw=";"*MRIoWl3WQPXEPrWDI76=";"*zdKhFLuP","*y4JwZ3oliz==";"*h2xW5u0nbecPvidXdz==","*5zWgoz==";"z`fVU#k0Sl4","z6aPIs","z;ZB\'s";"zC]+YeEJA+R#h";"*qjklRj==";"zj\\&2MF);3l32/Zb9=1QN","zPiZj-CoT4e";"zY/d]\\V,p","zab66RXh\'\\";"zM+_5Sr]]<ieh%j>1E3XmjK,]N(9$Zcc!l7l\"lS_";"zUKOQT","*zLUjXM==","*ehhkYPNFTj==","zL#C:]7Mu";"*0NDWNz==";"z>`/?2","z$-M8UQR1cPA[65SgA";"zf3aQ(+pq";"*sAhWJdJ++hp0Cz==";"zcTl3KB1fg+\\:Y","zT*]]mR\'_is>]";"z]m8a";"z6?2*+?Ga";"*8U2d7Lm28j==","*mL7y","*TBkABLZvAZftSdhZWz==";"zQ%OCQEBW";"*VT2RsvdfYOzGst3oScTp","z@saKaU@";"*tzmT";"*1yp8J9XRBsDuipn9dA6NBTDgzKI6KnLeaWmJT+bkdXKMR7oqjVqyO54LHBC=";"*qO82","*rVW73fAzKw+8hVt=";"z\\E\"<_i3X\'";"*r2ZWqTxr";"zY._TY?(";"z8hLo3F%?5D`ZGl^X\"ua&nQa(";"*JVxVQz==";"z1Q[F?uu(+H[=^7\'AS2@RS\"CDORN4PiEh/HF%-#bV";"*HflX7KZLIkYzJduFTgk=";"z8o?1>qMb:X\'SP\\kTW6CK";"*HWRWqvqS7F5Tqz==";"*QkywhUNI";"zRnKSUBNk@!RM(I";"*zncb","*s9+vm2+4a88acYx5","zoU\\i8","*ziahUqcGJ1Sa";"z)W>\\+ur6->+<7?EDZ","z*=^KV\'_V\"#HH[qV`*7E\"QW?\'!3U>Z[h?YLP2)h/bm=i:","*nypDT7HkSwX=","*njpG3bX=","*krhkrs4Cbt==";"ztG83=kiC\'","*GsRjl18m";"*6yQajGjQf7on","*dlCX/z==","*FUobwoX=","z7!*Fjl9";"zC3CI>\'+e";"z4Q.E`fpP[4t5,;R","*2eSbnW5X93/zW64f1/m9OBn2Usc5x0z=";"*moI8Pt==";"*CM==";"z<:T%U*Kd@","z`rkC";"z:,mJ[hZ","z+6b>\"C1tr^2W,Jem+`UkJ8=;`!ksE0C4oKSt>G^2WfQ\'I&!pYJ48U%F)ff5\"r*2lXBHND7","*pBQ6WJvbxz==";"*4mOuFiUm9Dw=","*Od76","zR/FD";"zu>>>&oja","z6Oi1S";"z]M73)?d_#MPO\\B\'\'a\\+!-8ZbbU@";"z^:V<5\"KA,L";"zB>k8PO@(]b","z*c";"*yaftht==";"z&It$.A3ku";"z;.tp","*9SvEIhz=","zV/=8*Y9Qr,","*D0WIJv3=";"*Q4Wd","*n2J6","z]a(No,&Yl@cr","*QVDCqo6=";"zS#(=(#\"3";"zQ5.5?eWF4";"z;7efre(r","z7_^:DJOOp\\@E8NQkY0\"8JsJKahg\'eUaV\'>5.Q*\\`)]0]!qTMi<Lp`m)+f=IDZ:qZ9@<\\","*W5gI","*lBcXanlNbM==","zg@=ngSDh4hYkTdN6K`";"*q1C4S2Dm";"z-fJ^";"z@(;17>*cFAu/T","z!mkf`0N2";"*aT9gXj==";"*0e5KzSowExm9","*QWfw";"*b9PK2H/Rij==","zkC>>[.&ra9AqK5(ibZp","*toYV","z_*,FW%a","z\"X3S#r@","z9Lfk/O:UmLZDR3cW.nc";"zZh\'Je\\_8mT","z\"Z+Drhi";"*eFE9bFlC";"z6q4edQ[Y","z&ScNX`n7g","zd!:s1lD";"zl;LAC^cs17U3i_7+I)iK[hJ!de./";"*aC2/XGlgo6Q=","*LM==";"*jQSVAWRYLz==","z%2o>U54*rBhO?1Kd*l_53hQ?:BmNDZ<!/ao%rkCM-TSaMZ1";"*FNI/xXC=","z2&bACXN4","zXe/J:";"*3jFSNvQ0/M==","z\',C","z?s:LZ/!oS6";"*ZXmHCmxEnUZ0","*eLjbxvp6ynxgEt==","*51wPKfvmvtKx2UXrSM==";"znIK(+]+8<";"zho>J;`48VDuK7SGXn)";"z2NQ\\6","zEO^%L)t]g","z%fl$LE=","*tiIG/MX8az==";"zeah";"*hZR4QA5D","*g1noFijmyJDCvsj=";"*uelxkEMm+KcIe0CzeGv/G9o5","*IE1Dcrb=","zS\'Ghj";"zrZ,`oNIY";"z+]3H%pDE","z*;L[t(-JK)=@E@ohXV>:$A","*6/32vMN+cM==","*z8dDKj==";"zAR!XnPK","*2MbdNap5asYIYQ3=","z0@d<Deu[RVAeO>";"zJSX!kHgk6";"*i7wHqz==","z$;jrV-OD2bV?","zlH0W.Me#4$=(%\"D^u.]#^f3D%%8PX(WpkSJ";"*OTJUnyE+Lt==","ziiLF?$EVp%REN","zEc.!";"z0#","*dKQ+zkmBU3OEQans","zS%k[t","zCt1_K`\'XGm";"z*rr]kcr";"z]u>)&@HHKCi:En";"*bLG5a+4LaDk=","zbCl%]E=","*VUtucmZr","*5K6Fsoa0c26TXTjGYu/Is381e30ehaUX7bwfhM==","*aL9jpGyh6Dm4EPVcoj==","*1mK73tsl","zMitd,^>Rl[5rb)>deP:9","z_CIU\'\"D";"z%,#k2loJbNc9","zM5q@H`Ac1","z$30dI";"z_1lJW(E0","*m8Be+t==";"za(DP&5V";"*Hz==";"*WyY4OTGWTbw=","z).d&%]WI]";"z(\\d$aOesf","*tehUMz8wqM==","zB)>P(1^+&";"zc$Ap2";"zP;n%#NO";"zccs[HnPuG";"*WxLnkT9qgii=";"z)PEX","z7&D)OWO";"*zzkH+DK4d0RNDI2m","*bZpw6qJNKz==","*LwsSWfi/hBB9S5B41aiLbsJtLZ17aLTX/e+I","z\'L4:t_CJ\'4mi";"z0rfBJ?(","*3Uy1GPvkLfZB";"z^8W(T9\\4","*eLG9CGd1B+Eucz==";"zVpMG1\\>=\"U?(","*YcqRGXi=","*iJdt4QJAchEV","z.qiP","zpK\\9\"TV21^WuB`\"21","z.9r(.@>,VOCGl","z?399hT3CO`VghIAAi6<","zC\";8Zt`lp4pbY9","*wxE/AgX=","*Q6M3";"z,F>(nqT&m\"e!)g","*1vq6hkw=","*VvLtJrxRwiX=","z\"$Q=4$mjT`Zebk";"z/DmG";"*fGJrH8EVKz==","z[/r=si<o6F","zTRYc#<#8j;HK","z>*Lo";"*fIu0L3rb";"zNRPLLqCF)IVP22";"*nge6baiy","*/gSeMZheDiQ=","*aGjNBM==";"z.6!pi3+l[r>8P2`!niJg<Sr;e%\"=.","*GpEeIqxSeyz+UhiYlLNAdC5v1ZoOpVCeCbgocaaG/sI3mEpi31em","zL6*]blq\'","zZ1;+j\'_!l7X(k`";"*7mKm";"z!U@D)$bS+";"*Kq/Acq68gtGwLj==";"*sIX0Diz=","*cciv2kCi4Ci=";"z.Mg5d<EtVTFO4";"*hYJG/sC=";"z:S!m@Y(";"*i1UXlFT=","zD`p\"OYB&dU";"*anqIwKjFcM==","zalu\\A\"9","zYirBN.M";"*9P3C";"*3tcmOiI92Cnjmj==";"*31Wdqz==","zSB(6X,D\"4cACRO]uBNS5Bd@h4_\')!0d^W7$","z=lk\"UUTF&L%1^jl#IW6+pf&/2UFU8f4IOaRN)KP25O";"*KeoHSIG9hebt06rv","z%4SH+Xt","zo_Z`","znrulU<_V";"zbTOLugEDa]8YUr.bT","*WSYkCXgK2eitUM4=","*74sSwd5JtNwDBr9r";"zV\'*[T";"zTcs!?","zcuONl\'*UtILe*5#";"*cM==";"*iT/70j==";"z*_j[N#^";"*jaAvwYqaULbL9t==","zfl,mIm(ach0&3-B\"tlD:","*3+X=";"zpju]abkB7\"C6r,5-M+";"zq/3F*49U[mfY!^#aY","zc=pL9","*Lncd5czo";"z*Zu:p";"zS.JG>+`YHH","*q2+6E+ithVsbBn7d7z==","zFGP#PmZ";"*la4ykWKrSPj=";"*i5xNCCi=";"zC@N5j*fWTulP.8I","*AloLG1KGgt==","*xoM3cGoqlxpk/j==";"zD/Rr+Ea9=a#h";"zmAFjHG,BeN","*TQLCJYRK1oz=";"*0d6B5CtrBj==","zno,fY8ZWs";"z.PM*e","*1hx14joCWfj=";"zpH0IEYnGf","zX8cTieC(1","zgE^391RsqB874SC%=>%";"z);N]P3#;3,","*SBmOuLvKPIC=";"z8#-5,-G6QDMnK?";"*Y865RtaZmj==","zk`>_&7!fEf?>`";"z<YU&>T+F1";"z4:UB,]mC(12K","z2X_Rd,\'APdZeo","*+ZZ3Yz==","*iA5KpXtJCCX=";"zW9?0VgA","z&bn/\\(kUiE4Kl[*#)h_T)sV^_CCHOC7AH_aWP*CKdpE2;)K#b:ntgs:VUj(.LXP!$N5;J57E.OUUmLPBaS*Z","zu?\"OJ","*wfHRdj==","z1/_R.7A?","*I2nV1t==","*fBLda7TY","*H7NYVPIo","*hSoKQz==","z2&Xg4A`O";"zES\"Q,Nk<Q0","*9gYedmdGZt==";"*5dYwKjQ=";"*NaRAiX3=","zt.@Z;","*IK72ghufBUru";"*9I2k9j==";"zl;Ybs","*bkT+2ANns5/UHZJJRj==","z_A","*yk08rRWXghnG9WjfW1cAXz==";"*2WyFhz==","*jm5qA+jlDUNCW0VTo9h=";"z>-ugk1W:_((N]D6*I=gFUKrAMG!","zJ97B`";"zX+jJj","zN<.BGFm","*xM+5";"*w+WrXNM8jlF6E6sbvCaTaAC=","z44d>a(T.+t+bX","*1z==";"*UGTLfKz=";"*NUK8rKdJ";"ziA*h/++\'","*ywEaB2ut","z-1rsKB^Y\\Pd>";"*GuulYM==";"zg7`l3Ym_*";"*nWvR";"*ZZLS";"z&s_ZXYY?","z7\\Jh51)=+`@QKM>V?";"*YalH";"zL(ln$\"A85U\'uR\\l!^";"zQ%-KEQMB";"*4KJrWGLsJPCQZozV","zdrSk<Wj-?.ha#$H[<","*REsj/cNR0j==","*AKzRzt==","*rR4=";"zTcVPEaJN&,cPmdD;ba(c","zdEB","*0EqsZTHPL0L8qIQ=";"*WCb5jZt=","*st==","*fJhR6j==","*Cv0A";"*u3iXx3HY","zgjZ8(RMiqdSU*>";"*ZIix";"*1POJjyz=","*+CGI","*4Oae","*xqF6/Kj=","zDc>9N&M";"z4rQZ";"*SqaOjwzu7xaB","z`\\a%";"z.a6ItJeReue^Kb-=@";"*A2sYpZUhsrymtHhssblyIz==";"*goF4dt==","zlC.U";"zpZq=fAt]","zBa";"*YcRUfz==";"zRsFLu";"z8h%$=!G5m8`g-X2DF:Vlt]";"*Ow7bW4U89GeiYv+r2hEefZfUAt8OeoHidwbQ7hrSJkLRfanEDbCEz/89YsK4Ypp2a2hPfNifNcT=","z!_?+[f;e\">_\"]jjNOJp7","*8M==","*2uJWpuqUuj==","z;$HPgr$.@=UL/#","*G12oLUHimZ8dA84=","*VE0j";"*8NPKGt==","zp[,!-E=","zb,?XFiH`G`","zu\"<BB","*kCjDh/TsTj==","z\'a1e.0=c@+0Pc3_2aD%SkJ^6+&?7+-;r2M*\'3kfKesP","zEjdg\\";"*Eawls+P35M==";"z;pn\'M\"9";"zHO%N1?nI#ABc$:S","zj^(\\(,Y2*k","zMdD9cp+Tt@Pk","z\">EWM;cYJCbJ5U;e_[DKSmMsc,#Xj,lnaEj1*g]","*mMc/TgQa","*dSnow9Wx8Wt=","z#%4rFLsXb";"zQd_ZU#cO805!keGA]","zJ#[Oa3!^fR!_(";"z[-L8g","*KdUE","z&[BB";"*C7J8jgIqpzvM3ySpCanhUqd0";"z-`N>6";"zoJRH--U","*qNEC";"z=!>HU";"zt4VI";"*EYbave/b";"*cYrY","*ij7ffdEH8z==";"zJ\'u^Wt?","*cEPXDYT=","*zbt=";"*fV0wUkWAma2Zr0KUmt==","*YlqFmuT=";"z-**K";"zPVi>>4M","z1\'GVIlpf=";"*Mw3EWuG4","*U8u2eB3QelGA","*V2rAsM==","*Wx0gzXJa";"z3`qa","*e+KtGj==";"*672jbim1SA+2W6LOpyz=";"*/qGgbt==","*2I/a0dUBpj==";"z#bIA\\","*m/iE","zJq:EnL:u*J";"z;8>IK60\"k%","zU0QR3O+T","*r8884QXfRvoMRxAsjqAF6zeUQSkFc4xg+aAcTM==";"*mPg1wB6=";"*xAJ5RS9gZbVpaoy1eentEj==";"*kqjMCAHTVU4IJHgKvnzZW8hFIh/ssfQof82pWw8/DYlNJ7hkqZGSOFh1zni=","z=j:Y_h[sd-\\WaZ4?C=\"";"z%>gZ<uA>8L","*5PxqWJ0Gi5154z==";"*3fNBoDb=","*siPlcipTGgFH";"*mjGYZM==","zDQjV#bTj]S","zAc(J0&2b7(d>";"*KNoXs5rPQ2i=","zNGEZrT@&","z:q-kr2K";"*8IWaojQ=";"*Mt2XCjS85FT=","*djDhZ1CN7Vz=";"*we/N4K6ZGW0wuDO+KyQsSoQC7B4=","zBRJV*eOb0>";"zMac*N";"zGMsZ1Y[F","*HPvNV7jvRz==","*dINt6cGoY1Q=";"*7jGe";"z!$Fh(h\"6";"*ODqMt+27BNTXgTz=";"z:ooT%)\'s","z`plh3?0W";"*Zt==","*fUcD+qAURM==","*copMwQ7Hj/b=";"*LvkwN2ZmZDFN","z9WH/)=i","*1/UnKBI+qM==","*ibFJUw/Z96adsj2hnsYAZaX=";"zqe]K";"*Zpp+","*J1NGipq3Yw3=","*T7lmfC6nSz==";"z]nfBi8L\'K$","zOTdXZj]`\"p";"*7OJcVhOb9a8CPMZLMt==","z;nCt%";"*6zeY/KdXXhi=","ze0tr";"ze9edW9`WW4";"*tyjcVH6PgM==";"zF-\\uVYmN#";"*s+CqFVM6","zHARPO#FkgS]U","zr`/[IuNK","zk.!i1S!0","z38=,W";"*XPBupR56PZQzUDt1";"z8BjkXGNU","*bmbsUM==","*q+IFvai=";"zNdV%fR7";"z++_Higs[","*/AqoveG14U6S";"*jzSCVyC5QA6=","*vTIH4t==","*sY40Pz==";"*zAw8t+xm";"*lM==";"zfPUn\'*+m<\"J[;A","z<>\'2b";"z8H.f7)YoS[&LZ%Zm@";"zJOGuJ","*ixar";"z9jH\'`QLa_G`&","zW)$2%RoW";"*qDm2UhabMsj=";"*GzsR";"*rt2gXHwxonDifO8JQSDHLt==";"*nlN7Bt==";"*YjhXr+uwlS6=";"zs^]_";"*l0gnkO4=","*ljES";"zDI]TRBjb\\3ri","z>Ubi8bHTNE";"z$kZ2#\'L8=3","zcFZ*j__[","*BB636/z=";"*AAUs","*fsdR";"zgej$FF3%4@9g`DU,knZY*:lO4.s?6)","zL1jXi";"zWMb-hQl?H","z2uh@HQ4FW)X?<%^";"zo_%4&_K@>Y_V";"zj=\"`]ohLcL","*BwmkcT3=","z#Q;h%.TQ","*XoS3U2jm+c3=","z]XgJJUl7","z1?Yf/WO","*8jr+kz==","zAfIqg^r!]R";"zU/3";"z=M5tP0r_>j";"*RT5hK6pADj==","zLEZp4t)plYn5pqJ.bE%.$\"\'4ou68","z)20k","*0KlJcc3xBijUOtv+klk=","zb@Qfh:q\"W]!r(G\"X*SI^?SNPm?()k";"zmfjrWWc>_c";"*m+u/nj2+lCX=","zJ?mjb.5qEt<lZrU$4G5!","*0rej1iTc","*K6ntkU65+dseDtkdrt==","zAmO(,AWsd-n%bT","zBQj?-\'-hmh","*DxOywCumFt==","*ATbAZ3vShcCs8z==","zNB?7V8\'bl";"z$<hlP8h6^";"zU#TAt47S","z^p<,@\\[\\","zOR;h&DZ";"zhjuBF";"*dCxzkyJ2IRDi4a5HqkZ/2OjQHXZG";"*BGb96M==";"zM&Qqo((";"z7hVA\'","zDtsTA6Pj$74[d?SHK","z3,=bHG,J^2gj,\'&33Yf\'1dpnA$b9";"z>]^da^@","zlB$0AER(d";"zlI2EE";"*43xVTJb=","z$@Mjn","*xqHJod1yLc/aeyzzV5toI2T=","*xSoVCOk=","z3J49uHk";"*ZQQM";"z5BQV9YjEl";"*Hl7G7z==";"*COxO20M=";"*Yv8H6Rk1Sj==","z=a;i+","*LmD6";"zT_VH\\O5J","z\"U=b)63M","z[-HK<","*PUep1q+1hQk=","*JixBbjeq3M==";"zl]D:^","*4bwHCFi=","zOL>elu%0bi";"*SouyTz==","zUg0:+98%";"*TO4TT36=";"*n4E1fGDE7j==";"*Nj1oFz==","zE?X=&:@","*d9GsEt==";"zRZ>gu$-fMOfL*>/;/G";"zW_(N","*PZ9gBV4=","ze(KkHE:8t","*TcJrG7ry";"*diEUcyhk2Wee","*Meb3U18TzJB/7XT=","*nvL6VfXNYD3=";"zR0&)GmRq%","zO]d/\'","*QvRnxqBVoWzCmysTB6hwd322FFM=","zEGSPQTX/";"*yZfIVJg4sXSujPMKwEkgnuN+blf3E/Kut7cLQNMyTCM=";"zLXU";"zu=)=GJ=";"*i3FDCUXv";"z>(;H0L4i","z!5l7dA]";"*kIjx";"*PzmNFx3QNCqsXBiQtM==","zBV@4L*@GoO","z98WFS";"zcp^?+";"*8Y9hHORfn4CpVpP7";"zp(2KIA3Z","zraC!2`&";"*fq48Slk=";"*tm4h","zq8a69XVSMG;s>uB7e(F\\gadW4GD\"O";"z;mKCeDL";"zlf+tk_s*S6W&pggRa82m";"*Txl6","*kdvJUdw=","*P7mzZIT=","ze[9","zcD&]N?J>QS\"MXD","zS\'U$Phf-$NuNj85*c","z^AFc\'L;cp+";"zWl4CS+2a8&\\Y4,g";"zXs?<<i0S";"*zSzV","*hlZ7iDem1pT=","*6qxjsWDq";"zL/U","*UnTdxM==","z<:.8)J=";"ze0k,[#WjP";"z7VKM<3\\qR","zpb`","*PqM3gbF/gt==","*BxBk","*YJJrhyhDwqUKbg7esih=";"z0X7c4T9";"zoAF$Y>A1","z[Gt911FC2";"*4goxUt==";"*oitBDVxMbPGjlnLqaM==";"*Wr8wP1i=","*ynmr","*VBLHQz==","zUe\'sD/q-RX<F<6fs>ASWUqn$CZNskFQ:?)m<2:RE","*Idpybt==";"*1TfCsbs5KdaK+ci5uM==","*0ccjfOTi","z\"bgorRX$,","z^,G\\(\\<","*gHoUgfQUxDQywCmG92Indj==";"*I1dWcg8ZkvlaI0Yr8S0bI4aaLxSM/t==";"z]rpUKO^iJ&PC3lk:Fd!","*bvSQSNOUS89Doh9Mw5wW","zFmR&Z[A","*r69JBQtoUN+FIRM+eqsIx/GV4HsUFRIPQsKAWYCz";"*NgAWVR+Xs8vastuc1nt=";"zf^)i";"*lOqZ1ghC7M==";"*3+pHXjT=","*UAnL8MtJQyu2trM=","*KGCrHBq76t==";"zHN=#";"*QDXdZvwApq8chTUKoQT=","*zsW3Zh4=";"*2psKpFLX";"*PvaV04i7Ojw67BL0+7yPT0CDqa4c","*xF/f6cLY";"zR7","z82(a9+7";"*kAVL0t==";"zG=HC&_\"ndN\\A";"zE=","z`a5X","*6WBE";"*jg4=";"z@>r9\\\'\"S;Z\'hCEFfcmtA(C","zRNi","*cDLL3t==","*4A7X+rwavNaJrkj=","*rps1";"zE6a\"_VSc_Y","zoshr&R`1&","z`!*+","*Rd9Un8YHMQVojt==","*OjiHr9iAVz==","*hj==";"ztU)5?oF`";"zo/\\Q&7]";"*7sQydLVb","*mJ3ELIoq9iGb7dLysUwAqXw=","z.Zl\",i(","z/rGtiU@";"z?b8","z18U@b2X(";"z-31b]3.K","zYT1;/k[2","zO7-=lWa8","*HbDeZzh=";"zfDS\"EU@\")T","*wJNZggwRgj==","*KuoWQFC=","*wRX+dTmYsNN7HL8u","*Wi/lGbxe";"z@[r4H8q";"zmhkAC(p3=M","z(G*C)#^Ca]`nBV8S3";"z$RJs=a(","zEH!pX","*d7b3","*2pkpJL1y","z?/=n*o6";"z1Q_q]P%W(I.&_.u;A2Y","zX<h:r6E0,?";"*5zKAqJrM2v+e","z`0Bgt6p>](oYQ","z>q?EptDN)";"zXUD[\"","zC1jVgT4Pgo";"*WV9Kgq+eT6xb";"zddjo8?p@acH_N\\p,t";"zh7sGN","*0h59dLi1","zclP?`pF,G1";"zg@\'SUF1";"*VA9+";"*o+BDtbUmEj==","zn2aP]","*DmWormk5Z+MdSt==","z`rP","zb0/VF\'fH","zs!dfQN\'/Sn";"zEUVGlkm&Zj_G2A,Ba","zFE4\"","*qsUXAx1n";"z9%(";"z)\"2/ZY^6UJ_C>a";"*MjOyEsXwdbGNJodmyXznradtSXRKtXKuelD+0bMHYgzRdRwM8T7w89s8M/xl7bgv79dZ456NyM==","zeADPlU@";"*iviVYXX=";"*UiIFIt==";"z=h]4m","z!fuB";"zp*3XfTVSs]3goFEJh","*ZMD605G9XM==";"*zROFVt==";"z)%l#35f-#gPU";"*M5FA5GH6Mz==";"z3F,#iDP+";"zSGdq8)]f7","zkiZQ1e`;:";"*MCKbFfBXe0fVgz==";"*ezg8NOc8","*DMXrEt==","*ZBzq","zL_d.$","z,bQf%rPIE\\a6R";"*8eRgKVk=";"zl+<BlL%sKWlOl3!","*RmUIzHBYF7V0","*GUjS5KGJa47rUGtmkM==","z^m8=56?","zjeFpM","z-IK`\"UZ","*f+ojPt==";"*j32/","*TWk=";"zrGg!((FDXB","*HjqyrBTr";"*6vEJXefd","*PvBFBl9QYO3=";"*3Sed5z==","zQLDrh>?","zFj;H<j+5E";"z!EosmOp\\+JcMQF";"*HOethM==","*fvs2","zjA";"zMdtb6";"zLSOJ6LqV[3f]0@gpe=B","*qmC2","*SxV1XUa+bM==";"z=*FH";"*n0f64B4=","zt\"PtFhfMSQYF[NF";"*xMd8n2plX3vZWpUtNcf8oM==","zdb>dPq/i\"e.h";"zO%P";"*lZm6n5tsPz==";"*9MT4";"zhasC[","z4pD#70EOWM","z^qYjcbh","z1`O&$.mT","z^ke<","zO\")+1pHdD4&JPt+DHX";"z+Qg)Vp[lU","*PhK7QhNHCa4=";"*aEZ+","z(JnrY";"*vOY8HGKpit==","*mxG7YM==","z&4]IB/S:","zSH5\"C!5r";"*VM==","*Dvzl60b=","zcg(G6";"*aIta2NQGaAr2Tw9txKT=","*tnt8c0NUfCHqRw4wyHt=";"z#rIo%B6A^iNj^Ar";"*wugBDaV1zt==","zr@g>6ea";"zOCd`X]1c%";"*D4wPwrOJ","z:Nt\'ltqe","*78uCxxBj","*XNs0uVGaZzQ=";"zX]<]Frhn\\G";"z?t^\"^M.7/]B,b";"*UbOp5K50Zz0yTnT=";"*X33Vs3PLfOb=","*JcvD8yZhl83NLPIKhPWYRV+TLWBP3z==";"z:si[r&h";"*+T8bXM==";"z9T2fV;Jpi?U8OFZ;3";"z@Z%jP,3";"z*5%bRf![";"*fdwCRWQJGFh40M==";"zD@k]+","*4coglM==";"zN1J@A&M","*rgAUG2/65M==";"zPi^1G$\\m+","*xBF5m1qJJj==","z1.[";"*46pm","*AF6R2mNr4bX=";"*qU4bfyM=";"*55vgJtD5qGa97t==";"z,+,17";"zG/S$D^`H";"z-b[)r^l(","zPCL!bXE&g";"zj3F","*g2pxQ1MUg22yKE6=";"zd]PG83?","z;KQrg";"*mN9XNdFRUg3UVM==";"*d2Crex4=","zZiiJP";"z3`u!iPA8\\s+B2@\'Xt";"*EpSGlcC=";"*5OMWp7OsM7T=","*Wg1+zxKmHwJc";"ztEq";"*0IOExrB+wJJ559/Abt==","*sWXmZz==","z-iFOo.oo","*Illk/wh=","*Dxt=","*MEb1VrXHTj==","*Mob8";"zL$\'et7?","*X9NE","zkl\'.ZLi0RdR6Xn","zjHEY85V","zSHS!mf57rlBP6","*KH/b2j==","*I+RMV3gi7YuB4z==";"*VxAbgVd2","z@lCK?$4BYm";"*C9WBCt==","*iVt1/z==","*qMjp393NJIF8kzyMaM==";"*HqHGciehZrh=";"*pOgfTkD0NFSn","*eDCUg8k=","*Xzkg","z8Q*/>631","zciYXm%\"<9$MW.@kaJ,p?&HQXjB#cHK@+4)/W&o6$CuGYq6t2l`";"zastAFtGP;F";"zio.@p\"9","zuZ8WeB=X7";"*4ExyowJUJ3PvPT14";"z/Wk5u";"*TgdcHz==";"*bHYnIhz=","z$O","zDg>%Vhc*X;X3";"z\\#:CTTjG17.T","zp]2\\Uhi","*4ZzqIBjF7a6=","*p8qWuQ7sIi6qhjz=","*dz==","*2vh7XzqvwuX=";"*v6Z2lSqeIwQ=","z>^K4?U;V/.";"*7K9Fg60A+LEEQitBVqb=";"z-&C\'\\kQ","z.niWdQFBBME_OMhoq","*ITn2i6h=","z?3V_&O#S<cBi(6";"z>djbK\\<";"z;3","*DPgEl93=","z@CMn";"z_eut]W/@";"*JA1d8O87fNDWmwQ=","zA9*aR1*t!","*6mXQFQLBSj==";"zB64*DMD","z]4tbA`qW2l";"z>WAD9";"z?\\bk","zEA[i";"z7t>f?3CbrKMem/\"oq","z\'SaScGCaH7Z2CTtSbEjS>I=U`\\5M+";"z%=Thi)q";"z10VUu,_\"_$X=o";"*lJKXKVEX";"zXt9o46\"1ql";"zu&hS#`&","*h+x6kpNWPzxCf0Tu";"z+pjJCmi";"*lMfaInar49GDL8k=";"*suPk";"zo7!0$;+nAGW%\\","zRW_!:";"zYQBj\"@R,+D";"z$OKMAUCk]F","zZ5\\H0","*1Qz=";"*8MPvQZt=";"*octGoB+t","*VS5Ilwps9t==";"*JQuV","za&b%T\\A";"*l6I7Lz==";"zA5QX2Q==&C=MXhhXI<MmHb5HS>2\"","zW:Fc","zL\"++02Wl7";"z,J1MXoE=?F";"*q3FpRM==","zgt&1Mnt","zEZ.U&C9W","z2cs8B>?","zXO/[deOaB!)&Iq.cD";"zYqp:+Y*P#V";"*UmFfnRea","*cfbkeUt=","*jlOLgj==";"zh[#J";"zE^u?j9AnpR*k2R0L&!D__\"=","*3rlS4Bt=";"*2z9rB/sNQ7La";"zC?spe21","*TzeUIH27";"*DjYsn2OqaTYm092ASj==","zYr%)ULm","zp#VF","*jze19SG5jRhvdOZ7UxoKu0T=","zb,pa";"*zAZCw6h=";"*tbsMkJMpBgYRYgOj5FIRRgNcTN6CNQLzpC7V";"*dqIxkt7jNTMy2WldTYk=","zXiOF(U3B$*";"*wig7NeBfpj==","*pKcfUqQqO7YdgitV","z\\q2";"zlq!C^\\>?-i","zbJ,<O,>";"*PRxXapT1eyFmTM==";"z@lbp3\"dP.\\";"*GDj=","zJ>,gRXt+[\'!]#>:%OU.iZGOO%GbS","*48r6";"zb*4#^$%N";"zf+?j^S3","*B76TjiSZjRz=","*WUSil67LDokc3TLLxCAzO4j=";"*htUuVSg+","zN])0>","zFs.+P36p";"*+C8FKrmWwM==";"zC8`^1VsAA";"*EEhEwz==","zqD+qGkRMP","zi.SYU7f$eQ","z_0F`","z6B(BV/BoHi4o%99$JA","zk26kPc-Lu>QB$<i>#%","zE]e-Z((","*mbt2qz==","*J6JdTxzCqTky";"z&mLqLUK!b","zh*t$74FT1;+UGa";"*ZDi=";"zY98CHuNPt(jA","*wSF1oj==";"*b/uVH+39ECUqCbk=","z4)W7f";"z#(`,61bsO";"z,/8\'3>C@Y+,<][N&CG";"zru]+H","*HRLfFwQu","*wHlp","z`K!@_/:q8PO9W)";"z(;3D$Q#\'@0oij\\9(Bq4)-<uK#UWb0!1RomoGH5X8i/g(E.4hI","z?\\j4";"*F1/dKAVObOv2Sri3/+MHZr0jXz==";"*kFWPej3=";"zZTs;@uF`CWB(";"*Lh7VJz==";"*o7dwfxC=","z;$1)uQ$:Tbr8EG8f*2^dZd7n`hr%c","zh,SDA";"*jANHXNWbKVnPRBj2zRsHJ+lJWuyFuj==","*eaM58M==";"*DJT3vVeN","*v+LPF5h=";"z![W?34tW";"zeC#/V";"zbp5bk*S?8h8!";"*5oziV7c3ILJ4VyVQhM==";"*8BsJRorA";"zV_9qK";"*G3mrha8ncj==";"z6])2l/3";"*axTfnx6=","*qQhm5W3=";"*KJx4uF4K","*WsUbzVCzEgVOIzlP35ptMi+jGM==","zHUfBYQ81]U`%2QsiT[l";"ziQKgPo6";"*ziQZJt==","zhJPn\'soGU","zjR0kS;Kd";"zo+u\"4]DBU";"z\\u)RN";"*+EiLat==","*qm3OtwTABRbqwTDQqRX=";"*9hfmpqh=","*IuIYfgLnWj==";"zaPDM";"*IFpLoi6V";"*GAyKfM==","z(spal";"zbZJi=SkhDX-W7NC\\O";"z>KQV","zSI*tS6p";"z2KZV>XPlL";"z<p`::6R?djpe3,";"z7g/C","zR4(/@VX`","z=BGu\'T_or";"zHXkZS7hj!<F#RtP";"z82)GHWq]Pj51G\'.";"zT[iQm<<H[0t&:f\\";"zoQhAC(@h","zjT*K9";"zj>$:GA%8+";"znpIs:pR1(MDZ";"z&iI-","*PFDuydC=";"z0Ka[p$VH","*kLzEv5OPKM==","z\'YAk35IK!-[sgM/";"*YAuPjnFKbE5wNt==","z)fZrP";"*Y5Mjg/oYQWr8LbievfV0eYjHDxmnXVjyx6KIt59MwmnpX9yVIr4p/lFlnz==","zpa_jdb?WlM";"*lbQkvS6H/Cz=";"*X98cZFfIAM0J6M==","*+dzIoOUq";"*1OvY/5seytIkS9GV","*i5QB00M5gIz=";"*ttBL34Edr5gaUp+u","*FGj5pc8rX8ZGoj==","*SFa63CUJZ7P+gDFxDdBaiz==";"*YXHF","*3FAbCssuaz==";"z:W#<US*4c";"*eHvSm0jOLWQQryii","zC\'522";"*tczK4z==";"zEt+p1p/APINLu7baa";"z;k>>pR/>^_pb\'TU";"zHYb)1XaE9t);E";"z3qD`h#E.lR";"z@RX>fAl`";"zG:*fml5RBd";"*qqeQxt==";"*4JrxSVbTbwtn";"zmOM6rnb7,&JN-@@T+eGC","zPS$)&<^4]\'_V","z!=","*vYDslao6G8ml";"z0ZR^o^-g_(@(","*yqgIhjeRon9V";"z.U,#FkD","zbq0j","z\'hlWd","zV8WZ","zHL91dUi","*z6bebHyCpsD7dj==","zTK6.","z/8Y>dgOaDNV\"I\"","*tKSloHAfzM==";"*lHuY0K7erf4oGShdke7hX4G5mXaIy66=";"zuE6^","*5NvX5t==";"zF\\4;@LU","*rKINxuGkg8ABDE9EhtGUgFVk","*U9Q5VlQ=";"zT9E^r\\HiqC<B_G5NV","z3j+B5Y(";"*MgD+";"zk>e0!?58Y4","*XsXbDD68Kj==";"*KAPsRv0ZE1fq","*vsvSQ5XENFsWPjvs";"*GRfJTJCHefN7dyidHt==","*agT66j==";"zC*R/";"*TIeHwdwpatYHIj==","zb\"P%L1,OKkBHppK;S8";"z;:GuO&83LE";"*76WYfshLxj==","z8UhJOTU\"";"*G/bOut==","zJAsQ","*486TBE3=","zAd\"T1SAP0<iVUX$>^R","*fj3lyTl8nwrr";"*JvaXjt==";"zseYQh";"z$nA<\'`YV","*pjVIBPsn","*Ot==","zHOY-fl)n?1";"z;sKu].T!u>Ri4tW_R$%C_Km";"z*ZML";"zaeW)I[Q7V<","zE6(nR#4!+","*S36uFt==","*Jbuw";"zj.;2%-0eT";"*4EDbL7+CL1C=";"zb)^Pu(NM:N8q","z,SgSdh$+iR0kC","*CDu/lz+51Sqa";"zklRt\\m\'iJ";"*qgtN7o+CKM==","*DEUfaYiqEcWNI2i=","*FUgO73YPnZw=","*Z3QNHSJsqOLO9xshcxLaYHWmekJcHrw=";"z/li&]8EE93EM","zio!B`Yfj4U","z^&S%&Di","zR:jq0V?";"z=8Qe&YF","zFcG4mAub`+4-G","zFb*N\"trd4%!Q&Ah";"zol<&5";"*eGhLtQ86iZvVH2NB","*pOpVBozJ1t==","*waBALkiCCz4=","*1x3NgDWLh03N","zf*LBNE<4R0Lr0)HRj;,_","*zH3ipM==","z.*hup#Q:Rd%$F";"z)FRrF4H%","*8mK9cM==";"*V3LIiGUk","*88OeY6ds","*7S6UB3P/3j8lJ1AbrDXpYWPqcfh86obmeYalft==","zVcXB","*D7xlJ+zh3M==";"zQba7.+K]..h()";"z/QAf/h8F77","*oUFlfuyLqVO3","zG%0j";"*m+AFXam9oM==";"*i1nOhP6=","*qAiyQt==","zV\'@uT4T";"zF(%_cR6`4\"","*THAlsxJnCSdMHADBFVzlBagzIcHB+cDyIy2hUGDu/6wRU308TS4gfppMelCtZf4rQXKixt==","z%Wp`";"z5=\'a";"z6aT<7k_tA8";"zr6#^","z_X\"(i(<]ICfGjn1S`D1W.HB6$%PSM5Y\"EEAX\"W&<?C$!L4rE`cj1)";"*Jzv7rj==";"*rkRDxj2gbz==","*J6oyEMbVjE6=";"zM4FD\"7n8=","za!8/6k%d)R";"*iEuI";"*zhWTcdDoAwqg";"*HSaAkQG2nC/A1t==";"*IPDq1dZLfmhP9LsKKz2J","z^lrJTZl$\"]","*g3z=","*iIy3d/t=";"zn9b";"*iWBhxz==";"*1ld1//rR","*UuHj5R3IHj==";"*+PV1VuXHSM==";"z4JbN]^W%";"*EyXSI8rcBb0iueX=","*MHlnzC6=";"z;l>Ns[A","z&)\'T6orE";"zHBWn)8R@kAj.?o4Y[MHhShWs99t\"=q";"zF,ED7!\'+","*RUPeGA4=","zb$H#";"*Bv9M";"*rDVkcl23Wj==","zQN#RKu&Ls","*rNo3uz==","z:?2T/\'.?qZ`O:0MPXU)f[(iE#Ck";"*gN+KX3vIM4Cqb58+";"z37S:\\)/PEM.NNrK","*lN25tohwcj3+OYj=";"*moiGEXeWEdvXCVJaeC1PWfKPaJgI/y+wlEfLreePPvE+nSQu2dCv14v/yZmd+xvPuz==","*9nTNl88MI7dndis+";"zS%c_q\'[6.";"zB$6tebM";"zt]C#)BY","*IsZzXzgA/rsHNlw=";"zLVs<jDn3","zo>qjCXt";"*XYAE";"*rWv3Izb=","zfQ.6";"*ru/CdYb=";"z^9:Eg=i","*Mp7R";"z4=dK<WA","*Jg5L","zZKpn4","z4;XjZdEtK";"*QLS28CVnGz==";"z\\&2(IMr","*7jalnMIhKCLyVdRVJKhuV5T=","*e3AFCLi=","*NkWY2IfEhz==";"*Hi+6vak=","*t5aHXj==";"*qCgn5tIZHu6=";"z^,<FP(do7";"*eM==","*wsUr";"*uWL12vGEUvQjZxKk";"z$L\'<OQ$r";"*Io/yAj==","*jSkwQ7nqVoLvlt==";"*lzSt";"z\"YVJ/n0<A","*zSMG8rQtCt==","*WPdndEG3wj==","*g9b0wVwXeM==","zViQV";"*RS9RPHe1kLagaE5Z";"z&=s8","z:#ZWs","*HPYjH77uq06MJj==";"*Iw2e7Qi=";"*v6OpyDyLUwQLXynUx3fElPw=";"*5ta0","z7R\\X","*l2wSdSqJ99Q+Y8Z8VQX=","z?]f&$","*ZabX5st=","zcqk33H1";"*WkKyvLb=","zCp$^>B7%s(";"z;2D5\'$<";"*UuM=","zTWo7S[Xmd]?6`N^";"*6BA+fyZAqFVWTRjcVe3Z6c7RFBWBNfEPZY4t";"*KJjF0M==";"*ULrkNYcxMM==","*Atoe0VM=";"zX\"Nc1","zQV^B*";"zF5A$U","*cTn8itEu64+6aCDYOVqNh9fRMTQyc33=","zX\"gok+\'hhN8Mrg","zcRALuU-V7ZuA@Ak","*vS/cIGsnHUmV","zMn`<V";"*2riLP/ISRj==","*QYdJjt==","zi)1[6bXjnA95N(]R<ncY(+IJoBP#i","*eHw+KUz=";"*kUehUjcSpOugOpqzkt==","zm+4,Jlr","*y68Ix+/xLCaW";"z*PHMZpa","*9j4NniS0","*UVsNLlUmzM==","*k5hb","*q0yGl+vrXPXQJwA5Pr2zf4Sq2M==";"zYr\\)d+pms","z)2f>jN%=,lpWUkd;\\fd5u]cG5rkuJ=e7\"6)#m7C.R`^RD%Q2D=gW/h;&pb^0?>2fm?hpJs";"zQ_\"l@VMjq";"*IpaNGpxHNkhehwBWiBe+","*W44DbgTQdQy+EiZdunwj3/Gk";"z52d*t_72:";"zfq@L,L+qFYug7","*T6LZbot=";"*nX5v2MQ2ugKg8z1WfLLPIiM8FNWRNlIn7al5","*ri0W/ng85i4=","zWQ>8\\$A";"z5V","*3KjGlyYRpeB5Na6ECQj=";"*4JOh47G6";"*vACR7HqlgM==";"z>!K+";"*qbvx+g1E","zfdi\\N7]","zhLKZA`-6=?0Ls\"p";"*GOoRpqhZ6Gukrt==","*FNnSCg6rmz==";"*Bc8mVlHd4t==";"*uqL1dmCD5xZGLj==","*3Vy9zMM=";"*uIcyZwODkvCGKfgzxK/LDBC4xj==","*luS1iTSvPvZhqQXRZEgIQM==";"*6muNFt==","zoish:G=mf","*U+b5Ces0";"z21","zZO=@ER%jj6","z0#kipYF;Hp/3/kEUi";"*NmAuA4ZbMM==";"zi!X<FN9ZO7Fp[","zU@#coNWK=";"z*Wu)Tnt";"*Zz5L5ze/","*5RsO9tZdj/X=","*xmyK4M==","zo[`?4]RSF(","*48mjcfx/";"*BEGb8DJ65qdaey6NYGHKz8BmOPX6a9rao9bM6BqhATu1+ILLu9qWyuKeHOW+DvJK3QGgFFlv9wrmRNYy0/kT4GaH9iVup3oINVXcz375t49i/RZ7YfJVZKC5eYvRadhFtqhWa83fZnpIqFyBhrobj5hZfLjbsdPPy7FmCnPHydUZYQaUbEWzCxqCyW1yZJ7V";"z!Tc+uuHjh))3$i";"*MDAzokS4GRHey8KFynNYtj==","*MnHxiKT=","*jUf68MC=","*WVWQej==";"*59imIMC=","z[u<hh[A","*lyrC","*Rhsx";"zS&YUc8hC<68jsIHh#ks,6,\'ee\"R`mH<SgkV%#J<ej42iWfJt";"*1icik3MC+MF99uUnETSUMDq0nqePgoFj8KBWxCC5YmB7fDaqwTs0dM==","*CnYdKfaLFj==","*56CQJgIxK5HL","*0Nltjej=","zt5c";"z,c!fH#n1$D$B-(kQd)6BhZF23";"*J723/D+DFczXWW6W3z==","z3YX*Xi!-I3","z^<+H*g8aS>oXYa)OCL","zl8QRT";"z`YNu","*NuxXBLvCWPM=","*pCz=";"*QeGxkuj8";"z8fCb-WA","*jviOhftXesfLAiGl+WZMxL6hbgBn1Cw=";"*BsGm9bPRs87iit==","*t+0H2KyLhGiLrAvK";"zC&b[0_35M<9Y!";"z]5MF^Vn8=I3?";"*3zOxYkuKOz==";"*Ui5cJuGpNnm/JZcWn2MKPj==","*hpvmPlsiZj==","zr<Uu!<gq","zr<K\\P","*n27QPzZQDFzCsXBa6fi+oZtWq8O5/UrFAp3bS4bwqLSzFM==";"z#3km","z*KZ`g\'r2K]f+jX","zZ1","zgWG";"*ceVnckmXIPi=","*Fd3=";"z2>Lq";"z(^@\'@;^]qA;$-","*uYVACMi=";"*ZP74cR30","zMTlQmQJ((1Q@";"*rrKh3RDu","*e9MG3M==";"zGRDlRO\"f","z%EJ&p,Ilc","z4ROIl$_Q^i";"*LpCM9z==";"*2sd5WkvPSI03";"*52mq+M==";"zfRhk.eN\'ho","z8/h3re\',aZ7t@8";"z#IZY^LK","z@=Lk_tfV\'V";"*WLwHONLeI3Q=","zmZMA";"zU4cmFSq[*6";"z78@+j7[M$";"zZ-9Mb";"z*3RZSP+sG972";"*SzzJ7HFdvpNA";"*r7AN6cL4";"zJmCMG8hOD&]Ap97pI:C<gO";"*cwLzAz==","*cQAELM==";"*BPSDp3Wjrnk=";"zq]\\,EE=","*ellqrITwQsbL0nj=","*h40xdGabIyGyc+w0Yiva";"*MPdpenT=","z,?4%.B\\F-";"zF>13B","*6tP08z==","*SJxijezd0OxyRDw=","*Xsw=";"z+J\',B","zAG&f[2dXs";"zGVU\\jQ?Xp";"zBs^orDn!=ZQQ)C\\";"z_Ec\"";"zFtTofJRooZ\",`","zLd\'5cij9","*vxcAc/z6/z4=","*W9+I";"zPAj_Ng7_0";"*8n/hcDC=";"*mHClgM==","*uuPitRoj9M==","zpHt";"zNMGj6";"*c4u49YQ=";"zeBmfs)&2I.knYs","*ucZV017t/dheOKYFSk7+","*tEpfRUJn";"*4Y6KxYzvCq+zfj==","zDE?GE";"z`],#6o3\\d2#_F-f";"zRSPEW_O";"z\\d:5<\"euh";"ze2Db+";"*WrkJY98FkAqoTh+p6u/UCkVLknhn62dW","*3jNkrI56vAe/","*EUHeMRzpv2eliMJQsOz=";"zgMr/","zgL5o$m<Y)n","*yW3eWX8TE1fvIda32L8kw2G+E1aI","*oPUKkZuAnt==","z#^n@jO#.tI1oL`92VmDLnWKfOg0sq!Ts[sICT-+","z::c?^","*4UJn";"*ZAbzsBM=","*3V9plCdh/v3=";"*BtGQCM==","*f6gS";"z_mXt2=.jZP";"z<O1pu]0uSQ%)RlV@nHLk@l89#!e<DhsXShLdjenO","*C+0DaOdaYjmHUleo9ji=";"*Zbt4dv1YYuC=","zE=;[&64J&(g+_","*Q/w5gpQfKj==","z]d.nBY\\;J2^\'N";"z9#7u[.hAl6";"*majo";"zm\\`6cY(";"zsQ9eW?/BS*\\\\+ff<&l";"zBHu\'<kQ*";"*aRh5XElu4N06U+DkiM==","zXsF1?aAtMk","zOI8","*guzQAj==","z/mm+PfDN";"zmjSl7W8qVgnC3A","z,(ud9DCn";"*FwyOMMvX";"z$ea3@odAT?3Pen";"*y1T=";"*AinPZZIT3XK2GvhKDNdXtpU3jdmmgZKw2RqFp2/sQkNZWVj1ukITbtbTTB9ygPA3qz==";"*XPCHgjFS";"*TDk=";"*IyI6jtUa7/j/nSNa","zcL5c7\\!gLGG.[";"*+Dt=","zL0q?s";"*cWCpS53=";"*RE/69blOvPqY","*F/RgTPhdhYS/9bKKFhm4ctjW4THgZj==";"zQd?Q@B1FN";"zimdcXr/F5:]!fFlX5eZ$Gj.]T%(","*KtdT84ys6z==","z#!\'*i";"*2UL7Cz==";"z)f@@IT=\\d$Ruq,","*fh1fV0B9";"*dS0E","*xThuHji=";"z.8HT!.M","z9emA]#h";"z\'-:";"z^HNN","*Z7Q=";"z_NsYj%(","*unwtIzxb";"zHD.GQEM","*Co7hcI/eSEjMEmdj4t==","z\\#/h]","z\\esKs=Z";"zf-Me=T\\fMSa$$OVCU","z#/H+H_)q)";"*NJClrFKG/EMieTi=";"zb\"Q/Q2m","zlITa","z.tFjs^;>e","*Kgc+bM==","*mHi=","z,LSS*F/aN=","*L48tL5Ul";"*6jol5xcLchX=","*i0iHQM==";"*/iBDLz==","ziGI!*4\\J@qt+bg\\f_-]6prCZ3fQs","zj^BP";"z]pVBo[Y%doQ@";"*oSYB";"z_EXsf-k[","z(:LSYkQ";"*K7fhyNk6q0CVBt==","*ReN2xEnZej==";"*l25rz0nFpsz=","*khLSNS6=";"*y8SGzt==","*9AG5jM==","zn[T=@QZ)i\\$O","*Bu0KaV4=";"zOe<K*.T","zVbSb*2dq","*++NlInz=","*CuZ+w8N/J5C=";"z[DT-Lh1ZP!","*kpDxhYt=";"zlU$rZAYJ";"zLC>?J";"*bMPPVfTcuj==";"zt)9U)S/0";"zg3q:";"*aiVSoWX=";"z_P3(,CO2S";"zR.hL!YdNq";"*6JQ8Z4k=";"*ap0MF88+","*425OBOmf";"zf.@*]d>","zg0Z-k";"z8fp:CWWWfK%Y";"*Dt==","*HQfl1rXy";"*/1oTD6Nw","z.nDplaDq7kf;VSaBm-";"z?S`6FH=aDI","zV`1Vc]2\"6c?BYOADi","*YzwFmM==";"*pAu73M==","zhhqJ[A\";","zO6cc:","z9\'qVE","zRo1B";"*EBS4SmutIeNx","z>=N,s#90gYueG*F`eW;-j`?;V-Hc";"zP,<VH","*LD4J";"z\"1\'h+T7(+t","*ltU/YIQaPN3t","z(NR.r%d@=C_(,","z;Z*F","zni(J40\"Jo\\mhe>)*LQ","*cuvjeM==","z3oS&3Q1b4AtB9","z%_]!uX$aO0#V;gg";"*U8PNEz6eEdJ2";"*M/3ricCwu7LJObk=","*n5et";"z!.pjb2na^ti(";"*SqTzVj==";"zHcOA\'","z+a(EXGp?#","z[+5:\'";"zgZtW*Bkrg";"*5YQ1PM==","*j/nfX2Ms8+i=";"*8XL9u/w9BHS7KMj2sq+UL2H0C/Mi8QKhCddDlM==";"*kSqE8j==";"zuZo?eH?$In";"z@2)aWc/=7,plN>=@K^N";"zU\\j;N$cMP]","zFkXBTjjq&8","z4#$Pr","*MXR9dg3=","*mXX8UmXNzM==";"zD;orsA?","*LZqBYVloz4P9aGuPKJj=";"z;/!1=i&M>";"zr_e[c<g5\'1lD","z^sa^ON+n";"*+sODDf3=";"z4:\"Pt[Gs*._tutuJh";"z!;,CbZK@";"zB7V_5]q7i)Yr3LG:%","zDsK64]1","*wl1dcxNuHz==";"z\"*H";"z>%R&jGV,!";"*3Sgun44=";"*fT9Csvk=","z\\_TMn&M","zommWD4#_2";"*QV8SNMLHJspyYzPZ/MDkgdo+/rT=";"zgFU,idlq=+_UI#F";"z^M>h","*oiG1z0T=","*Jmdm","*R3vLifsMoj==","zrgu#c?T0YB","zhlhhVU0[^<","*iaPc","zhYKO9?H^X]hc<>S1OtQ(Pp*rp,S\',","z\\#SN]&mK","*+1dG3nnf","*txbu4Fw=","zOE7)>","z2`=jP@sk+";"z?\"S=YFm";"*JRoukeWP2z==";"*TOKpx9OAsq+e70zQgM==";"z^oYnn";"*t5wC","zQg(QV+-]lSY2O]86ZQocpXpo![OkU<V,p7L`8log0\\m*k01WI6>WhApP$X,VebJ3j=YK-5?uu/J","zuQDN";"zS9@Y-ea","*ET9PYt==","*k1Ash+L1T/ih8UkThL7lO7wcvz==";"*BNK4p31eiz==","*A5bc85jwJM==","*HC+6ZM==";"*3lK08CmzagUGt6Rcit==";"zkI]dupS8Q>QFaO%%1-","z@qT7h&h","*NZExzXo+RwR00XkFPeMLKXeDPeg+","*wwD1rt==","*sE/jZM==","z)\\oY9c^G.6!&3:D(G58Q0tEmePX#!h%I?B]bP\",Y<;ZtcHFH","*M9hW4oVsD7t=";"*cjPg","*QVdJjFxXWnLir5t9vt==";"zk/`>t";"z^^cP9Y<8k","*KpvVJEzVePz=","*szkdA0s1+M4=","*K3QRfLxy1j==";"*DVTG+z==","*99V2Nsba3ylH2oOL","z.R`h&(p0Id[bR(l2VL","zi\\%a1h.:[qSI=.";"zD[tRlkYset6?","*6QEjFHDKsw4=";"z`o4_&@A`i=","*ryY4TVDgfGX=","*jM3jNzi2VMOf";"z2>)6cY$>aB=a/*G0`hU","*tXQOa4h=","z`!","*fk1OHGi=";"*rldu0gjP";"z4J#","z1\"PJFMXF=]-^;";"zalGih<=";"ztc\'lF&^!P";"z;#OQ$EX!^/gO","z5<3eS=/-";"z\'^s\\","*WwAmg5C/F3k=";"z8[5Echf4t3&/rP_qqh/>CSq2*8p.)7i3/*#e!Rk,]fZ=rDgNNrdr,8i<bd","z6:=#<G!";"*7jeo+IzP/c+nFav4rt==";"zTkNPY";"*800Qct==";"*u5MAQ8OKzzYt0fsE8yCbhJQ=";"*/LpV","*NosKbj6JGj9vZ5C=","*SplHQj==";"*xoy/","z8q\"Omm@","*KhekDM==";"z,p.VS2dK7t";"*ufHmjBIkDHh=";"z.hL:!Dr_VGda#";"zmROH2E@>Vl[3C!s72";"*Jim/vOqyjDCA1M==";"*nsugmKo6wM==","zq-.@>\\tnYq+?p)$]2!O-","zb0lE_<nkcZY`KV";"*ZRPqYsQ3V7t=","*yCOhkET=";"*FJCJ";"*eMPxhN/GVDC8VXW6lj==","zL=d6l","zm!TF79+K";"z\"7PcEu(s+`Erkq^n);)b8eg4$";"*/8eKr0C=","*ldAF5kEzYk5GredrJzVvsAL3pIld";"z(-!^Q";"*eyJEY94=","zL!,`A";"*eF+GwM==";"*22/rKrdG5gOTUwDs","*+Ob2Kl3=","zl>\"[o-3u(8WA";"zqrSPK","zl2$P[","z\\tf9]","z@$e^.=G&r-;X#7;HV-nhb(0l","*ze60Cz==","zBt^";"*NC4=","zN^2[q\'P$_EUIWS";"*sHVp";"z%p->3S#";"*t6vj9MvW";"*c1rpbmcemoGkaXEjH1CBMqdx";"zYeG\'hdVRLp4M";"zl9";"*QPqAeQDa";"*KpYTD2bogj==","*W5h8/Ex6hvC=","z#&F9q%U9JGaX<XYP8PN-]B\\A9(0Um]+2Z-n","zo4JIb";"ziRj`-NONKH]Kf^B=+nuY$opKRDi";"z\'J[","*+JMFKHkl4EZUKJwIeGHNVDLauUgBlM==","zZ!;RO)&\'(#","zG@&7aFqM/<*H/q:","*T+h65Nvts/VUGHmZ8js1ByUdCMzCRj==";"ze<)Jq","z,>","z/oW^M1Z-@";"zhj\'(<=G.\":=A#op>p";"z`*+j`g19ha@d.";"zNkM\'#$WXjM","zTKoW","zH(X6W";"zfRHkL\'63\"*?F","*y6o7TkM8pM==","*CMpEkAmDwF1/Eaj=","*FmZ9Iq/nsmUsAj/7Gt==","zGeVG2l4>";"zG&","zB0.(e8n@\'&%,)F*;t";"z];J5[:q#Wg","z5t%3(\\%N.";"zV-@h:j<","zTML\"g)rr:gY)%","z79V2\';3*MDC==[*mi","zZSU\'2PK";"zp%U`b/hj&XSTCLb/Z9`mN.EqJT$b%kf4V=7";"*mujt4CdG","*XIkveEC=","*ItS6Mhpo";"*juQmaU/v";"zSDa-";"*TK9gyPtt6t==";"zh#/2\"WFrkk","*atCx";"*spkRpHr66wwk3z==";"z*PZ9k;-\"s[3mmXP*/[e,+#abDSI\\j\"(lbcUO3bO0Wmdl","*wRt=","zPJ\'?J1P3o";"zJ&!.&S<YG^p^s?5H8B4=";"zJQ+03\\Kh)$MAk\\)tmMeHOl.mt$4&","zaU.1\\Yb9gk:k7";"*9XhwCUjl";"*KS/E","zep]1\"9Q";"*VzLIGu3=","*JvI/";"*UbbHK44=","z%rH\\";"*ELnw7XM6F73=";"z16VjWo6","z-*tm";"*oY5yBY8y","z\"p,F)";"zso<P","*KTIiIYM=";"zkr/TNq?","*iBFb7zw=","z,_&dMZ/C.uAh3Sd";"z\"\"4BN","*Lo8IKj==","*fxsVgIVQxT/lLhMcOZihMnMYDUfVzqk=";"zW]a1Z?[k","z\'adh";"*oBi=","zZD05W";"zYFJ+\\Za*","*H2HeX0/auL8N";"*G+1VaWdAjf1/Q93=";"*ncuZEN8qXaI7nDPMvbUyiHF+slC2Nt==","*wB1pBWQ=";"zf\\KA;jAmK";"*NmkE/Fdy","zl_--NfCo%VWA","z2HPG]Z^T$RTn.3BE,llJbh";"*wZsJSjiR";"*WJosCnKAdfbN","zTAl:ahZ","*Zc5zT7Kk","*VGkhiwwkOww=","*85U8rOnNnkdz","z`]<XDLgFl","zD@M9%Em9E!p(";"zQ[1k3iF","z$Fe-)rPgqLM\"Wj7iYRPF`f@iN).%L@\":<=h53+a^]L)8i";"*ZZ+m";"zfRrN","*nusa3j==";"*OarzZqeE","*HN5erIt=","z`]>J;+*!ns:9\'\\Za0\'","*LBj7ot==","*lLLfFM==";"*2CMT8LV1";"*YQDPL5kc6/CvRz==","zUWej","zfuY[5]T/,","zSP!;.";"zr+\\[`=TY7-","zd>j<P","z4EHt#aXHo]`Y5JGqJ)eS1Q";"z/5S?";"*k5hy","zE3Pm7i@*&EBfujl]5Fk=\"q_Lh";"z$7qQ503";"zJA@A[b=A";"z1-L\\DbFBprVFd5jBa";"zg:KX%q3U";"z:H8fa","zc<N&\'l%.\\t";"z@H80";"*GB1l12V078+IEv6=";"*53b=","z/AR,_";"*D6Uz","z7M]W0$7])";"*QItl";"zcrOJ%<C2r";"*rLNZ8J9R";"*i+q7b6Isvr4utt==","*maeYZ6FHoz==","*eIE99cbR","*opSzJz==";"zp+1\"H/\"W","*cGw=","zf2N&A3d\\";"*htOqYyzCVj==";"*f+NFF20tBYWl07i5x3IBFM0qR7XKxb1F0viI58rF7jnYlDCrk8NSJ4tHVH/0G6e06Vzta9UAE+XO33GbHTZUIiFnHFDknmbGllkiXmRUagVhhC+QWo3tHMVacmSiS0DgqReKBizyTzXNy3294W5GQTJEJ9RuVxwquWiXf6YxK3o5RnB6nHMoNIbsMmC=";"*mi9ayVBA9nuiwM==","*/z==","zoe5]oF2LE<;nlt8^pYEM]>U";"z?\'LJ@=.2+$8VftdH+I","zHaFSH:G<>\"ri";"*MjkJsnipbM==";"zfQl3","*NgV5i8i=";"z[V8/KLr<3*";"zjFc]YYMTkQ";"*fu1UKvSc3Q4=","z2aX-A]E1","*jD2Xqj==";"z\"BWkK[`KV=","zT<UbOqNFB";"*nzL+rbi=";"zgaS,";"*YxAv4M==";"z\"r","zM\')M+Vs(S\"j\".:0M9&_K#,8u`CXq(";"zbc<6f?a-fABHklD\"ACC+$S0$:n%]DY\"8so$YJ\"P3a?Yre%5Q)K\\\'*V(:X6pL\"q4D:a(J1^-A.Q:-K";"*sMkx37X=";"*878I8R048ziAAMpjXv6=","*+l186357aksyI4NVEt==","zR6&o]","*Q5i+T4HTYRwfUoct";"*bzYh7BdVAGi=";"z?E1@`+E.";"*Ef8nrvsDDz==";"*LjXTfyZX4z==","ztQ0>3oE1d";"*mSv8F3k=","z?]V7>8p%";"zE\\l$";"*HUsCzAoP","zZTXaIbMiaJ#Ua#8GK:GM";"z2teN)JM";"*XUhxs4zjCdOo";"zLMhl\"ZFq2\"";"zr#bH","*rAgDVmseDTD2","z88o41\'sAo.aOWFJjCgU`0CBkh#%9^Qn4dojgY\'!Z^+7511<hHLP<>AH,#KeX/J","zmX=.$","*qq6oUXz=";"*ShtP","*PSOHNTYj";"z.1q","*8fxgE/vqZI0zZhlUETTecCr273t1uRGZoYp+M1GelhyeGvwo0TpiHPfyOqwKMOaL91opt9ZRm1DN5Sr7GWJUYIR/zMXHRSC=";"*ZpN7NpLg";"z<dj64X3","*Pz65","zfD/kl2@oKKBV[lSG8\\ZA]!-M?]6/:Fud8q!PHB5E6W05&","z*;(1=!()\\QpR:","*dvF/Ot==","z!H6D";"zhXSE0LtfMQDKpUDn-)aFd>5>nNZX","*uM7PuI0mcG4pYzW7cCvHeYvmSaz8dXN4ScU6mFQ=";"*HAPevkh=";"*y2eMh3DUYt==","*eryS2Rk7BD3IhWt=";"zkCOkeq;V";"*r4uZQoQ+yPDi/ERPD9trFd3a0RzbFucosgzSK7FDTikpVjr0PMB+XOaXjIZrlccwPo8fAlZtot==","*CdUONM==";"z!Q$T*E^]NG";"*JEpPFkhfPTOjuhuQ5F3=";"*yS0/nORlRYCTBEl2wZO5Dqz=","zU=Y[","*EMrBrj==","z&tk%B","zRO2ejjEQGlb4C","zq/!iE_6\"","*mOlwH7h=","*4fhsXj==";"z/ZS>pX8[B","z-+Z+4h-&/,i+1,";"z5M\\/JDL","z59u[K-cS";"zQtE$0-u\"3-","*wfRXa7p5";"*aDVytFh58Rq0";"z0H.agZU";"*zI5TiZomDM==";"z82+SH","zq)94^>37";"*PYwPhs7maM==";"zbpcU","*30C=","*8Lb=";"*YQ54gj==","*sZFS4u5M";"*3jJ2eRAD","z?H$WP9S,H,WFl","*yiWAar1f","z\'rjM\\@@5g+@\'d:(Z@2<>aSG!J<`rpc\'UcWf:Alo0H^+eIU@";"*TR1D","z.Ek@9";"*aqfubM==","*oo5Iteg3","z[X_hiY`7[K","*GYw=";"*XqC6SrG1Kz==","zp$fgi609?";"*LvzKpgVVxM==";"z\'EIB";"z\\oD!3`&";"zRtTIj,3","*Kp/31Q49wnQ=";"*D/VL4M==";"*JjBVjtNpdbG0QWj2D2HdCqo1Xq7Umz==","zo=m*KP5.D=(BP+Z.jE0-s,Y";"zom_7CVI)","ztDjpT!IaXFT@CKtGVb:9i,mB7*R\"2;@;psrHEre1`\"X1egEH(";"zjb]0gZT^0","zfYT^c";"zHlke`nYe-=cpT";"*UrDg";"*7ATz2CuSj2W0R/K/","z3t()","zPZIL","z7VmIDn#","z)!Cm?<4sP.hZmo2ClRkfjN)","z1M^4m8m$j7=Z","z#n;re/?-!!lK-.=6okBq1$^)&Jg,V+d(<";"z0cp6B)#b/jPbO";"z6n]D)pbo";"z1U->PH0!>FOUQ(!";"z#/0^*L0JHIDVsnG^%","z1S$5pi0ZDZ1d5Um0=\\";"z1+!,u*D";"zM6eI*-k","z0]Ys./Tidm","*ybk=","*Qdyz9UUefMri";"zpA&`Q>mI#P<=","z\\E,YUX3","z+:fc%";"*GS5NnDzpej==","z<R0[2kQ","*VTlIs8oKU9C=";"z_e.6!<-TU","zAi>S)lW^Pbea";"zaSJ3$=i";"z5rSi9&`h^>e@mou@M>c^[\\Yt7uOI^J7hN?0[cKL;gr7bkG7";"*Ur+AhGhqHN8s/9EGhXBQ","*KnGQcNuW9Sj=";"*q3tJcFjYwM==","*iARtj9zdjXA2Sh1xYKkKQbyV";"*zt==","zU*D/uegY";"*oVY1lvQ=";"z\\M3)bpHgMUee%V?";"*UDbOlvJJ24S1wYS5UI5QJsz12LowThk=";"zos@aoT!0S$";"z4ft5RX2T";"*URDqyLC=","*e/h+","z6n0Kg4gQW4","zooR","*nGB5dUaAEM==","z(QqSPZM0CH";"zp0\'auN:Lo";"zl`B6PR!";"*ZwwplgnHrw7t77kursjGwG87ur6OJTRkguTOh8d9";"*YIdXaikmZM==";"zQOr%b";"*c4lfoWem";"z\"p??M>raYEO2";"*0yYKNyt9IwOaeZshdyTp","z5OlO+:IOC";"*5lKmlz==";"z%3gn","zpmtD";"zZ+D1JV)Xug";"z]ocQ,gXFpS";"*+QB/z10y4z==";"*HO7hfEBJ/M==","*jp+8";"z-IiMW^6Nem5=Imh";"zWVfLs1k9c2";"*LTmzzDC=";"*";"*CtZ/7wncSkx6","z\"M#]SL.<.";"z_h$AL";"*bz3=","z4S&9/#OHG.1/suAiV2!=Wk\"hrDPG","*kgN15yZ/","z)13*.";"*SWBp5B2cPvkz";"*DJED9t==";"z?WedS(PkDE9r";"zk2$r^>jO5","z6#*,mL/D","z`f/@]4H[";"*/AJNRtRMJKnYsqb=","*0P4d";"*1KO00Xk=";"*rjP/";"*8c+UBCQ9cs2HRpg8VsIMyt==";"z;,D#]gDRN<rt:^","*pmnoABvPRiSrL0kGkrb=","*iBdM","*7845Qj==";"*L7YFD9IKT+M+","*SgzOlBZAUmXvKW2IeitTkst=","z,:=,D8r4U-\'Ps";"z.oG","z$0e<DaC@c=","ztj4Za";"z?ShL:JM","z09)dF*c";"zd$b&%";"*lEvK";"*9YvLYj7PUwdl","zVp3B,[C*`,";"z@=nT3cSXZ06e","*qM==","*OwcLYFqqYt==","zqAVu";"*Yk8XYfUI","*sDRMsH0yzEjErvVREj==","za)br*C!eT";"*TnTh";"*t/XJ";"z=`%\'O","*0pbPCf3yP8EquKeGY83OozKSbS7KfOrSsjd5","*8TMEPGkwvYt=";"zc=-DYE7V6Ju:PC?","*2fO1";"*81GXjmw=","z.&]:)WO","*2QUDlT5B","*XxjIAjOCC+t=","zP&<8]O]","*rMYv39jvDetBVCYc+bahbI390t==","*2unA";"*ALAU","zTDkL";"*ED2I","*2pj=","z\'7EX4";"*xCh64yotclt=";"z%EleAeY";"zd\'je","z)K$7$qUa9T";"z`nF1_Oh\"&>c1joVA.7";"*5HXO4D6eSj==";"zS_Efl^i","*1S0pl+p3C5M=";"zT`UqQjn8rt/i-=","z-pulRAp";"zR]V-W";"zNZE","zUU<74;NssZ+Wm8GFdTB1";"*fYdfwdTeq1/W/cffxOAj";"zpEU>RUi";"*QshPQjvi","z3^N(";"*RZnK4dl7";"zQPCt";"z?=G[&6*]uGUE.m\'";"zT\'U:HJh","zE=\'!/$%219";"z&<;IEZ`/I/","z:ug6`";"*owklm+215C3=","*VUIw";"*hNtroj==";"*jx0BFiX3vbNXAYEr","z#7S`B/5OM","*0xqE+UqFDeheCz==","*FFUB";"z8GB","*PcnqxeTKsM==","ztmR9ICW>aEA2kE","*t9bnsvj=","z4D1s8*k*n","*X50N1tue","z-)O&F","*aFBiMt==","zW\"Mt^NV";"*k94eMW4=";"zR=9","zVpRNA#m2!8m@","*S634Blz=","zgo2He\\FBKnndO*";"*zhhbFHC=","*PihgUYA4CM==","z(t:11Dms[rCI+","*JUsKwKDVWR7r8uxjKL+nJZLCh3SQPLQfllm4BSbr";"z*V:^XM778c9k1$!iYEa@";"zd1Nr]0TmHMDsSmn","zT!<C%";"*YaDAKGB3dfb=","*LpkcTrLIj66=";"zMCH:%0<%","*Qu4tXpJGts5GaZsii54=","*ZVjZy5Ej6J6EpUM=","*msBywIsrat==","zQ>P9W?-_,_O>k.";"*yAwbBE7lJc5zR1k=","z3uhW>2K";"z/-&Y_48pU7","*Xl2wDz==";"*D20lzMFG0J0mfM==";"*0t==","zNe,+4";"zh)_\':d&u&2\'R2s3";"*O+0Eo/rrXra3jiF5";"*GgaKwwx6","*ot1tyUjcyfa1gYFi";"z!%7T1A^W";"*bL9n","zU:?.BG;G:","*OlDEvJL1T/j=";"zgbK&%%Y";"zU@6";"z\":pSel!Km!>3B3Fqp","z3E%lV";"*az==";"*MBeZbwhBVjE4","*lwfw3NPw1j==","*ugu0gz==","zJ9D";"*ZKs3N8pJ","z!nLJl2l1;";"zU%[ZMf_]03)7","zB\\-CfgoIA`jMMW,","zDZ";"zc`nn&kD";"*CyV1wM==","*48On45t=";"*hZBvMyHKbvCPcEi=","zZCEZWJYPE","z1oP@ap86";"*aaVZzTey";"zb%-$r/YKG>\'H6HAlU-","z8l_H3Zm","*/q2psSb=";"z5\'b";"z[K+u-";"z6G:>K";"z99GH=?E`hAt$5>0<MJ;O:gGMqri(,bmke=jW<";"z)8[LW49EDQOWras/KHuS)!=IV:ad";"*Vy1kZ2h5/MIK";"*JfEVU6elOG8Hr/AURAykyftK9EOAQlj3gJi+7x+sSeyi5zwLeU8wHCDX3DDjpYcFQbA9k1Ao21p4yrQM3CP5v5Xraxvwhl9iL9p1O4h2EHxNQzG1GO5uygQk","zH#))8","*Y4COogVR";"zqF7.","*I+t6RIbNXlyG";"zV\\sm`coB";"znLMTf7nMu\'6?";"z)58%&";"z-Y$!%q]";"zX)U`.7?";"zkq,:dH__`5Vc]b<*OW3PRU!p:O<j)]L!B\\;G<\'006m3bbDFUi\'?&nc","*zcM87M==";"*YkHPuGT=";"*PgDzj4uaQFPp","*nJn4";"*YhH80u75a/6=";"*GPtb";"*vaxCIFxR","zu\'#^";"z@sf;KOsD7=U\'=L>`cc","zX-.9p";"*DJhcxM0brt==","*B6Cqabjwtrwn";"*PSkh0M==";"z\'K!iKfKc:\"h\'UOL;asfucRQ;5qGNl%,(^`u";"*7q3eKkMzvM==","z)E/CiZU","z#\'&+RLK","zt?tM(QH%G*aa","*npv7FOC=","z/\\<teS#";"*GQRj";"*FdbhQPw=","zgV","zCP*;QMD","*W5jd8xqUOge/","*9dKpDv8qCM==";"z$gKJV#Z-Cj\']jq","z#IaL_";"zTY%o1DP)";"zH%H2I";"*v70U";"zZ2uXPbT","*pugwMDMg","*7L17rt==","z]H?TY-aLXV>]","*6srJkSw=";"*KDD+hVL3kOMv";"zfjoYWOq;6&aa","*4foKWz==","zJ;;V(\'i:\\k]_CPPH,\\51B4!QF&E2","*61sbWA3UR6ckeIX/wuJKVA7KKj==","z5:\"miC5oU";"zlg7U";"z_sq/rLk;","*Iv/98ykFwj==";"*58qIit==";"zZ;<:)5V","*nj+BDXiWZBBwxlkODAL9Dj==";"z4o6bB<h","z<YM]`cr";"z[bQ<mcT(p5gV","*YoA1WPN7fHfy";"*CLue/Sxe8gj=","*sAhIGYvBROt=";"zF?3*unl.#O>`K\\a42-c","znRO7EjIYo\'Uo&&l`Y0So/(tF;Jq.";"*2aDfNjkP","z@3GrPCp3F-B-@","*6PCsNuf5tz==","*BC9eeM==";"z`>o#g$.2","zniK4<","zB!Fs6<I$jJ21";"zQA<+A]:i8blD","z\'b\\S\")uJ(","*g5HOffzc","z.bteb","zjd.u,X^LI#","z.AM4G","*ku6gIM==";"z)d*bOU2,","z$57m$`_u;58Y$n-]So-","z?jPBcHqG2:qM3Y9EF,","zQqdr";"z0l\':Coq","*a1sG","*EFgFej==";"z,bU","*kz==";"zAdN=","zHH`OaB=[M","*kLc4","*Y1QJ9dj=","*WjAN/M==","*fM2cwoh=";"*Bt==","zMk!8GPk";"*4vpq996=";"ziUF2=21","*xXqhtjnFyyiUdgT+vu+rY0T=","*ZjCfrN3Frj==";"zY>g0g","zH8>/:qk5";"*RcsX6z==","*Zl+M","zRi?AK","*HMP5Lgr76rIkGt==","zBdr-+";"*1G/9";"zl&U62PT@VMCLnmDe_o\"A*c","z59q";"zUis&Y-U";"*yEm3","z=\'=^GjuI";"*iRVVTM==";"*NGFNWdiY","*L+xtwumRQr4gH4ddSnZSjt==","*HJtYxA3Wmt==";"*fh5RVM==";"z*iUGlpY","*jjaPOcw=";"z:8>i#o[Jp<mRl1A+h4hQn3","*r6PX";"*0Uu81cWw8sxKrU/PD2csifw1PYuVbhJ9/8zdz84rjd/fkjLk","z$4m/lb,OKcX3","*yg5/","z*.QVP\"q%;VDL","z*tpm(PQXORP$X","z!HVi8%\\$]","zb16HH\"VF^$$<","zl%ITT","z8kW?@<M";"z/tYTW&Gg";"z=Kh)%SA9[YMQ";"*o+vJyuxqBj==","*utFI/TNwB3AWCrG99uhMFM==","z%7ffo]U","zq?eJ";"z*9","*rz==";"z(Lm#\"aPV";"*JgqkLvYJ8Wz=","*skCB";"zm;8,17?","zdgKfq";"zPGDRVA?";"z6qOoBBB";"z@Y","z.h","zY(1EB";"*lbkjqwTembQ=";"*fbDh5am3Plxp+UgMF1hMpI6hZmj=","*OvJcNbQ=";"*v8k9";"zYX(&QB48";"z+-a";"zlYCVW((","zqO7MNg<enq_V","zEQ0rGNfrW9]Pf)hOPoN]2@gi","z6\'@a?rma";"*CvPd01EtLYt=","z?h[Vo";"zVuug0G!","zlatK";"ze(d^i`Jn","*1N9TlNV9oZF/F4rRSz==","*jGfhobmR","*ZZwU","zVK<\'","zN2rJo#=";"z3gXT8";"z-k0>r8[BG:DX]t5","zLr,Q.5t\"_1","*l4AhNjIBYcb=","*5R+3Xif+SM==";"zmTi-P1Y^B6\'\'6EK7lKa","zWY:4;=i","*PRATDLsttz==";"*qckfoM==";"z;_YO!5uBM.YZWY:L3RmUtGs)+";"*NTfEujC5GbT=","*Ad12Vt==";"*LGXoDH07xIi4","*KzEY";"z-lK;$TD";"zHsIB@\"7]*";"zL,,1\\F;WUPU%\'";"zkc>pnCTS";"*xQiUlkk=","zB;0F","z!GhXT[_qt^H1","z()]S+=Z";"z^64)_","zefb:%m4T";"zC#O<F,_&","zAUK^3","zYH\\sqpDSRRgO";"z`V3X:$K>","z+aZED","*mX2141kZEVb=";"zJZ5rd","zq$!1S097X","z,;GCj^(L]";"zV$ZVs_FX4";"z+BBo";"zE<Mjl","z&-b\"I";"zCoTRT,M(p","zOUh7)@3a9t","zq14<>c1\\0","*+sQsdkuA";"z4pGgUPU","*mmzsKilSNuw=","z==dY";"z2N]^YR)$.m","*+50rTpefbsht","zrh-:Y(ku`s4-G";"z_8b1;pl*4*XDYu","*J3JtLq3Dya/1cK+x9bsU","*sEVZty3x9QX+fM==";"*Dkhr0z==","z!h","*WO85";"zj7E..PS!f\'q+*V.?Y?\'";"z%o1o";"*Jn+y","zY_J<X(ND","*kRli43sHQQPo184iZ8o/kaE5f8Dnym2UYlNe";"zVO_J%7KlQ","*ee3=","*y6JMzz==";"zCba,]dP\"";"*xY6f9Xz=";"zYh`)O";"*LzjB";"*48IiUM==";"zq0I/,;_l";"z8K0slZA<0@g.?us*jQ*YT(D","*L1ODafbxjp77yMawZ8k=","z(5/`;8s?","*F9b50ktL";"*xrgwIxJYJvC=";"z:BsAg","z_r(VA";"*/FNDjlaVaz==";"z_m%&\"?TS^MTTkAB&;RCnC1";"*ChSyuMaejbu9y3fMFfHJn8hqOdGJhj==";"*B596Ylv+XtDX","z+qZi9Nmt","*G6enSC6=";"*Yqz3Dt==","*tkh8CHF+mkh4m4k=","z/)JXe";"zn@iN55,rN";"zu-li>o6","*XpQm/msr";"*OW9ObL34CvO/IG2cnbDIP24=","zch*p#LjF.Y";"zlB*=[&W>4c!%9fC^8-q,7qDUq9h)cP2<aX";"zRtAT8*UJlm%MEcb-@%o^!=LO/a[T^","*5E4YLIAQlaQ=";"zd`sI$!h","z-(F4lO2","*HL/6GZz=","zC\"EV?";"zM%7";"zqo2jC","*QQyy9dnAkz==","*rPYdfRz=","*qPRbCVLi","zg-SqCVqNCVDZ";"*CQZKmTT=";"*vinycKC=";"*F/NYVz==";"zJ&.1k4bb#1_&<","z?Ml";"z\\iP!C","*lt6o8SfGCRieWz==","z:jG7l";"*u77Q","z\\5V#(u!";"*HoJqWFT=","*JeUx0g7u0KE3","*3C0vaXMTKKw=";"zZ\'bEQA^09";"zNkgu)jKC2s";"zNSulSiH%";"z!;%L7","z:2EaG-E^","zH:ZE5";"*Yt9eFj==";"ziuIri2l$";"z5iaTXok#m";"z>N#>[(0\'","*kZwaaytqR577nFMD/lf3VM==";"*FyfqwvT=";"za:a_DBfi9V6\"hp#7iN";"*j5ER4xBP";"*EwCoDsbD";"*Vj==";"*9FWSNzHg3K3=","*jOADHoAW";"zjgecM","zXs;Mc!b1?n%N(";"z;SbMU&CG";"*6kgx","*+5e9X3toCM==","z2XE[`5A";"*dWctC6t=";"zG8kqmF#%V","z9$][T";"*0EqNeM==","zGJt1","zZl6CRZgjH1";"zC():K","z@?[]06>,L:B22`D:/t*jH+t5LZ;YTIUr4!/BY&Nm\'/rZ!FK-JinQ5";"*o8v34ZVjN7/U6JoaY2qBSP6C7iMloNM=","zcf24e$($k#em$KgkV^`:3U[";"z\'m&)p2q-S","z_R7[";"z@70/Y4AH";"z0uT?3&_4?Gh+6\\D","*BwDnovOyjAM=";"*Qm4=";"z9d<!`";"z^\\)Xm=Z";"*R1akCDWNYj==";"*ZeCyhhjD";"z.,RE2!s.Np_D3";"zZ?(:e","zGOZno","z?keCo>Z*Mkke7";"*5UOkdmJNcZFa+M==";"*XTwu";"z5HdiN\'&","*OFfGYX6=","*7MdSqaS8bERz";"z_cW(O*Q8N6","*SOJf1M==","z41EIC7P^j5h^T^G\\<","*AeBuzVKC";"z(0;.";"zM4M=)";"z3pF","za,(IRe(=;1ro33:";"zEh,p:Fm","*UgbZot==";"*Dw2wTClG","z`)&.\\V$u";"*K9epSR4VKj==";"z2Icuq__5";"zlVh$&8!","*uH4WJMNOyM==";"zGQPJ&(t?FG";"zmSi)sPbftt@Wiu";"z[3=k","ze:01eXnGE\\%PdMu\"b!o.+I=>Hci[H";"*p+H9aj==";"*Aqvx";"*onYF13b=","*uRFvXKAIENM=","z*W$W\"+cO","zg;-%B","zR<+82\\-_","z6.\"gDSk.d:X\"334l9";"z*.6W7r#o\'37?RODQNHB9RC`GGn<Y\'V^aocSSe@gka;ol^1Ch";"zkQ8,hor+m","*7WkLfvz=";"*eIWRXsb=";"*k/srCj==","ze<>#a?AY$BCRF\'mr@";"z*D+br";"*tlBgYQW8Sj==","*Jyk=","z#`Z.7Agl","*Xj==";"zXkm_;:%","*FZs4Jz==";"zHpe$l2U","*gRqp11Og";"zc_d2";"*58E7Pj==";"*HNM=","z[kW;t^jmA]X2h";"zbgXt-lr<MRU`eh8","*uvuL","zoK$ht-k";"*wyARmzk=","z\'?&5#43\"","*U7iYjJyOvgk=","z!r<rl6p","*Ukao";"*CnKW3ZL1J5j=";"*xzjD/M==";"*k7eF+t==";"*zfzT";"*YML9Y0X=";"*ozMGCayPmUD6P8vz";"*+ZunjXb=","*qzbmQQ9W","*4G67WkCe","zeG@";"z?&uHSg56^iJOYd!\\G*l";"*ktPz/M==","ztr_qa+!";"*hW/MWzqqpqQLtECcSDh=","z+2dC>","*/VuY";"*GIzwTU7RMbY+XuHcn+a2Kj==","*BxA0D60zFub=";"*UQzuPSeLZpGj+9/wDpa/IS+Ft1K+ka8b+f3Przv+7lXicNzICHJ31KSW0dIDsIchCqRgV4RFxKz=","*bBVP","*Dr6Uvob=","z]3\'>r\\<","*Hqz4","zL8cH2u2gA";"z9q,bnBjBh","zGeF/?5Lq!I-r\\";"z!pcfriV\'","z==M]qZr=";"*kAkK7reHp9ShuTCGZWyT784MTK9wYj==","*JJ9WUMb=","z94dM.XVFLr","*8t==","*7ARRny4uMroCGR4=";"*RnsKE+j=","*beUaTj==","z24oOe.qpP","ztpe-","*4l9cMFPN","*m9kj";"*Ed6weYxGMMC=","z*B!";"*r1PxSHO3cz==","*VglFz/hw","*NPP1lj4=";"z)*0r_:9a$-;Of?X";"*y0keF+b=","*C+GY","*xnLCUKPzMXQN";"z2oP0i;<*Ol","z(rRTt";"zQnoD","zLa;,&-k","z10\'HdM#B";"*J72B0zw=","zS58*Yuh9GuNfq.WCt(","*zIwmmARS/t==";"*ds3YuiPN3keMK3C=","z:;cdd9AgAs","*+uMbdrHPPoh=","z`<Sc#E=";"zY/e8irIS]4","*ayMNpzAGJj==";"*nxv1Kj==";"*3/IAsF4GztkAHz==","z(j%Dc=cK","*ZLwcFAlUDnGGzjesasqWv8yOoR71SsfeoNXQOP2VDdugLjsnlSWVED3=";"zh&k6scNNCeOu=";"zADs2.";"*HRFqhdP1ez==";"*ms++WyB+b8LodaowwTXT1M==","z^WX6d%dNg[";"*vZnLsch1luHfSBXcG2wqgz==";"zus.Zeq^NH";"*khcxEn1eU2OP";"*sWw5gw3aISNGNpw=";"*P8k04F3An7vg0JX=";"*2N3ToM==","zS\\?Ic\"r";"*Iuh5NqMPOfX=","zNn,]#P.603";"*ye7M6M==","*toziQBk=","*xFqFf541jZUZo1mLbzDzZGyU8SH56STQ";"*mt==","*QM==";"*53gxez==","zQ%","z1@VGL","*xhdg";"*k2GJ3RUkqM==","zl<6DijA<","*fz==","*9mIl","z\"d,#pm/GKk";"z`O@ZW;M4","*1JYf","zQj5%MBD\"";"zXn8<","z=9aX\'3<,D";"z;/\'oTkD","zVp.T4:r1p9NJL/","z&p8&@","*YhrsAM==";"*Mdc1","zrZ?n@\\1[_","*GCKnrBM=";"*rXv8qj==","zOP<\'.";"*Jh/35Sb=";"zM*-MU","*+9W7ZkrS";"z\"-oC(","zW3#**/O)#","z_4QK";"*z7MT","z:qT9nLFoj@s92K:","*tynWYLKWn6H3";"z1rk:VM)EqJs:Z2L/D\'\"5S(S3R!S#tA","*oCDjSrrh";"z5Ca3U","*BuIZmGM/";"*9rKzOJ28","*Tf0mkxxY43Tt","z-NU<N/5%)3!)0","zT)@K","zt):t9","*g8zPcdUahHpL1dIMz/i=";"z^==k","z_#L]GVUY:?";"*taOz";"z@A.%]j6(UPWhL^-^$p";"zJCu=","zte<7XDd01";"z\"%eMKi\\),oFm","*VsqHkt==";"zZt!=<Go\'a","*yt==","*bX7S";"*y+y5PM==";"z*9>BZT*`]_","ziBYQ";"za9(=Oq)8l,\"GH2YaY";"zRfk";"*Ar3WpzHL076=";"z,f;+5R9EOdu!";"z@L\"FD\\!V8iETXt)","z(>:`L(cW5/WCV/;";"z4JP8mnt";"*cLnN9mbU";"z72";"z,=J!r`2G","*bfKIGxG9BP9KUhj=";"z@1trj5UarRLK","*w/eEHQN6Hvx6MM==";"*Xg7C2N7ZJM==";"*G2zovjcmfM==","*eVz2368iwmDJ";"*blZC","z^d!","zW0G\\","*urxpTElJ1M==";"*m4FUwR9snri=","*2bsA8xgwsQi=","zMD","*muWR9T0OVsX=","*EQMe3M==","zS]aB$","z%44;5","*m6XydB6FLzz=","z:u5qS$<","zt?Sc7d>","z&0kIT:;1t";"*Z+6qXIQ=";"*59k=","zV?q0;","*Lkiv07LCKTP3eJapN2gd4hzMVtdt9z==";"*J0UKSn9Oki/muCC=","z*$F<]UogDgGs<-Va(","z&\"fF";"*Bmkr","z[eL1^;(b","*dD0+E2j=","*mNDz9Eu5/vt=","*Ij==";"zl?ZX>8aQ";"zg[,NiL/b*\\U-?k/";"zL_0(*jTVG","*BfxLjjexbjLH";"*uqBu";"*e17cR0C/";"za-/RYf*o2i","z-K[^f4IC$YM\\>8BC&YV_";"z_V","zcM4CI130gq2@[","*0srmCcKkYrpKZVvTSDpEu2ZAObb8gFi8HsxDgLQGsSqzXy9wHM==","*Tvh=";"*u6T0B2D3neC=";"zE$<%_Tr";"zkEoi","zbO?i74)ET!h@";"zg,.T9","*Z/6WfM==","*6NGfI46=";"*rMf9J7t0Gt==";"z<q?+@B.\\t";"*diZzNpSYAXmn";"*hex43z==","zXh`f%","zG.Rs^";"zi?5o%@>\\";"*ofE1svX=";"zjgLm";"*SnzzXNOV1qd3zn+cjUwz","z=M<U&i.G";"zcR/b";"*Xdho","*n5HvMSj=","zBroE\"nP#";"*m93=","z%C%gTE#WTsGu<IaG_Q3PNs+p[7*1bd:^\\Xs,_7*3icDIFfh##@";"*U1PG+pFo0eQ=","zR!";"*4U+sEt==","*/O7210yGSngY/bXfgcIAx88waYIuuFMnwvOC7xqsuOFsyL18kz==","*SSCFyD4FHCdCQp2h";"*R0UxwM==","*Q+xma6aO+uzt0M==";"*eDaZ+aWtnXhc";"zGl/?!9/=ZllGmYob/ahjSAK";"z2YSc\"(C";"*AkYWk4t7BBoQGV+/qDhiWV1yNWJRkjzI4Lqi6t==","zfU_e8qCknPqWN/H/;EPLLm4%]`f4Lih0Y3G,igqjj?TdZuSbdUjEO;VLgC1";"*PMm286Qqpjk=";"*X5S2R0lzykk72L9+Tt==";"z=`n4\'\\^CD%%;KG";"*vldkMWo1","*deN5RiOn";"*tO/AYspXzHhh","*+qfGuxsaaM==";"*ZOzl1t==","*YTpzft==","*x81+Uz==","zQbj<*";"z$s8`QY;%tE8p`W";"*/U9XoVb=";"*YbWgQZy/VxVBZUKV2qt=","zY@\\7Br8KE:gV","z;L*l","z:.AoPA(F`*C@Aq9Yi)<N(/@*\'>$\'6>+,Rl>(IA_PGIcBg`/%NFlW*";"zAE-P9e4l0";"z08Rr#^t%I1cQi._.-qZ<0\"LcWF*u]";"*a+t3Wed3hbJOFOggpDhDX/huKptd9Sh4Q7qui4lwm4PzrwB74+Mw/yxkV+Yaaik+Fq+I0jyINvLjlt==","*Y/Ha8aSvcRC=";"*ng/i9gz=","z\\,f`eCk";"*FpNcJgb/","*GDYvmDOty16UeOtuna1MWFjxHKLxW1z=";"zFY[2FRg/2c\'X=Ei8,FoAT=mNuU>Z";"zmH^J(8l=oc4#<";"z)q";"zg<Rbs=sr";"z6cZ(mUS$#Y";"*59SE","zqWuEU*9";"*7E5F","z5B!Uk)n*?";"ztk>;!%a","z,-F7","zp[-AFt%+HgM=ToQ+TZ?%";"*zFJcVaB4mx8hHQLfgfaQN8k9RLw=","*umEwggHE+gwn","*5XPmse3wwQ+pn879QKYJ0YyNwet=","zH)Qc+$n=VK$a)","*mpiXp6Izq0z=";"z!tJIfg8j2$P4WL,WjM7!QkntP5/jY%fRRS^@B2@Ac\'+W0&GN/","zN(m\':";"*7rFeD/22hZdRfM==","zL%D^iMm;/ko6";"*ZqbpcbmZ","z\'SEChQdKb;","*tz==";"*t4otuJn2";"zR0&5,";"*SDxpTXlYtAnki37A+psZRzqH","zS7A]m,>","zcoL=","z7E7kt\\;#@","*feFI";"ze/qX7F0_j";"*Z9kV2Nt=";"z5gfBNc^tU6LLqCU";"zn>eKU\".0";"*OENhQCr9","*lmIf+HqBpv5jRgEA7t==","*tAOjtj==";"zf^H_9hb)#KQOd4V<h";"zNr@pVceeYjZkf9\'Li;uaqqQNm","zu4W%#,]Y#","zbklC9!Pe";"*ORaF/JXBYlw=","zT%TO)te\'eP","zEb.o-StWq/1G;iP`XZ";"*wYbUvOv+";"z=rt,rB(";"z\\PIT+<5O.nVc_#?jAJ","z!9(pKQ>.ogY6jV`:@";"z;U$3";"zm11c%<7H","zH^CH";"*u9VLgvfj";"z*tPiMl9";"*YDcPSjQ=";"zf]3L;f#","zk;S!W^B`*@r!pp";"z0@Uh;t]";"zP7A:,*)#rJ-W6uWu_dYa9HTH[,mfe\'48=T@q:d.k<C3rm\\=?qIRM\'s-63$6<u>LuQ8[S,M:gMbONA","z.bIhXb\"0</";"*nqp5k+yakQGMF1gmRcgGjLh9EKKQBOkFYM==";"*LUyt+1oTtHCX","*4kmlxcLnur0fq5BTOVh=","*YICu5Et=";"zA\"F..sQ6";"*Pl38","zd\"<JFl^b","z\\N-`q6p","*HBck";"z*RYk;EOdj`4M","zu=V@HX-Nc7``Ctf,[_,>O\"eq+%Y";"*w0Tbuc2MBaBI";"z[O;f/6D_jW=0QGD";"*rYYLa4mqdM==";"*baQG";"*BfcFTYeN3t==";"z%HbB4";"zqu@[9","*pwaaP/9a8+6=";"z\\EMHImZ","zE=7","*mVPb3BEv+0lzaj==","*FlnfbT5szK14","*I35USXk=","ztfAO+";"*Dz/lkarX","*4dTFWXpC";"*2SqpOvT=";"*IZyx42UZtz==";"z(n_U?","*0Mb23Bo5ft==";"zgRXL`+&";"zeY[jU:C`";"zNIF4KqN*\\HNO","*r7Ut2dLCIbhG/O2qyrk=","z-@N";"zX1Oa6RW-XLt#hg1,Zt=WMFk#8","*EZ1ppFT7Qqh=";"zPsDt(";"*9hSkz2UL";"z@)Fu(]cELF266%GmZ";"*5WtkNQh=","*C0PWEI2RDpi2f0TA9yUoLvi=","zusMb<\\R!lKGgQ3VO,<(_";"*f00L";"*vNAgAOiuJAQ=","*gRno/aTSayB3OLQ=";"*6f2Gc4m0","z_TL)(\"O$d";"*sS/+BM==";"znTE>1.[^";"*ODjWnM==","zb.l","*UrZe83C=";"*Bm2gUj==";"zO?3`\"","zpqW","zl>7+9dqGfM&H6s9Mr";"zfhnC-$O";"zYhLWk6bp_q","zJ[hDB";"z*)J]!";"zk&`dF?8sl","zpt,f`";"zSC82";"*wWKIht==";"zNtc#","z\"-$.a","zhZ8jfPK","*Ol0Q";"z;n(5/<#aQ";"*VeH2xz==";"*G/WN4eRYyV7S";"*YofPqBlnX1eq05fteog1OyQ8uNwBKiQ30H9Abj==";"*9hZoMqwnobb=","zh_H)g?ogcTAqU","zLs;[ie$4";"*jFKqeS7YIRecV06w";"z-(*GV87m2E=QKSo1Mp?>[A","*yhvRLlRvpE6=","*k5Ci";"zj&eZBA8H>h","zVIB+pLU","z\'_^H5PTBkt","z)?%i5EP#Nr","*adt5voh=";"*cinLrt==";"*VO3rITFNRmk=","ztpXrIJ=","*QgMAELk=","*S5VrH1A7WroNtsW8NDqIRHtDMjvjic19nCnFrXWdVS2+536+CQ40fPh=","zB\"r1je*U-CiF";"z8f#Va9s[i";"*xWjPCUEh";"z_/PD36?";"*1esv","z_903;";"*Da4/NM==";"zcN2m/[O","zBY-@","*GM9Q";"z(V5Z3N:W&W.6j)","*ZJanKLQ6GpzQ9a5D3+B8iflUygKTzRoIHNBwUrUOEXf7ZVr8B2sV";"*5YW4jMP3L0iLO9Wutxk=","*LpmsW9mZL6GZa8VGSj==","zWfBUk@[QC";"*Ezu4xxdNVfO47uu6RBknOvu9FM==";"*i/p49MJq","*sJmvhj==";"z2`g2\'";"*SVzjcW2f+pi=","zJW7>XC:ti";"zC`PZ7G%,\\S2Voe><<_/.S1^mf8L\\";"*4jIvVx4KwHKqbumo","*Gyzb8zRgJt==","z`S9K","*KRAtQLdgqLS+HdQUUKZI";"z;G<$5","*mVTMEOph5M==","z)*X-a";"zNZ3Ff5C%SDYtI*5_K\'qu";"zBAFhgSEbd@NCSm";"z+@d3ZX\"g";"*dKZlsMua";"*lx5ghsv42nQbT7xeNJromPi4020qBSKXyqGjmjk=","*Of+wici=","*ylN72z==","*iZmMOfb=","*dLY4FM==";"zo#c+9\"#N";"z8&<!dl\"KIi7]","zo3-=>mUe(s]U","z$uX%lNiNDWT3aaRC?3s-eY","*rgqRbM==","*K/z=";"*L6pjVZ+f8wT=";"*RAhnb+d7rUC=";"*v/j3Q7aH";"zcs?^9";"*sLLd2500OoQ=","zP?r^\"D0dk*8#P,6-m5%";"*FxZi";"zE)YV`";"*jj==";"zdg-F_pAT_$c]:sFY(","*5HnLSTz=","z;gd^a";"z4bNS0`))","*WQYeqVsc+JC=";"zgl8N9lU-";"*eyhU","zD9djOWI$G^hVF","zm@,lB\"]D";"zLusG4eX/Ch]lBN","*DSOOxMoq","*lqUaut==";"*FjW7nHR+D9+c","zo?@#";"zhZDW]","*xy4WFyT5","z<M";"z>!e9<McF6@-oOZXkm6!NF6Eem","zdk*Fk(=.","*xODDMxhF6c8XY4orkxix83baQM==";"*2xBHsUEj","*i2bwcf4=";"*lFWS","z\'=?\'VWXa","zq3dk3\"e.$U","*oYA3Obi=";"*tnxUU1h=","z75V@THk","zD_S&AOcpX=","z&>i_J","*z0FyuIsLBM==","zQ0%n.!N7kK3NX";"z4i6+PX8-St*VG","*khBaGM9A8sDD/a3oLt==","z\"b9$,jm$Y";"z+9.1C/\'ds","z*D";"zo(MUI+Fr.";"zAE\'jP%N,?G9FO%G>\'Pq-";"z=u*dfR(6I";"zhr]","*SrnSDhxqzwQYZ6b=","*fr9o8WM=","*kTzT","*iVfwTUw=";"*A28NGz==","*rl22w3Z0RHs69qxs";"*ZQaPmsYT","zGR=Y+";"zQe:?*jZO,G";"z(E(=WeZEc3?bP2TuNrJel+;*UdrTc?n\\!00ZYp:","z(a4l2d$P#klsMi","zVQqN\\jFl9&:%","z`W^@!","*7cwXct==";"z+Mn][BY";"*uJkULnCaLo4=";"*ibQPqrhfr7YKVM==";"*hqsKjEsc5JRogoh=";"*kZCM";"*tNxAPz==","*or0+lz==","*o5KtCt==";"z`XIUOl(/f%bLSnA44o+r>,pNsnK/p\'R$_rQmGXrp3`uqW.K]^-Fl(ta>EX4_CLZpW7ME\\_&bp&V435-f@peG","*hVoozz9Q";"*3YYpW/gOWCnmIQB6dj==";"zq`Q@OE=";"*ssLq9J4BTazWWt47";"*Ez==";"*T6/3dVM=","*KhP2Q/z=";"zB%pQT";"zT<,Rj)Ck=tYb)4";"z@PN1","zd1r5)";"*rZpdxYIHzcw=";"z_$KG\"6u$\\!";"*sz==";"*YYT9voz3Pj8x";"*vvIf2E9MZj==","zG\"\"&+CK";"*1UxOfM==";"*Rt==";"*6jjsA2U5";"*afmGyNUYnq6Szvev3z==";"z]\\q+W+!";"zhfM";"*3bg4Du7J5Rh=","z^DNUL9Q","*OVxk1FIwXat=";"*39dIhHCg","*xM79yX3l","*+jaD/TM=","*2epp";"*HPFkej==";"z)%tO#/%?K^";"*mc+Z";"z4<n\"@e?sIe_CP";"*kmvC0j==";"z<T0LiQW-CG";"zT>%%G)7,F";"z-F$%4A7q,S";"*BffmMvBe9t==","zpfM+U";"*L/wTH1Cp";"zkQ3)>3C2;*","zf+F7SU@","*4UJVlGU0dH0S5xQ+ptRRUM==","z#\"k[)JRR";"*Sgz7YrGgfj==";"z(RB";"*BM6c8tqYiM==","*RcOH","zi9kYm";"*bNWxNET=","*zwzS","z``!$X+7";"*4NFonz0PNUh=";"*VMEq/bMTKM==";"ze\'!E)6e";"z-DhU\"aK2e]FR^l(JM";"z658lY*p\"m";"*uM==","z0%/padf7E","*a5QDKM==";"*eKcu";"z:fCdXO]","zO(h^[nGDXj!h";"*5lvOyj==";"*Lkh4t6z=";"*gV3B+x6YwTf0E/h=","z/Nf>_ft","z.l=\'IWcUbi/N%GTB3Fff","*kZz98/z=";"z:Q\\.NkD";"*5z==";"zP1m1*","zA3NEZt)%K","*U4t=";"*kUMM8M==","zGE=0pO?","z]+43p9r";"za$>LO1+qB3oHqO3";"zh.nY9O+rc7/mMSh,3";"*twBTlnGOckC=";"*S0arlGGk2mE2yehI9XT3";"z8YY/";"*hH0w4WQ=";"z=X_&uCBGJbm;as!","zM90EUCrJNjcI+3*GDk";"*R55tV4blYjqANkQjSz==","z=R\'tO?Y","*ZftfVcwNWFwi";"zRSG)?,pNJ","*YrG31gB9Q83=","zU[G:@n4/44\"t=3)Ba","*c5pmXsws","*8MUdkt==","zPJ=!+o/#6","*ZAGFjt==","*w/tZxNE+3t==","z8jA_j0JT$Pnmb4";"zHdm31@B>","*breaiFC=";"*666=","*VXJSrt==","*xov9WAlH","*0Lfm3J+RHXAS","z_>!q,E=T!n`7","zNi@OsS<V";"*Ew2KBt==";"*Y6jC5GfOFpGpG5Z5nz==","zf>ADYL%g94l:N9Xj>^)1#h$VBAXl*ek$GurLE.a&NO","*VxgPlHBOMpaSYbX8IHbdcp9SPug9","z+(4lMLK","z64[4+<h","*rwftL1KD1Yk=";"*7NJKNub=";"*TVcVEsh=","*RXVsQz==","*NYdZ6mX=";"*ExTP/9kPzCM=","zlZS5@/J","z%L!tQ-k","z;Ul`:","z?91U(:\\-/AugG>_,Xo[(`&","zQ8FAiejq$-])E(D*S)","z9h*YZlIFd9^SuGabA6Q?XZhOtTWVLrG!-dp1UR";"z]SX?U>?";"*ZN3e/1bmLt==","zc=8(*LK";"*bDP/8j==";"zn)<*X";"*4QvEyaH7";"*poAldj==";"*XsY4+p77yIh=";"zd28g\\M!?J";"zo8j;nMr2?","z_@F@","*RAZONd9DIKDHQZiUWt==";"*Sryn0xsOPt5i","zO:/]qtc\'";"*KI8WWj==";"zD\"bh4","*1Aj=";"zt\'<","z<WY1>f(9R1";"*Om+/ismoPE5KbK1NXEaU","z\'=P_J\'Y3CJl2ZV";"zi%KI","*YOrShmBD";"*4dDdM9GnVmtNybpN","*33Sbi63WQz==";"zMco(Yt]","z@4_7,";"*Agt=";"*ekC9p1kmGt==","*iydSM4z=";"zqjqE=#%!LlYY";"zYr\"RUq?";"z\"0`BG";"*R/Pk0Bj=","zk`PVC1L!","*rWQydAHIhfk=","zl;s-F]&E!]s9$;_SsL";"*ph83QbB4Gz==","*r37mWc8Hiz==","z\'OKK#","*aBblWM==","z!Ukco","z7bVPB";"zT,i&^\"f\'";"z_m]i.A>Qi";"*fghwehtA";"*cPt=","*297K","z.qaA^FP`c[o0Wl*F;i%TP:qkQ<)t6XA!>","z@iA=spX4";"*Fk4=";"z7U[+F+0+Za)WHc\'","z]M-AB1jE";"*khicMpQvBEmEYz==";"*1j/PNp/D";"z<[m]-UZ";"ztFKd?#^","*LacTCM==";"z_=4rt%(","zn\\\"rk";"*vQXB/t==";"*z2TH4M==";"*/8uagjb=";"*fK5tYtDWNt==";"z.qM[+WjlbXX\'NW";"*W0JJCzmGCb06","*zHz=","*02lBNTsJ7oIi";"zf#59a<t,lGmJXYe?D`:[qVgU\"\'n]";"z,?p1uW@Zh";"zlqn(a*9";"*NCWWCFdU","*LC3L2M==";"z.M","*LnkOzz==";"z:PLVO","*Tz8WIzV2bj==","*yAx7","*+9juSnFVuI4=";"zU`fi!";"*AQ4OqIRhlMRVoBKF";"zG6>O\'iC%";"*MUzQoAJV8z==";"*A+4Yki71","*J/SoiTqY","zhmj5c=.O%IO6R3N","*uudXaQF2Fp4lqigVx3LGAz==";"z!F+nOorNfI$#J.I;3","*V3wC1k0D1NI8PXvVdZb=";"zZ$?VT898\\","*dj0Dpt==","*oSMoQsb=";"z\",9ek^a+FNPWWYZClUR1711Z)kF\'^%:!1u^&)@oZ?!`%ttt$iLMQ","*xj0jkWkQrhN6XcC7FGEfO906s33KvGFQ","z4/h?IBS1`","z>>iVh1)g,BZCV!1gA","*YkiJztmiwfj=","*uqVv+qopcj==";"*cNdE9VUI2sHMLOj=";"*76qhQNwTJfkW7AQ=","z3+:Nhq]";"z4sb-L@f\"","*K876SrcU5j==";"z1.$j%oT$*`RlS2ojFC";"*6DhoSOzoJP3=";"z[CdDAr`T\\+","z91eg5A]","zMTj`o!1q";"zZ,>p(2Lt59?(","*8sc3MTPg";"*g+Qs81Wu","*Cnnh17MeVMhLej/NzEfX","z#;d^";"*3IECmft=";"z`eu<?aWU";"zPcstM9E.ls","*kGi4bfuaJfVSenOC";"z+g10O","z_]E";"z3.\"LP+(>UN)\'bHf1[WH#qu\'8#:83/C:Z*1<`QV<e`%BT?C(YMXMd;$/\"F>BAe#[?OG:-";"*NUrbGMzF","*pM+W8j==";"*lMYzR/VQYqLP","z\\#hK(8\\K";"*6QHC/4lZ","*9YA5dSJ5s5j2YQrn","z6Y^N:[Vn>P^EEJ%?WLX_6R[)0tp=H\'","*WIzpXaxmZt==";"z)?6gU5!K";"*optk";"*L2zet1mLmkJfagWUMj==","zcWNdm";"*rSZ5hthh","*vkEy7P7tVM==";"*UKliyR+Qavb=";"z%K&hQt$;","zQFecIk\\\'BL","z=8sp5TA77\"k#GH9r1nEO\\A";"*D5vyfj==";"zk/1ke\'3M[gJa?4";"*RHgwz3XW";"zj5&E?E-]s\'8W$4#4*M","*q1hcbvfgQj==","zr?`Idm+u4m","*QN3P5bwN","z*\"B\"AiF","znu_kRqeq4Q9c5GdeIB$NU&RSUt!EZY@<ctFoUhYorVkqfDB+!(3Z\')Y2-#%ZA5*H%.T";"*VPoQ3w+fagNB","z4&lWm^@";"*MWKqqsxA";"z;k#qq6?","z\\0=W7";"*Oi1jmuFyTl/Y7BNYru2ARQMggPKZ8j==","*AEox","*37n2St==";"*cHqg3k2SydZ2486=","zL!_cVNO","zj%iielg.";"zUZZY";"zZ!:2","z]K","z^\\OC","z*NUb";"*kvmyoOeIh5szW9eWtkoNyvfUZFd8jh4WNQvRlAj=","*yA+7oG6=","z\'<NQp?@a2","zB1%Hq\'7","zoYZNfl5DY";"*qa8Y0phnyH+6","*w0tSIQxs3dE4YST1dBM=","z&l26aa:GS[mK83Bi*Gj;C9ukNq5_+fcs><Y\'STc&L]M","*u4oRORKUvbhq";"*0dFoXt6JNj==";"*Nv9cY4xp16wpVC43Ht==","zH^3b-tLP";"*J/qbQM==","*yc6MMMM=";"z>D,YQSPF","*ZM==","*RZ1ZiUXT","*m/mLKOuiCt==","zL08J","*/a/NSIQ=";"*CjsTqn8NAy/ns5aWnZ84exX=","z6^eF_OTCJ*";"*Plmmsj==","z\'8=,Y:@","z_T?\'o=2iZU5O";"z$QmAdUZ","zQ$0","zYdC:<U/3","z!4Ns","z.=L","*CpgliDbe1TRqt4ZQmph=";"*eG8PaKJ7","*jgJLewJG";"ze.Q\\","zT.JlX";"*cdj4","z>`\'/t%9Bn_";"zT4+M#C:=)a";"z_@]M0";"*59MugfQ=";"z%23+CB?#0","z:I,>";"*cvaNrftO2g72MsLFcLXDtzgdQKsUW5uQ";"z2rtB";"z?QimK^XY";"*4mqqKvaXRM==";"*6j==","zm?oo";"zqo@dDmUYQsPfJDJ)l/S@ddp\"8L;%d\\=YHQTQ>o(.rVh@tB7*q","*yPAnrNc/ETIlpz==";"*DEKt";"*oFYS";"*7ziCrt==","zM%4WZ(@DF";"*hj1UsEJGSPdzN0dxyA+jNPZYnVjC1J+J10IpGtzIh1AN4lLhPAc5uNV+3jk7MtIsz8u5isXraz0pWH5XlY2Hox7nut==";"*sxj6XMcuLKviIx1pSz==","zpDID;0=5";"*44lMZTUH0j==","zeq[Copb\\%:2%mla","*BBl9fJoLej==";"*q4jc2xnrUz==";"z`_\'^","z=lp";"*iPXzGDX=";"zlFm*_WUBEp=H8@7^aRt]C:Yd6\\BXY>8SP7s.3A@\\<2)e73-fNtr70b\'98lgf:kI^L>p","z\"NWlK3B&PgQe\"Xh<ia3`=!\\-(79/","*yaW8/nVd","*bU1xBnn0+Lb=";"*gGqu+SM=","z*\\&","*Z70JdyQqvQNm5nkR","*UDqHSwRhKKH6+t==","*5X2ktz==";"z:RZd","z-ht\"GG&","*Rfl9fM==","zlkEES";"*XMG4";"*xroEnR+qO987WNEBnIvL+wJzdNWxPM==","*nTOEVt==";"*yBi=","*1X1BXW/nGt==","*//LDTpByPuPn";"zrMH*Q","*nNIKYt==";"zkOQq[","z\\etMs1m8";"*qsnU6Sl+";"z\'NP!\\+Lq","z7)U\'uM0#ch.T","*ids2gz==";"zU]:nLDU(","z/J";"z:N/>l";"*4tlfiwm1t34=","*Kz==","zY-HOGjig%","z)a*\"_6Eb,","z\"rR7o";"z:56uF7[-";"z4cE.f(3n","*kaQ4";"z<K%;KRq","zm,.qrL8JO";"*ZdtcPvh=","z^C[>9EO0$";"zU#<uo:9e","z/pC)5T8o$4","*VdbIEhM=";"z>VhCC^mNH";"*dhk3+j==","*bPt=";"z5P/[T&39G*R3^=$`3qL\"UQaXKQ%5n82m","*D7ems1pe5I3H68k=","zafsRX`3@HI","*6F3JylmTeM==","*FH/ZS/M=","zk3Xj#\\JL","zoVtke?p<7:-j+CTrZ";"*Q5jY7Qi9Utls";"zPL*EZ;-<";"*la0kzXT/Xyj=","z$o+SJ\'WT<Gq=&Gfd%sTFC1q\'X<=\\9G(Nua";"z:houlq%qUVm^o)56t)V%Pp.N?]U";"z+.Y5*qTF@s@b]L";"z>n559e*QA65A","*ojmRdM==","zheU]>";"ztUHi/W,IUL<8f";"zXR0\'";"ztC)f","*j0qltIwWFgEX4t==","z\"DaMIOP%pgq\'l9h)mn]K","*OaF8jMvEVUC6u2N6uxFVHWayInqntj==","z.-/.H#^";"*SORWI6lixEuSIl8+bz==","z%l&QRpDX","z/][t","*g3xwfHz=";"z:TaS2","z<q?N","*lys5wt==","*SD3cCt==","*kcogulhsdKtc";"znZm?;k>pX\'m?t$[";"*rRspXEAn","*S0LWqJ/Zhk3KwAuYFj4QBAxqz4Ix","*62p1znbr814sq2mQ";"*5Kww","zSJK^9:i]up2K","zWO?H8W%5","*mBCb9db=","*fSYwCpxxAleKslDYiz==";"*mBz4","zNfFgs;FcJ)","z]%ld";"zdlG";"zR/Y>WV5ReKt,B3$^@","z>\\WJn";"*yxGf";"zt]%R";"*YSqU/HVD","z5mqF?";"*Rf/sfvh=","*mYKVet==";"*/5EBTcuQZj==";"zam(mpYH+P(_O","zMU0>(VV3","*OM==","*sll47zpP","*4AFx0LC=","zWlJPHldo";"zAH\\+2";"*fUMc+0B8p9xaf9JJ1y1jqnN6nkSUQz==","*JQna1z==";"*YPqOMz==";"*LmO/kWxCz5jgx1k=","z>)3b>`j=","ztC)j";"z\\2qRW+&","zWR>7W";"*C75vyt==";"zF^#@6X3";"z\'&";"*1SJ/BsZ5w/8JWt==";"*SpbEt/Q=";"zc*Ze\"u\'nPR";"z.-)Xi-k","z@a0#";"zPclYHC9=J[o4#C=W<Ds^","*w6rlceJ10M==";"*6pkZCj==","*uGnOg72i";"z:Eoh.R7","*Oyh8NXMgWyaCdvT=","zTN1OKV;Q";"*3z91xawjMp/ndj==";"*8vu4";"z+ekqY","*PG/eSvDM/bSeXOnp";"*48MOSFfr+ZkZcnRgDnnoW73=","*55N7xM==";"zcp%3","*skM8zFiedNs+Oj==";"zG>XuTMEP!W","*gM4NebQ=";"*sxra4MFC","*eqtGKN6QxKy9NXj=","*7L+55608NYAkxj==","z#B\'V>-^mP?TR9`(T9$m5i_@#nPK","*XZOeOwqS","*KMk/X4a1lRMcGIZSbyVT3EwPlnNAlqB05oxGYw5TlLXaV0LJp9X=","*LZaXxD6msb+NoYvTfXxzG6ik/fNP0z==","zS;aaXhVZ";"z4ONW","*FlkWa3sRJt==";"*XHiGW+DDc0K/uWgs";"*vzvupRiiWVt=";"z:=V\'V`.Jk";"zB@1aZ";"*3fNkUxGr01/4xLoj4mfQEX8HsRDP6M==","*pK+T4xJXnt==";"za_s>n/FI&09Ji0n";"*/3LB4pb=","*qxk=";"zm%fn*MhDP65O";"z;M:HV`!";"*8Fug6zaGDz==";"zRfVJ]#tPk";"zt(I";"*pmF9+X3=","*SEPgvKX=","*LMGhlt==","*7yZsuHSPMTb=","z4%3tI";"zc5<";"z#q&g=";"*uo+94sibQ5PHU+sGBM==";"z\"+cYL","z5(/O,TqBJb";"*F+vrt6KO097UytH1uelQ1+KF6YlDBt==";"*mcul","*Ma5IEhjx5vH6Mz==";"z)\\JCFF*>X)","zG:>cY<9O","z>#]aKiY";"zW0\"K,Z(9X;";"*5P/M/Zu2+z==","*peg0mlj7";"zJT37BGXUB:maO9";"zG)`\"6*LgTp:/#]","*qXW3v5UW","zJ+/b","*OxqByBk=","z`4Cdc=^g4","*In/z4t==","z\\\\#mGL$@P\\s#SqZ","z%XFLCB!s","*7dSvDhlh","z.IuC3nt";"z`K*T9E&k";"*302egM==";"zrTY^;&t$T[JP;","*hoqM2QPs";"*0A+4to/8IO3=","*lUAtyw6=";"z_W-s#n-32","*S/i4","zbh";"*tWxoAWQ1","*988g";"*1QvgEj==";"z1IP>J=N*eZj<","z>%\\kcS#","z7sQhSr#l$/.;^\'p\\A","*ErYF";"zp!kjgNNr:";"*Et==";"*gfZI";"zYDkF";"zXq?*G<]+>","*hXB6","*CPZXl+3=","*2zVI/kt=","zX^R$B","*HgzVWM==";"*+JANFM==";"*RFN7lg/5gv2cvQi=","*UvC1nj==","zQ+XXJ+4-","*Baj0Utl1","*lU2q","*nj==","*HQHx10ZU";"*CY0VdC3ywM==";"*Ams9/Vw=","z&rVh";"*Wt==";"zN\'q0rSt","*7LX+CnzIGgArDEicKz==";"*tTyNUDFvssK6yhyp3t==";"zpF^^Qk\'ip$[->qe4GW.EC5*V0-s0JBWhf-P.RDIiT\"lWWYY","*cZQSuQfoxcCUFwd4ZqFalVoz";"*2u71W2hdlt==","*jbY6SLN7+O3=","zjiO$25,-_b!S!","zg!tkiB(","*q+SQWKcl0OEGOmtR";"*rqs8XXDcScbM5EBFWM==";"*KJsqKEucRM==","*iiu4IwcTqeeQ","zN&f`","*74zmlb2myt==","*O1XrQ6fWhNX=","zAFT?6//n";"*2ZyB3M==";"*eftb7M==","*qCvJgGEc","z\\XG32","*4Gm2","*hDm7hUZo","zVfU%g1.;AI.WrTJ/<HDg5^M\"2o-U","*bPOehdNBbkFdVj==","zD;8sq820VJc1ZhpZFsjf=Vti[f=1;!i$T7u";"za@?c+lj*gb/fd@1";"*PL9p2JdfgdlW","*evck5gPF","zrB21YZ1";"zAuK","*wPO/";"*OFDfqh8uQ86=";"z\"oR^","*s03dPie6vZh=","*gjMFwekP","zNF^1QEEj-&fgdC;^/ZKl","zco(c8b4P";"z9&BYrQ)#\\A","*3nSrtUGgky4EuM==","*ht==";"*+YDb9E+tROh=","*LBQHFNTz","*TsLCeSrIOhekNM==";"*aemmtHQUZG4rYa6N";"*oyx9IS+zHhs+","zV2g<5D(*3DFm";"zgGLl7rD4RUc%bhe<t,4/>=0k)R=dn-@BF+t3U^=jr6)N^\\<","zH,HKP,!\\","z->#q6Zc4FU","*3AWoNcAPiM==","*Dj==";"zt`PUTp(";"z*Ime","z(.5ea5`8M*YSJjLiY";"zZC+6c!=sqZ\'b5f";"z?@o-<51>P-?F","z+Xg2;","z]Y%2-7]","*E8tLHWPPjM==","zc)b$";"z-+?\"jY2B";"*9JEEKXh=";"z2*<Y*F_\"=]RCRN?Zkk<60#","*11OARM==";"z-<^hdV:npuDgV";"zXLS;cjO1^6";"zoISQVqD)Q";"zWt:OY\'*W+LYh.","z&E.UT]tCL","*uHdmuwb=","*xsPCPI0/","z1mOAU03","zagc0@q?","zTJuRA?F","*1ZN1uax+";"z_H0*][2X(W[<";"*YRHgFXVK","*xeQVkmTm0Sy+TM==";"*CvuNcM2smj==";"zG*K9A)s@f","*cXkcVaX=","*1TIO2H5lRt==","*HgHVQt==","*Yp7Qtrx5","*FoBG","*v2Oxyf8rH26BoEHyV96=","zTnQR";"*9p8+yEPdzffBMujXht==";"zB;9B","z>6*mScr";"zJUL)9:@W^Y0TmrN","zqMbSd&-/2*msQ/n53\"ZHlXDkC@os.6Zl4s/YT?j";"zQ0sdc_UK";"z@-d.H(KG)9E>CQg#=";"z[FT28Z5g","z\'lGJr";"*oVi+ySQ=","*y/wmU8zBu4ARBYmu";"*DDxuopXoO26hiIxm12x3HE+GGenmxj==";"*KNvfVSLDoU0F";"zW*-Ch";"z,t","z(pmX(P=IS","z\'kRj";"z$49Nebh";"zD2(sK","*MKkmG8JY","zWp0k3hH+/pg8N/3*p+R)tZ2","z!gC&+m[c_Y","zpGtdQ","*ssZpWZKJFt==","zYuBRS9Du","*MbHI1PeVerhzMji=","z<M.Y78>:m]Ashc;0>dE+\"eg5qUlYimjPQNs3Et","*zT60xTM=";"*IkGAAF9PrC6vAYiCRwkDS/jHcRC=","*msPZ43BWF8S2","z6.c_iRE5","z;ph/-&KiqONO","zjXfQiVS\'";"z#IsPbU9CNm]9d","*IUn7";"z@H7D8","*rqe1zuT=","z54N&J#=","zcnj";"*MmdhcMh=";"*DI4520zzBeEObLT=","*TSuv8tiGVtz=";"*eSW/bvw=";"z<oL$]-8,=_cr","*Y/uX8OE6";"*WemyKq35GlPT","zhL88ia<5c";"*G39AxYxkzyBqOevN3j==","*StMQJsxqEEIG","*DM8ljvKU/t==","z`E@GfnVe","zlk4G%ui2X>eGeE;,c4*bG7","z\\t#","*I84=";"z:>L%";"zfr^Wq&2ge";"*yy69+tNQ";"*gM==";"zcR8U60eH<>F8ZIV/7if6ek$([jA!","zt[Z:DDJXCh`\"<","z@U)]B[A";"*vLDvy3Q=","*rBAYdRyDhw2K","zO/<CDg1o?iYF","*i5CvYACGG9d9va8O","z]&a8@Y26[kR6MM!BqA>";"*JdmXtuw=","*T1hvaj9y3ah=";"*mJZeqN9fj5W9ynEX4fxtVYUvrenH4j==","*VNgLHuW6","z:=6u","zkPR^N*IqEIdYl\\P";"*OzEYa6gx/30wez==";"*iMpp0t==","z2``]io\'6^>0h2MH>/@;:@FD(@+ksNS+;`<S","zqNt%dY0G","*4eCixwxR","zjb@1";"zUrT1@liK","*2GrpeiEDdt==";"*rKYRWneQu/3=";"z=#Ts73J8C6FK","z?K>SRCENsna@Q";"*HfHVQt==";"*0/5auZh=";"*SIMM5QX=";"zh<4)fXt";"*cxMizj==";"*mgQsMQizxEjT","zRoOs*ngI5e[Qu3t+j(hU*-.\\","zgBUnjR:)DpDh(4Ptp";"z:TW\"\\)7","zZ`cY@ZU","zL;M-0gU[8a\'Y:\"BaY","z&@C[","*q1Q=","*WmCrXkrAI1+Y+Z4nyWS9m6pDr+/k","z$O\"gC","*KBObqitYUqi/cyz6W1Sh3cU2W/XxDCMBjBfIOjGhNVIkp5lkEAL79BMveDxlRsQ/Z9Qqa34x6rj=","*+b/XPZbSCt==";"*v9Oxmt==","zE`rfjPO!A)lOe","zWpFsc","zM!7%k";"z`HbX";"*zCJD/Xa4ytQ=";"zY37nO","*VvqO9vb=";"z]f\'X><h";"z8!J";"zZ\"q$19^II-kQ";"z\'\\)S%ZAi8e^GugqcbAVDt@E","z$)/m(dc*";"z#,=B+X_2","z?D]]GnpIA`NA";"*ZQPDq52sF/UKPeeJ","zi^OF6$9Lu","zc$BA1.\"8g","zp42@bkWT";"z=pDgIo\\)&X:i";"*kemlgcC=";"*g0myI0bf4d1aivrQ40AZ","*HaRPeUC=";"*xrH236t=";"*v9ZOe+3kdYM=","*79jPMd0V","*0key2zLU/qv6";"*dPe8j6j=";"*DNYu","ziI>On\"rS&#At=UDn3","zY8Ic","*SrCXhCQJqbmSh3dW","zFDR3";"*b+iMW5atSuaAFjDDXwY/AKSrr3kIPcaaxdXP0b8NAri29ujxYmtPgHDOr585H6KeYz==","*a+EeH6UHLqANFUWXvwQ=";"*/6qPgNpO";"*0LlERV4=","zCo_4#EuG","zJt^hiY(";"zJ&A@cQ@","*/tLs/Vkkwz==","*tWEFoBhj/WQ=";"*oDTknzcEijDafG0J0Wx/";"*5P17Zu+JIrh=","zi!902GMf$`","*NmA1s94=";"*yXEDK7l96p2WC579";"*OsQRWt==","*eDrGgxvyFj==","z>ZZ!\"";"z!An6QONeaAE:q*]GU6c3";"zHo\'CEdb!n","zM!3::UWt","*nKAf4R3=";"*mj==","*+ka/IYk=","zZAhP#:7M6V","z:BrbU`YgY#TQdjMUmK";"*3QRMIgixgokVl97bLz==";"*IKVvTo7+5LvyPBMcsj==";"zD78;Z_2=eI.\\(*^2Cot","*Vvj5","zjB\'uCdDo","*cAZ1Nnt=";"zliKZYE.*";"zBp&T[","*LlVslb3qYM8wSCD4lr4=";"*BAM4xcXdyMly7FLb","*mz26MkCwgyoB","*IFlK4zPukqQ=","zE?fcu";"*6sA/bq9Y";"*JSIa0Lt=","*/pAMarMC";"zR0%b-8q";"zm?:+b3ISYEODcMUpcW6>CXT)C]9_d(\'FCIX!)!^`VMP,";"zE$?OA9gXj";"*2jqaJmry10/NDl66Yt==";"zoacJ";"*qsCbfYVZTlb=";"*pYFPluCH";"*AJf2g0RWAwh=","*43pzM2rXz8jI";"*sTVg";"*T5s13Ij=","*ZTcFCEa8";"*KdPXaXyW";"zQ3(0P(88RZA5++?OJgNQiMZ(C;*Pb";"*Vzih0T4=";"*8CKTqTQ=";"*hs79hGaRr8eEmri8HsQRJ912QpqXdlEOxASnGegle8b=";"*STpO2DIp5kkIFmz4Rz==","*dGq29YqxjM==","z]a)d*O]";"*Xke9rph=";"*Rj==","*VkzqggL/ZGY9ogRp","zRf=R";"*hr/c85LcRCa5G4W1Hik=","*iK8qSUits8qeTkjDI+IMK9cHxj==";"*m/X6QTM=";"*JifJJM==";"*eMUM2ilZNN4nQ0kyZwX1Tncfx6DbPG9Dfk4koM==","zebV-\\$oI","z-[*^%PU","z0dY$iQc=p?*<uN0<Q_4A@rGEZ4T","z!_eE:%,j?2Z1","*fbwtLj==","*HcjK7i0pCD2ZI8W+BuX=";"*SUj6Gt==";"*okCoz5dLv/UZgSbi1t==","z2_gR\"B\'&i`!bUA)V(QK6-E\',MjQ`Qj-c=If8!";"zPgNW:","z)4X5-C=@";"*RWg4IS1Flj==","zo@b&/1MuHa","z[X,`O3?";"*6sKH";"zqMb./._Hl:";"*XLooiM==";"*EyjOT2yp";"*4tQddz==";"*pR5sZ3HKMPtxGM==","*HNFI8Gq+";"z;>LdtdpI","*Ui+w6Bg92dD2+SGyGj==";"*4VPNlGRH6z==";"*gzXaJMsbo5wU";"*hkW6UM==";"zlmNE8>DXm-";"z!0eTn@Io90e:1","zH+A\"no`_1m-Hk","*Cv0TCt==";"zJVERCpo/l","*mPeNp2KnVd+5aqh=";"z;#n!D+&";"*bmQFjkJrQcfs8RhEE5fHrGb=";"*O5N7apndPfM2t7IkibFpV7Dc";"zqL[m","*6q4m3t==";"*GxQgPD7n4uw98fMBd6FyXj==";"z3@p<MYR?@e7IUoWea";"*b7SRoBDfdRlemFHa","zNPp,E((","*0M==";"*/lNm+mTdgmM=";"*8DDeS1Tm";"znZD%oN^:)";"*3V7RjMX=";"zVYo>u*-!","z56Y)2<M","*Y7SLmvXlKHVY";"z>T_N$","zlfKS.!7;E)#H5%";"zbX*LQ";"z<h%G[^TM@4","z?#b\'";"z6Q]Sk2!\"\"","z;WNW$G\"C","zOe\\3XG\\LL7!RK23mc\"#\'idf#0&JN";"zZ6b_";"zX^O;YJh","z&U+Y>*XRoG";"zS8Qulk+\'+BgpS3pguEQ\"","zX_K;m-K","zes09","z)2d?","zO$`9<","zXAJ4t","*vcNWqt==";"zg\"l@!","*cGusfGk=","z*W,1i","*QZDNHsKdB5vTW/nHgZrQIoOso7X=";"zfcLd","*B21pWfegwj==","*ZVqolV/h0M==","zOP+2*","zX;WZKE-W";"z?_:gZcS1O;lr","zt2u*BEh","z-%6#iU[+Sk+(@","z+m]_*2N5f","*cFDMVp6=","zq\"l)","zJ0cRG","z6T#S","ziL)iA";"*hpIOvvz=";"*2lJplK+qgz==";"z0$;G";"zJ[nV:5m!O";"zQ.Q\'M\\A";"*KD+lRF4h";"*o7Sldz==";"ziP)i;";"*BISj9hjKdM==";"z?iF28OYm;","*j3WXzaWOcL6=","*w+7z6HbJFUpMVc5a97aCUm7AxEhWDz==";"zEEGNob4\'um[<";"*RXUdRMX=","*CkaiFM==";"zn#","z?`HJ/J\',!=O2";"z#&N#Lk424T";"zL$=cH[_)";"z8)5Ak7n@]\"$;itC6#E)Gj?Qg_Wm>";"*Bei=","z6dDG\\s>RI?Lj8qtd4pHTT4YWD@hX&5@A)","*5LevhGUcVM==","z!Z<aO","z+r7LO";"*a5baOJ8/Z2gR5kC=","*u+707AOrKTCfrhDsaExaBCqM1z==","z=Q8r%UBCt)Nj@i","*FVabwlY4pz==";"*Ct==";"*tKwT0z==";"*3X1dJoLjJJk=","*vuT7ApQ4sIx2weC=","*L4QTPqMf3tiKXCRzavkf2DH5","zp>D0dSt";"*8NSxw+YNAScdEz==","zN8Q1,4>K@-";"zsQj-";"*C5WPCFFSaAlRTQdgenFZP0qR";"z),Rir","zF>eCfJspio81&r0A=)3";"zY-k0^o7","*Pzep","*KCpGDv4fWni=";"z/kC^O+qHU.";"*TFL8kp6=","z[.]6,BMIX#3]";"zfc<9_\'Z3e:+Y(Zj>(*","*Aaw7U24=","*G2NybRhG/XuMBBj=";"*lj+N";"zk!b8Z7^\"t,S/Q","z*dD>O.M!CsJICH[T<_75#._skt\'VqE1\\jI","*6s5JvQ3=","*BHT8";"*taNbRUi=";"zoS,44-BP";"z>h1K6S(;q?]\"6","*b4V1APz=";"z<?K@";"z=tLu";"*q2be9z==","z$\"+$cj*0E\'#u`HI*t\\","*0NR010ZU","zEmE\\S";"*8cSnGjVhPQUfgR6k","z#VLAt*9","z#)G8[@^9";"*hFq2jBLme8gKofD9t01KfCaniy9VD3TiLkOdfM1PbFKowSt=";"zobAP<!lO";"z*te:*\"9>l*!@juFEU<(3C1A&e=S\"3HAd$>GfNGp\'>5de5o\"Ft7_C7YaF`!";"*JlAA","*ucbpjH4=","zs#@\"\\edI/IlIRYDi(";"z;\\J\')i(?lMA?","*LZMSWtSnxrwPkj==","*wNWpIM==";"z/:qsD(]2`M3[V/*-K";"zZ./2F";"zWOpBiXt";"z?\'.c","zVAtZIZWn","zoRS>TO1qE!";"z0qm","z\"e-JD(m:gfNQ5J9Z@jG";"zPn_Q93&$p4C8D\',";"*UMyC0t==";"zYRruAj<";"*Ofk5MQYNLj==";"zQE<G>0J";"zB.FF3aa","*RlOEmr6=","*DaNzJ28BhVk=";"zWnZh","z=4+/C@eq,#@p!@2>J>Wb","z98[[8L3>_\'4T","*4MsuI20aPt==";"z&\\)3i";"z4NYA2Ja%?>,\"Rt732","zp<<1sDniQY7!X)*(=;!";"ziNrqa";"*ISYk5j==","zSnG","zRtlVDX7Ap`","*rOYPuUQ++bw=";"zBr<+";"z13Us5o7";"zk-=1A&X#,n#*R\\urB9)FHuc+XjN0[3P[$-^hdIV*:u_I-Tb]<+S\"k[hH3MdjrZo@HHI$FRD[<th4#:2Tjtki[\'!","zB=;:=Td3]=,b30PO==4^R!TptRGPE;SLAA8p1\'H","*XppnAcVR4z==";"*cYLo","*EYbTvo6=","z\"ZK^%#h","*fzA8Jy9R";"zc=F+3ea";"*g3IEXt==";"*kbUn8nr0","*ORNz";"*F4W9";"*5A4u";"zN?k3*0p#t","z;u.G/qj#\"(ZlQ\\3","zp$?i(231","zi-gr4";"z0MH[tt;a";"z)X_,7t)1]";"*QZkP0jo0+a8O","z(CDl%:sNlN^FD(;:c;SGSjn3p\\_0#YtJ+4M)E@^Pb_rccs^1-HbM";"zW\"nQ_*S47jXXJ@p";"z9ed&","zf)f!tJ*Q$M.5U=44Cu\'H8KM","zj[Ss","*Zd4dWj==";"*o5HjHNrj";"*R/oP7jb=","z3!ps27=<5e?@V","z[e.;E\\:#iPH=e*@1\"4;\"l[asl";"*E1znWAjm0ASX8a+9Hj==";"zT>m4-cD";"z[jokA.r(82[alg/=X7$s";"z>+,qH8j]";"z3ZQF","z=)O-","z33Y`";"*X7BjrwV7iX3vc3V7DaqJxM==","*HAbQiy1yaz==";"z&h","*YDlAU1Wr","*J02/LnKc","zEb\"Qpc(2H","z<\"0Sk@\'N1Wmi","*T/C1xXBCKLX=";"zt$dfC/4Fi";"*IiIktuCvR1KaIaac3SXciZIilG1cBBJ5Afp19qnzJfD70BUxgj==","z&5G?&/#","*aXf5Db5ZH1RqyvkAPbj=","z5VG?Raa";"*M5+HIjvPqPNp";"zmlUdRL<]c?r8=.VB=?%=kEVAc1kSeFFK";"zoTMg0bT","*yQSvAt==","*yFSsjs4=","*IUOO","*YQH7PPYPG1b=","z\"b_N\'5A";"z?P,\'bS3";"z[`/Q0La4WF9L\\DS0m7E^/lK)La+550%E_Q!5ctV>iDhJ-\"r","zSlS";"*v4Zu69xWQOs+";"zm]q5.oq9tUq?","*fcl1nKQewyw=";"*19OI";"*13/4XwZAHPKO","*sRwkDbe6";"zMuT=+eqlM!Y<IZ9M&Sb;.ti;","z+df30r@";"z.nc2U`&","*N+Fe4j==";"*lGxEfz==";"zg!sP>NB&,6uY?+4XS+>I0S0:hH/6","z!j+7O^le","*jIklQG7XYZOdrFi0iPNZqa4ZylIaRM==","z`AUU<*&&@","*hD06";"*0VU/";"zpFI:T";"zGc=U!BV%5P;(=!o","zGpQ(/&TG>QA,[","z(aCb9u7";"*PcAu","*RYyQgruKnIKiOE5d7uPCXscyKa5/2O6RpfPRrZJQeUlyx9HU","z]6A!u`8N","*lkdsqrk2AjW1Jt==","z9B>5G","zi6h5k/U[-","*qKioBSxJ";"z54\"F%","*7Frv9M==";"z`BWHi";"*HWD/e2127g2J7Gsh41/MqtvBkEUV7/2B";"zqVT_%";"z&mBe[","z;uXjY2d)J","*GOehHvMo/DQ=","zeL;;E=i","*YVzdNM==","*6Sxi";"*9YNKoM==";"zEQ,TJ%a","zsdr";"z+5uF*oH3","zoX[>:(#R","*8x/0PJeMLCukiz==";"*5TqQQ8HDL/v0wz/30a1z9Hkh";"z`!kXU\";b?P^J#%9\",(B";"*o3gW";"zA^=-D";"*RVB2+t==";"z,3";"*qq9P0t==";"*Mcd8rdB2","*sIdtx08GpCfEmt==","*3t==";"z)Ei@";"*pwepsL2X";"z@-t8TX69$A","*fyVoJOw=","*Nxd3L/2SVZCJGK4=","*qL4jl+vtv3I3/4fHDR1jVeA6xt==","z)SEU7Rq","z`Luf","zb=!:u";"z\'$]4Ian]BYNBGcT","*AekHOPSaZ2hxek4/3eT=","*nGIv","*XEUH9GCPjwByB0/K0Bk=","z+d`=sZ`9";"*r2EMvC18";"zg#%*:fhf";"*TMrBjSUDi72PXqF4Y1niQ7pQOssnUz==","zEPqu","*xXR5O6PdTR9T1VYIwJT=";"*OkJvXtLUit==","zl7uB";"*hj/CKXN7";"zC`+\"a9[#";"*Ds9XkEnZ";"*oELHDPogwWnLGt==","*pVl3P+t=","zZW.a6B$9";"z7^r#","z`bnI:6_0sE";"*ay5/gTm6","z>/d<","*gp7dBC9OCsQ=","*dM==";"*QL1MRn8V";"z=Z1G.h:Z*>?g]:#lZV","*2u5dEz==";"*iw3t4ilZ";"z+&!2","*FFsHzWvD/lAl","z$j^^O4tA3-#iY";"*4bDLn2Vn";"*OK1HUj==","*M9t8xt==","zoE1Tu<*=cX`<l","*evMi1Z3=","zB<KEI(]#&C;sRH","zB\'h=n87";"*xpO7lM==";"zR/,@TA1A*@YO_";"*OX8OxaSwi/gS";"*fAwrnM==";"*WsqP7j==";"*PRkwQFDm","*mveAnOB3DFj=";"zig\"!pC1","zq\"X=(6@!HjNCPNuMY=b1<:6WU%]k#TrE\"R=6BpacLMggA]m","z,%*@L1*AIh>*)H2","*qF3OGyw16j==","z?gLRPp,<EL","zVLUJ!46_R-/-Q6.ee,Ldj\\J+/bT";"zAW#m_,!%\"","*724wv7fwmBJtOt==","*IOvKptcLWfyBOM==";"*JbN4Pbm4Lt==","zAb9bMt4u8","*doTYoAGa","*TyFuGj==","zVn69<D9Vm\'H1","zmNdkE";"za<3R&L&r";"*Q5gdnqzx";"*ah3gW6f5";"zo>!Z4","z\\O";"z6,bL\'5t&QC@d(K=@b]OR57ehburC,","*B/Mzgd4=";"*2xrU","z+snWQ?FpN!","*qztyMM==","*JkAQJ0M=";"z+kIF6$#X-Kt.1Mq21";"*0FY+jpgcNrj=";"*Q8YDVtj=","*MPdjcWMB37Lx";"*uuxiAwi=";"zlm(X?k0:#UFK","*YU02Cbk=","z/*+RI(F";"*KCI2Gp6=","z%H42O";"*COoac/A2Fit=";"z`-\".4$p0","*cruxLYOnnfWjBt==";"*JoxI46qOWubDAPQzmz==";"*zDR0s2mI","*64CkoG9TzNtGXiwi","*gFwg3Ck=";"z;.Yg3)?s6Cbo,)","*u2U3XpqZ";"zNVQ\\I%)%ee#]EmVr]F2q","zYr;<8a13(","zfdaK,A9f=t`4@gMW3kijpY","zo_ke&g<l_5";"za/VY7N:jV","*a42w0Sk=","zUQY,*Or#f)=>nV";"z0$:Fc0tFEof#","zc8_Ok@Y","*cdCU","zk>R.+#eYkN";"zoP.lsZ!?p9%\'p","zT4ZemgO";"z>+*G^";"*s2hcnxEA+MTxSuOt","zJ;R,KRq";"z?0N";"ztT<Dmuq(h";"*jtv7ymHnot==","zM:jKn2`F";"zlUYA-";"z)3DE";"z^FjTYPMN","z1\\*.B4T";"*lG97wUi=";"z=Q#L]:6T9","*57fWDFd7jOYBkrS19B8HtnhOFi5XhVf7ILnr";"zR$4N";"*xgjhzBs7GOxA+vDOX4T+MQwc2QF0et==","*Eccq";"*EuKd1vz=";"zhi;;1d1Ngm","*e4v5VOcf0M==";"zC\\7.nq\'HO","*+yWf";"*2anR";"*rjr6rz==","*oJ6+";"z7nu@aF_AP","*Bg4aOMhc","zi5P\'EPhJs9","*GXScRoHW","z16d7.VB\\0l","z$Cd<j","zAp";"z?LgW68:9";"z2A//MJ6N/7kXq-A0;t:j>g(,9Z=o,Rj[YBGNML\"#2.FiS=Z","*3XNLHhvbakQ=";"zU@";"*asftqHOKLz==";"zZ\"k3<JA5$HAidQ@rH*ge";"*k0cZRM==","*kXiqhPk=","*6HioZAHg1j==";"ztR<R\'2LU4&","z9ZuB-","zs,-@HJu+qK&m/^=L1";"zYCh";"*o58J","zVb%?ggGn6";"*T1qP5TbNYYM=";"z=8R3\'";"*ykAPu4een3Sw5umhxCT=";"z0M,";"*Getlkl5HBX6=";"*HWTXBPi=";"zne+\'LeR8H^f<W\'u\"o,T`Cil[7Tq\\","*otbz51gr1zz=";"zU\'\\tj","*kea2lki=","z-G]b&2%5";"zG]D/pCk";"zQADaI";"za*[h6";"*TrG+iI6=","*3vn/9t==";"*FANbrDz=","*2xhVIDeH3j==";"*qtoi0vpdgj==";"z,_%d@i(";"zTP8<q4/1LBGLe?%%(";"*AREjkxN/Fz==","*lJJNOl82TfgoAiP2wj==";"zVBC#b";"*BlsUrlgFtIwjfzgmHt==";"*zYU81699EeOmBWTDZsyn4zF6gs/lOvC2","z=dd4nE/qB","*o7b4NyNA","*lMKROAT=","zVg:]","*M1GTX9qog5AToyP3+z==","zV:P?Yn/?e1";"*UNXzej==";"*l/bgn5envDM=";"*hhZUmwk30z==";"*/p1NBpXeYEt3";"*qY0awz==","zR\'AZ2+!WSE";"*JgBD7gWQzM==","zUVH;";"zU4pu<lr";"zBs91A";"ze[lpQ","*iJTtkut0cEOq9YSqst==","z;l\\Fudt","zhllC@Zh6";"zd#(`Y]u)[Bn*q5cVW6[PBiC1JXt","zTD","*ykjhss8w";"*91Oc","*HL6sQVxFr69XkonD";"*GUGiFd7dzocF";"*ZgaXNq4xOMnjjVIp","zRTltoipks&";"zuq","z,:r[k7YP";"*2BxHFsuq";"*fj==","*7dKk","*t0X8xgzSRhCXWxz=";"z0*(6I`\\7","zn>`K";"*j5xrMFb6knT=";"*vMv0nMs5";"zm#3cEZK";"*qHxeLM==","*HC7hbnkFAVcLpRGsut==","z\"Ti&?9Y#bQ","*fJhzZHmVs4a2j8GxEM==";"zHk";"*1yZpolDNGt==";"*6mg4";"zT*eb,0u=","*Go8CFdqovewvWwdORM0E4Gigo76Dy9NNIb5UIJPWSxz/dae6fmm7iOV7MTwMeT3HFiVTPLZyPzZ0JkLu/ny/nsHSKoS/jG5NYEAC7fS0tJ+jvS+k5NhQv+CA4xyg6zgbjPHYUWCE+7yD45Q5ftVAJXDWJOeTT9bIMvfzmQrd6fY7odpUzHomcvqu0hdy";"*HM==","z3I0";"z\'qA2","*AM==";"z44FQ","*+MztPBIymRZb91c3cj==";"*HgPuzS76oP3=";"*HedRLo8U7t==";"zF<1PQD5a\\","z475qgOoHc";"*zz==";"*TE7w","*ctQ=","*apKq67fI1pnwWHpqZD2wQppV4j==";"z!o4*D#$?";"zD#AXWMR1$ba(7(]`*T","*0Z9EgbOsNxTn";"*11xubt==";"*xuwOXZEUj+b=","zWhFW\"4eiL","*pRl7fwX=","*E1QXFmzc";"zY==F?`IZLr3moIs";"z\'eT@";"z:Jg\\5ZhiZSj]_u";"zJ0D=Is5ZPr6e";"*DiKnUYsqUxs6Yj6=","*Ugnro9/9YOU+LM==";"*m07L";"z6MTeHZa=XS8EIUK<Z\'";"zS+.q*0DqH";"*frbE05lUIGqi";"*zpTanbvSoMQTpt==";"*KjKTGFYCet==";"zL][BNF1";"zeO^l7";"zP\'FlXHk";"zgaE>j!:E\"-1Q";"z]TRp`;-&","*qpjzInUpcPj=","z6F?;s\\=#Z*)`BYnZcu";"zg9s[<JeO<","*BeXhqyekauj=","z\'M7<!uqdB";"zCnD9\\At_1626%^0","*vnt0Uz==","zD=?*3";"*FaoM","*sOotWYj=","zZ>7U\'R^(>AhX>>","*SlUHlKCvmCey1LM=";"*A2oQSSSmCbdfzcH5dQjWc2K+R1+CM+uaTIi=","z?(&bq+E*0/PqFG0MtAYZ","z\"_V\'`!=";"*r6T=","zjT^";"*q5qcRx49zUZf6ysOr/BU","zG\\-$S;3","z$nP&q\"ZA^[BM$9-i&j>;;t";"*VtcA";"z;jB!*6q\\O";"zLduH3\\$0","zJC!4TnmR","*CZ+90qkPCt==","*ctF2Ot==","*JY97lB7VyN120M==","*FkiYCj==","*Ig4=";"zFWpsqkQ","zS[d9dasY?Pcp<ACMct;>";"zmXc4X","z8c`^V";"z!;5=?]K","zq$-Ts]^k<Q";"zW>L]";"zT(lE[n8Jg2","z4(%-Y[;?","z#nCQ&C[n";"*ZpPkfJDysVi=","zr?`&^UjRt";"*0lqU","*LQVPkSUZ","z`W=tG8\'/ajP\"l9Uf#","*iCsv+hjdfWGPAj==";"z#f;Y_]#?d";"*KQ2FP4BCqbPbnEhogH/4N9kPMM==","z.Z;$";"z^(o:","*Tdsv01xB","*qIXL";"*3nZQlz==","zOi&i,/#$";"*Ydbj6saBFMEUN4t=";"*RQEVEMj6OjXn5ciT5f0BWM==","*Ov/NxggW";"*FGsz";"z[]YgT3:/da#2[AE";"zrDWa;dB`p";"*I8nK24ms";"*7A043j==","*hPUxNt==";"*tt==";"*qe9A7vHB3pQ=";"zDqJs48S*f21r";"*16IfBG+9UIi=";"*cRX5Gj==","*oGMZ4QJEDTlq7g27J7w=","*mi6BIHbbnxbxMW1nFM==","z@,Dg4)ch#?";"*fu1U8z==";"zW3au\"MMc";"z>/267\\o*hFbDh";"znoa$kl4EmpVMe$5bp\'","*Y1UHU89QrRFZGS8bqWSAmff/eSh5mt==","*wR5Uoj==","*BKK/GXC=","z\\Qts0Ft]","zb*3","*SUUuY4S1AyhKYtmC","zTBh","z`DJ=C>?W10`mJk","*dotDfta5PUUg9IiGVM==";"z$SGm<$o\'q2";"*QJJr6t==","*86rsVpxLzM==","*gnpWnI6AiibXoxZ7ND+1","*0p69HoNctM==";"*0sqzBj==";"z5NXL$","*pkroSM==","*McKjZ1J2UtHy","*v8T7","z\';.XZ>AKH4";"z%jciP=WBE","zPQo!X","z@8W?\"ZiWW","z5JdU-Ofs";"*lzdw3jNYl/+Z";"*jg/fZgSdiSM=","z\\hamSW\\>";"*uSRO1Lw=";"zQU\\>tAh,HOTr";"*mMBg/IxxvcSykM==","zARC>";"zWU/@aho+Z1n,0","zNA;9C(TZ","*LlOer57QQZxVIM==","*xdPA01b=","*R/oO6jp2rz==","z[nYaNheAr;n7QQ^","zG#tr]hDOW-CU";"*YFeKy1bICCCbmM==","*R5WDxs3r9FeAcAja9sz=";"*s0oldj==","*YnkvDyS/rhKOlayP9M==";"*a48V58h=";"*SFn6rdJs","zOG\"o%n!j<`0Q-)9";"*FcGz","*sDpXPmNucE9N5KoXDUj=";"*e/cYH72Jqjxe/aMM3J7gb0Qg";"zHbi";"zX7%g","*7xtXEgw=";"z!;Ip6","zF<Ta6","*4JFhqM==","z=--DcYF","zi-dGB3(_m*N7J";"zDM&Bfk\\,p</IZJe+)hk6MFV","*1hauaUk=","*OJYycB6=";"z-2r%7RYO","*5nvdNj/o4EDT";"*TklhxhJnto7emORa","z$mL[h,qO";"*rAZEymA5SLj=";"*vOKVCCSWEt==";"z$A";"z2EjuGu%K","z(M?X5`=jEsRPH2,","zd6/rr*9F`bt`l`1X(?kipJN*0\"lbdS:kOO6:67%";"*zaC9eEVnVM==";"zl`1\'g\\a\\<eeg]";"zCOL#G`&","*HwrBTsoYUj==","*MLD/HsNqvz==","zui-nL9rQ^Z","*mTOLW3VdhmI//81Z719UT6RgphB3Ge0LQpK5OrKAPNlZxGnkEDLHjzW9k4rLa/6XEJsjnKZYsTMTtX6JrIi=","z$2Gl3\"5c#2","zVOLn8S\"r\\";"*IOrC7ucm14RO6PRCWj==";"*1ox0";"*N/egM0tyaoZb0mh=","zn=N&Vq0CY8","z2V!FC8eFKN";"*okzUgM==";"z?El$s2iTNe-k";"*U5b=","*fnJN/ofvbL3=";"*MV8UrYQC","*wV9nrATgRj==";"z\'_SfS+<;$k&H&+2*D";"zML%g";"*OIuAU+pqP3j=";"zaN-94BoQ^ai]auVXGF=If3=","zA7h";"*tdTbU14=";"z:si";"*dVCLEFb=","z729;O","*FUA125QCqfYrMVQU+jGTOZXKwQ+6XkHfwLyUe3hHl0dy";"zaqln=p:^^/Ep?]j\'pP^ALB%J,2;4+mf3";"*PGvz","*UARM1pFnRj==";"zBHRV^ZlJBZ","zlXggr:p\\d";"z5=oK","zWe@ls9GHO","*hiWkgZ4=";"z1,.B2BR\'F1WZiP","*U2zSdb9SAuGHYXt=","zr)rmAg0n,J","zoFA(Z),1";"zoI/3$\\4=BDNn.G@5$^oYN:4\\H*p\'SW<\\RfMiu7qki<\'S35O";"*2TIgBt==";"*5L128z==";"*oM==","*TT4G7e+PP/3=","*Nz==";"zW\'iN\">E?f+4M6","z86,L1L1","zH*<No^%";"z&0Z/gd$R","z+un\'i$H39r^L*/","z:\\\'XB";"*A7/lkqdJ","zS5Wt%Q*V";"z(\'U7ee2=","*x0msCt==","z>#JiR=Y-A#bItld,(#NO1)Yq\\QWKo#Pd0T:XQg@k>qLiWi(";"z]s8*l";"zA!q<";"z6BFkj4)i\')rDR>3=k<7<Xf,*lJ;Vf)G&7\\J","*wOhVhfcl";"*Ss8FKlCE";"zHFfS3cr","*nfDAwRj=";"zW<","*xO8bUfwTCqB85FgxPEVp","*mk9W9an9dVWSdt==","*MPamwq3Ku0lvTVFROO4=","*UEa9kz==";"*bM==","z2r.1<a(","*ebLZ","*I31Z7TdABj==";"z)O(n^C(Hu";"znbEM<";"*3p1DCKj=";"*4tm+nt==","*Oz==","zq8uC*uq","*I7/u";"zmkDEUF[@MQ";"*HLsR3XES","*2eHak8OJiLlv","z`^uDR$L,";"zj\"[JB`rF+(Jh";"zn0YWdCB-8\"","*vsOiuhpi9FllG/qmj6US";"z\'1=HC-uYY;iDG.%","*6bWGeJ3=";"*JgBfHmz=","z>MIE7Ra\'t[&13D(_f@","*yVSNPj==","*QfbiQpTEMAS++r21";"zL!52","zq3[:`$pL%dT>C=%nlg","*cwXh77eq","z]4tFT&f]!-CrL7aB]\'mhpqX/aZ48jPft";"z.)=AbbImR_E\'c9=","*R3qGsxAomri=","*VQ0ca9ehnPG4414K","z@[PH.-m>o9W2OWeUi";"z5YB3N","zr*mkU789sKV]";"*8qAWPgj=","zQM%";"*fJcwONEy/BWaTn+XOOw=";"*SEMx","zd@rsU.r!V*?(";"zB1tSS","z?1pj*;Jt2";"*7WfqCz==";"*dfwdOIOHopOzLaNI+t==","*GMNFZRi=","*AB2etz==";"*VxJnCz==";"z*][J[31mZ","zFq;</i%pl7cc_BZ","z_`g!r,R1@";"zP\\N1\\]FV4HE7K7","*ObqDrFx6Qz=="}for K,I in ipairs({{1,4869};{1,4726},{4727,4869}})do while I[1]<I[2]do M[I[1]],M[I[2]],I[1],I[2]=M[I[2]],M[I[1]],I[1]+1,I[2]-1 end end local function K(K)return M[K-14342]end do local K=string.len local I=math.floor local u=M local p=type local k=table.concat local C={["*"]=74;A=51,["7"]=60;[")"]=43;["]"]=8,J=41;G=52,I=83;D=75;T=38,B=0,["."]=59;["\\"]=73;["6"]=6,["4"]=68,Z=17;["5"]=19;C=53,P=71;t=42;q=33,o=7;E=50,["3"]=69;["\'"]=61;["["]=46,L=44;M=11,["1"]=2;["9"]=20,[","]=4,["="]=39,["!"]=5,W=37;["+"]=79;f=58,K=84,["8"]=34;U=57,["`"]=70,[">"]=15;b=77;l=56,["/"]=67,["0"]=76,["?"]=63,n=31,S=40,["\""]=65,g=1,i=72;_=28,F=26;["<"]=23;p=36,["^"]=12;c=47,["&"]=32,["@"]=45,["%"]=18,j=55,d=22,H=80;["("]=81,h=66;R=16;["-"]=62,u=25;["$"]=64,m=30,k=29,s=82;O=78;r=48,[";"]=49,V=24;N=10;["#"]=14,e=9;a=27;Y=54,["2"]=35,X=13;[":"]=3;Q=21}local l=table.insert local d={["3"]=60,C=56,F=50;M=32,g=19;J=58,W=39,y=1,["1"]=55,["8"]=59;["2"]=23,Z=13;a=41,["4"]=20;w=4;S=15;l=2;c=18,O=29,R=54;["7"]=34,t=48,b=8,Q=40;K=51;s=21,["6"]=36;E=7,Y=31,d=38,U=17;f=35;B=37;o=5,e=11;n=57,u=22;r=62;N=63,L=14,i=24,I=53;H=26,["5"]=46,["+"]=6,p=30,z=16,["/"]=61,V=33,["0"]=27;x=25;h=52,T=28;G=3,X=44;m=9;j=0;["9"]=43;v=45,A=47;k=12,D=42,P=49;q=10}local e=string.char local y=string.sub for M=1,#u,1 do local s=u[M]if p(s)=="string"then local p=y(s,1,1)if p=="*"then s=y(s,2)local p=K(s)local C={}local V=1 local v=0 local q=0 while V<=p do local M=y(s,V,V)local K=d[M]if K then v=v+K*(64^((3-q)))q=q+1 if q==4 then q=0 local M=I(v/65536)local K=I((v%65536)/256)local u=v%256 l(C,e(M,K,u))v=0 end elseif M=="="then l(C,e(I(v/65536)))if V>=p or y(s,V+1,V+1)~="="then l(C,e(I((v%65536)/256)))end break end V=V+1 end u[M]=k(C)elseif p=="z"then s=y(s,2)local p=K(s)local d={}local V=1 while V<=p do local M=(p-V)+1 local K=M>=5 and 5 or M local u=0 local k=K>1 for M=0,4,1 do local I if M<K then local K=y(s,V+M,V+M)I=C[K]if not I then k=false break end else I=84 end u=u*85+I end if k then local M=I(u/16777216)%256 local p=I(u/65536)%256 local k=I(u/256)%256 local C=u%256 if K==5 then l(d,e(M,p,k,C))elseif K==4 then l(d,e(M,p,k))elseif K==3 then l(d,e(M,p))elseif K==2 then l(d,e(M))end end V=V+K end u[M]=k(d)end end end end local I,u do local M={}local p=0 local k=math[K(18431)]local C=string[K(16545)]local l=math[K(18912)]local d=table[K(18853)]local e={}local y=2 for K=1,256,1 do M[K]=K end repeat local K=k(1,#M)local I=d(M,K)e[I]=C(I-1)until#M==0 local s={}local function V()if#s==0 then p=((p*49+15512821545071))%35184372088832 repeat y=(y*250)%257 until y~=1 local M=y%32 local K=13-((y-M))/32 local I=(l(p/2^K)%4294967296)/2^M local u=l((I%1)*4294967296)+l(I)local k=u%65536 local C=((u-k))/65536 s={k%256,((k-k%256))/256,C%256;((C-C%256))/256}end local M=#s local K=s[M]s[M]=nil return K end local v={}u=setmetatable({},{[K(14627)]=v,[K(15693)]=nil})function I(M,I)local u=v if(u[I])then return I else s={}local k=e p=I%35184372088832 y=I%255+2 local C=#M u[I]=K(16265)local l=63 local d=K(16265)for I=1,C,1 do l=(((string[K(15414)](M,I)+V())+l))%256 d=d..k[l+1]end u[I]=d end return I end end local p=game:GetService(u[I(K(17500),17526148906946)])local k=game:GetService(u[I(K(18633),33857186691883)])local C=game:GetService(u[I(K(17834),486419890629)])local l=game:GetService(u[I(K(18681),26221575561060)])local d=game:GetService(u[I(K(15074),25958500785775)])local e=p[u[I(K(15635),5780128634119)]]local y=u[I(K(15320),9833627722694)]local function s(M,p)print(u[I(K(17320),15083311707871)]..(tostring(M)..(u[I(K(16863),33748735457990)]..tostring(p))))end local function V(M,p)local k,C=pcall(M)if not k then s(u[I(K(14535),19221638989293)],u[I(K(16304),14447637148815)]..(tostring(p)..(u[I(K(16171),33625251379795)]..tostring(C))))end end local v={}do local M=55 local function p()local M=e[u[I(K(15792),12711343631934)]]if not M then return nil end local p=M:FindFirstChild(u[I(K(15919),5577185236042)])local k=M:FindFirstChildOfClass(u[I(K(16714),28701994870890)])if not p or not k or k[u[I(K(16484),32489197860401)]]<=0 then return nil end return M,p,k end local function k(M,p)for M,k in ipairs(M:GetDescendants())do if k:IsA(u[I(K(18634),6479155894162)])then if p then if k:GetAttribute(u[I(K(17261),24116977358780)])==nil then k:SetAttribute(u[I(K(18577),25573015706888)],k[u[I(K(18444),9820742427578)]])end k[u[I(K(17957),5520275182613)]]=false else local M=k:GetAttribute(u[I(K(16897),25594491198748)])if M~=nil then k[u[I(K(15537),16890474347890)]]=M k:SetAttribute(u[I(K(14887),3605735083294)],nil)end end end end end function v.slowTo(l,d,e)local y,s,V=p()if not s then return false end pcall(function()if V[u[I(K(15473),9695110800197)]]then V[u[I(K(14842),3225618877372)]]=false end end)pcall(function()V[u[I(K(18150),27008652337729)]]=false end)pcall(function()s[u[I(K(19184),16734777031905)]]=false end)k(y,true)local v=false local q=math[u[I(K(16446),11169403316386)]](20,tonumber(d)or M)local h=((l-s[u[I(K(17312),30766863413229)]]))[u[I(K(17151),18161823466002)]]local L=math[u[I(K(14787),16633842220163)]](h/q,.25,30)local S=os[u[I(K(17400),35117798064066)]]()+((e or(L+6)))local Q=pcall(function()local M=C:Create(s,TweenInfo[u[I(K(17914),21652664667845)]](L,Enum[u[I(K(15361),19298950759989)]][u[I(K(17616),28141484533344)]]),{[u[I(K(17506),6215007344284)]]=CFrame[u[I(K(15445),10753852548895)]](l)})M:Play()while M[u[I(K(17116),24092280543141)]]==Enum[u[I(K(14745),4077122129621)]][u[I(K(16634),597018673708)]]do if os[u[I(K(17390),18660054877154)]]()>S then M:Cancel()break end task[u[I(K(14624),15459132815421)]](.05)end end)pcall(function()s[u[I(K(18488),19967912331428)]]=Vector3[u[I(K(16837),17929888153914)]]end)k(y,false)pcall(function()s[u[I(K(18413),18562341389191)]]=v end)if not Q then return false end return((l-s[u[I(K(17401),34128851663912)]]))[u[I(K(16870),19957174585498)]]<=12 end function v.char()local M,K,I=p()return M,K,I end end local function q(M,p)local C for k,l in ipairs(k:GetDescendants())do if l:IsA(u[I(K(17414),9193658065266)])or l:IsA(u[I(K(14843),15622346553557)])then if l[u[I(K(15200),15284107556762)]]==M then if not C then C=l end if p and string[u[I(K(17687),12214185995375)]](l:GetFullName(),p,1,true)then return l end end end end return C end local h=q(u[I(K(15842),33734776388281)],u[I(K(15123),20048445425903)])local L=q(u[I(K(14435),14497030780093)],u[I(K(15081),11249936410861)])local S=q(u[I(K(18701),14500252103872)],u[I(K(19049),29293644671633)])local Q=nil do local M=k:FindFirstChild(u[I(K(17909),19223786538479)])local p=M and M:FindFirstChild(u[I(K(14485),27303940350804)])Q=p and p:FindFirstChild(u[I(K(16969),20574594976473)])or nil if not Q then Q=q(u[I(K(15370),11707364387479)],u[I(K(16795),2244188899370)])end end local X={[u[I(K(18706),33533980539390)]]=u[I(K(14672),18153233269258)];[u[I(K(16587),7077248342463)]]=200,[u[I(K(14480),11479724173763)]]=false,[u[I(K(14981),67647799359)]]=false,[u[I(K(17602),19070236771680)]]=false;[u[I(K(14395),19704837556143)]]=false,[u[I(K(16410),2568468826456)]]=false}local z={}do local M={[u[I(K(18595),31215701193103)]]=false,[u[I(K(15749),25433425009798)]]=false,[u[I(K(16889),30574657761082)]]=2.5,[u[I(K(17716),17871904325892)]]=true,[u[I(K(19033),26366535131115)]]=0;[u[I(K(18713),30948331319446)]]=0,[u[I(K(18160),15358198003679)]]=2.5,[u[I(K(17863),31289791640020)]]=true;[u[I(K(15533),26792823644536)]]=60,[u[I(K(14343),5273307026223)]]=1}local p={[u[I(K(15604),13351313289362)]]=nil,[u[I(K(16776),27350112658303)]]=u[I(K(16265),388706402666)],[u[I(K(17409),16433046371272)]]=0;[u[I(K(17298),28519453190080)]]=false,[u[I(K(16494),20978334223441)]]=false,[u[I(K(16895),15432288450596)]]=false,[u[I(K(18673),30585395507012)]]=tick();[u[I(K(16262),18843670332557)]]=tick(),[u[I(K(14386),23478081475945)]]=false;[u[I(K(15603),12816573542048)]]=0;[u[I(K(16511),1587038848454)]]=nil;[u[I(K(16226),1477513839968)]]=nil;[u[I(K(17739),12958311788324)]]=u[I(K(16265),22285117903122)];[u[I(K(17717),762379961030)]]=false;[u[I(K(15428),2097081780129)]]=false}local l=false local d=0 local y=0 local V=0 local v={}local q=nil local h=nil local S={0,.6,1.2,1.8;1.2,.4}local function Q(M)z[u[I(K(14421),20299708680665)]]=M s(u[I(K(18164),32101565232328)],M)end z[u[I(K(16533),14127652320101)]]=u[I(K(16102),16700416244929)]local function r()if h then return h end pcall(function()local M=k:FindFirstChild(u[I(K(18967),1862998918855)])if not M then return end local p=M:FindFirstChild(u[I(K(17945),5863883052373)])if not p then return end h=require(p)end)return h end local function n(M,p,k)if not L then return end pcall(function()if k then if L:IsA(u[I(K(15881),1920982746877)])then L:InvokeServer(M,p)else L:FireServer(M,p)end else if L:IsA(u[I(K(17641),30919339405435)])then L:InvokeServer(M)else L:FireServer(M)end end end)end local function O()local M,p=pcall(function()return tonumber(e:GetAttribute(u[I(K(18231),32242229704011)]))or 0 end)return M and p or 0 end local function Z()local M,p=pcall(function()return tonumber(e:GetAttribute(u[I(K(16488),29943278300398)]))or 0 end)return M and p or 0 end local function W()local M,p=pcall(function()return tostring(e:GetAttribute(u[I(K(16775),23637000115709)])or u[I(K(16265),18788907828314)])end)return M and p or u[I(K(16265),30880683520087)]end local function t()local M=r()if not M or type(M[u[I(K(16493),29709195439124)]])~=u[I(K(16223),3010863958772)]then return nil end local p,k=pcall(M[u[I(K(15137),1232693232764)]])if p and type(k)==u[I(K(18972),13227829211167)]then return k end return nil end local function g()while#v>0 do local M=table[u[I(K(17348),23215006700660)]](v,1)p[u[I(K(18854),26916307722731)]]=p[u[I(K(18055),15828511275413)]]+1 p[u[I(K(14905),9918455915541)]]=M[u[I(K(16810),33822825904907)]]p[u[I(K(18616),13735724593656)]]=M[u[I(K(16366),7754800110646)]]p[u[I(K(17821),11296108718360)]]=M[u[I(K(15060),32313098827149)]]p[u[I(K(14751),32178877003024)]]=M[u[I(K(15192),21252146744656)]]or M[u[I(K(16883),30761494540264)]]p[u[I(K(17718),15127336466184)]]=false p[u[I(K(16979),580912054813)]]=false p[u[I(K(18213),32973470201844)]]=false y=0 p[u[I(K(17375),10958943496158)]]=O()p[u[I(K(16922),26324657921988)]]=Z()p[u[I(K(14758),12455785278800)]]=W()Q(u[I(K(15690),17691510194268)]..(M[u[I(K(16931),18101692088794)]]..((p[u[I(K(18331),18811457094767)]]and u[I(K(15403),18341143823033)]or u[I(K(16265),9946374054959)]))))return true end p[u[I(K(18558),26247346151292)]]=nil p[u[I(K(19061),30913970532470)]]=u[I(K(16265),4145843703573)]p[u[I(K(14913),13195615973377)]]=false p[u[I(K(16451),18304635486871)]]=false p[u[I(K(16989),10915992512438)]]=false return false end local function J(M,p)if M and M[u[I(K(17912),29385989286631)]]>20 then return M[u[I(K(18455),12671613971993)]]end return((p or 0))-3 end local function U(M)local p=e[u[I(K(15061),22233576722658)]]if not p then return false end local k=p:FindFirstChild(u[I(K(15286),11910307785556)])local l=p:FindFirstChildOfClass(u[I(K(18728),34027916852170)])if not k or not l or l[u[I(K(19003),13873167741560)]]<=0 then return false end pcall(function()if l[u[I(K(17682),35169339244530)]]then l[u[I(K(18451),19217343890921)]]=false end end)local d={}for M,p in ipairs(p:GetDescendants())do if p:IsA(u[I(K(16311),8801730338821)])then d[p]=p[u[I(K(18624),11020148647959)]]p[u[I(K(18501),16875441503588)]]=false end end local y=k[u[I(K(16731),27182603821795)]]k[u[I(K(17460),15496714926176)]]=true local s=pcall(function()if X[u[I(K(14916),18536570798959)]]==u[I(K(19068),10822574122847)]then k[u[I(K(18071),14611924661544)]]=CFrame[u[I(K(16764),18750251942966)]](M)else local p=((M-k[u[I(K(14673),34702247296574)]]))[u[I(K(15621),11332617054522)]]local l=math[u[I(K(15310),13465133396220)]](30,X[u[I(K(14872),1043708904396)]])local d=math[u[I(K(16739),147107119241)]](p/l,.2,12)local e=C:Create(k,TweenInfo[u[I(K(16826),22120830390393)]](d,Enum[u[I(K(15207),25603081395492)]][u[I(K(18241),5739325199585)]]),{[u[I(K(14658),7384347876061)]]=CFrame[u[I(K(16307),30235344989694)]](M)})e:Play()e[u[I(K(16030),17398369730379)]]:Wait()end end)task[u[I(K(18348),16911949839750)]]()pcall(function()k[u[I(K(14737),14804130313691)]]=Vector3[u[I(K(15309),24049329559421)]]end)k[u[I(K(17490),28491535050662)]]=y for M,p in pairs(d)do if M and M[u[I(K(17446),24516421507376)]]then M[u[I(K(15295),25001767623412)]]=p end end return s end local function P(M)local p=(M%#S)+1 return Vector3[u[I(K(16139),25617040465201)]](((math[u[I(K(16686),26341838315476)]]()*2-1))*.5,S[p],((math[u[I(K(16096),7709701577740)]]()*2-1))*.5)end function z.start()if not L then Q(u[I(K(15927),16063667911280)])return end if tick()-p[u[I(K(14927),19737050793933)]]<4 then return end p[u[I(K(18033),283476492552)]]=tick()Q(u[I(K(16690),8953132556434)])M[u[I(K(18472),22735029457589)]]=true n(u[I(K(15105),31532464698038)],u[I(K(15405),32274442941801)],true)task[u[I(K(15009),31711785055069)]](1.2)n(u[I(K(15004),7909423652038)],u[I(K(18873),23759410419311)],true)p[u[I(K(19151),28786823063737)]]=tick()p[u[I(K(18787),4735345955130)]]=tick()p[u[I(K(17437),26949594735114)]]=true v={}p[u[I(K(15543),6412581869396)]]=nil p[u[I(K(18240),12151907068981)]]=false p[u[I(K(17102),3160118627199)]]=false p[u[I(K(15896),8606303362895)]]=false q=nil y=0 V=0 d=tick()+4 Q(u[I(K(19103),29838048390284)]..(tostring(M[u[I(K(16355),22468733358525)]])..u[I(K(15950),19411697092254)]))task[u[I(K(15342),6887190239502)]](M[u[I(K(16650),31673129169721)]])M[u[I(K(16387),606682645045)]]=false end function z.stop()if l then return end l=true Q(u[I(K(18857),1916687648505)])n(u[I(K(15325),1357251085552)],nil,true)task[u[I(K(15932),18126388904433)]](.5)p[u[I(K(17599),5269011927851)]]=false p[u[I(K(17892),17584132734968)]]=nil p[u[I(K(16932),29844491037842)]]=false p[u[I(K(18941),22113313968242)]]=false p[u[I(K(14957),8721197244346)]]=false q=nil y=0 M[u[I(K(14583),24560446265689)]]=false l=false end function z.onEvent(k)if type(k)~=u[I(K(15157),12512695332229)]then return end local C=k[u[I(K(16697),2079901386641)]]if C==u[I(K(15066),11182288611502)]and k[u[I(K(16497),26054066724552)]]then local M=k[u[I(K(18030),16108766444186)]]or u[I(K(16265),3698079698292)]local C=string[u[I(K(18755),35159675273193)]](M)local l=k[u[I(K(14654),21355229105584)]]local d=string[u[I(K(17921),648559854172)]](C,u[I(K(15344),9347207832065)],1,true)~=nil local e=false if not d then if q and((l-q))[u[I(K(18790),830027760389)]]<=12 then e=true elseif string[u[I(K(19059),32247598576976)]](C,u[I(K(15936),8483893059293)],1,true)then e=true end end v[#v+1]={[u[I(K(17485),8682541358998)]]=l;[u[I(K(18195),28925339986234)]]=M;[u[I(K(18993),7989956746513)]]=d;[u[I(K(16935),13939741766326)]]=e}p[u[I(K(15365),31881441440763)]]=tick()p[u[I(K(18085),11135042529410)]]=tick()if p[u[I(K(16161),27788212692247)]]==nil and tick()>=V then g()end elseif C==u[I(K(15924),6400770348873)]then if k[u[I(K(17941),10330785359253)]]then q=k[u[I(K(16868),14839564875260)]]end p[u[I(K(15265),5796235253014)]]=tick()elseif C==u[I(K(18726),17671108477001)]then p[u[I(K(17953),15629862975708)]]=true p[u[I(K(15640),10323268937102)]]=tick()V=tick()+M[u[I(K(17537),21276843560295)]]Q(u[I(K(18382),33120577321085)]..(tostring(k[u[I(K(15494),2764969576975)]])..u[I(K(16301),29909991288015)]))elseif C==u[I(K(16828),21538844560987)]then p[u[I(K(14544),25220817640384)]]=true p[u[I(K(17588),30553182269222)]]=tick()if not M[u[I(K(15814),21204900662564)]]then Q(u[I(K(14489),20288970934735)])end elseif C==u[I(K(18909),13826995434061)]then if tick()<d then return end p[u[I(K(17983),14852450170376)]]=false p[u[I(K(17007),11314362886441)]]=nil p[u[I(K(16254),31611924017920)]]=false local M=k[u[I(K(16846),4734272180537)]]or{}Q(u[I(K(16540),22813415002878)]..tostring(M[u[I(K(16675),20154749110610)]]or u[I(K(15136),17765600641185)]))end end function z.step()if not M[u[I(K(15918),27558424929345)]]or M[u[I(K(17587),22926161335143)]]then return false end if tick()<V then return false end if p[u[I(K(18288),23041055216594)]]or p[u[I(K(14661),5818784519467)]]==nil then g()end if not p[u[I(K(16887),18904875484358)]]or p[u[I(K(15751),28775011543214)]]then return false end if p[u[I(K(18617),34011810233275)]]and not M[u[I(K(17393),17993240854901)]]then return false end local k=p[u[I(K(15968),18166118564374)]]local C=p[u[I(K(15602),8652475670394)]]local l=e[u[I(K(19123),11930709502823)]]local d=l and l:FindFirstChild(u[I(K(16338),5914350458244)])local s=d and d[u[I(K(18804),34890157850349)]][u[I(K(16086),6361040688932)]]or 0 local v if p[u[I(K(15461),12670540197400)]]then v=Vector3[u[I(K(18562),31788023051172)]](((math[u[I(K(18045),19856239773756)]]()*2-1))*M[u[I(K(17571),21284359982446)]],S[(y%#S)+1],((math[u[I(K(17975),7931972918491)]]()*2-1))*M[u[I(K(15499),7068658145719)]])else v=P(y)end local q=Vector3[u[I(K(17145),2516927645992)]](C[u[I(K(14551),22663086559858)]],J(C,s)+M[u[I(K(15902),5139085202098)]],C[u[I(K(16390),5718923482318)]])+v if y==0 then q=Vector3[u[I(K(18793),17685067546710)]](C[u[I(K(17366),33218290809048)]],J(C,s)+M[u[I(K(17033),29671613328369)]],C[u[I(K(16413),5212101874422)]])end U(q)p[u[I(K(17594),24849291631206)]]=true local h=l and l:FindFirstChild(u[I(K(16547),23721828308556)])local L=math[u[I(K(17562),5747915396329)]]if h then L=(Vector2[u[I(K(16937),2015474911061)]](h[u[I(K(14780),5975555610045)]][u[I(K(19013),11045919238191)]]-C[u[I(K(14570),12030570539972)]],h[u[I(K(17279),23216080475253)]][u[I(K(18775),22961595896712)]]-C[u[I(K(19139),30938667348109)]]))[u[I(K(16465),33450226121136)]]end if L<=3 then p[u[I(K(15878),31026716864735)]]=true end local Q=false if p[u[I(K(17886),33532906764797)]]and O()>p[u[I(K(16130),26200100069200)]]then Q=true end if p[u[I(K(16422),1992925644608)]]and Z()>p[u[I(K(17585),15921929665004)]]then Q=true end if not Q then local M=W()if M~=p[u[I(K(16818),20861292792804)]]and string[u[I(K(18892),25206858570675)]](string[u[I(K(19024),22005936508942)]](M),u[I(K(14976),28820110076120)],1,true)then Q=true end end if not Q then local M=t()if M and(typeof(M[u[I(K(18139),24558298716503)]])==u[I(K(16723),18134979101177)]and((M[u[I(K(16819),24643126909350)]]-C))[u[I(K(17452),25865082396184)]]>3)then Q=true end end if Q then p[u[I(K(16468),30175213612486)]]=true p[u[I(K(14992),11371272939870)]]=tick()end if p[u[I(K(18667),13640158654879)]]or p[u[I(K(16655),15098344552173)]]~=k or not M[u[I(K(14417),8588049194814)]]then y=0 return true end if p[u[I(K(17850),19325795124814)]]then task[u[I(K(16903),6334196324107)]](.12)end if M[u[I(K(18729),26726249619770)]]then local C=math[u[I(K(16351),27190120243946)]](.01,M[u[I(K(14614),16721891736789)]])local l=tick()while M[u[I(K(15875),22834890494738)]]and(p[u[I(K(15159),9229092626835)]]==k and(not p[u[I(K(18094),20575668751066)]]and(tick()-l)<C))do task[u[I(K(17345),32804887590743)]](.02)end y=y+1 end return true end function z.isRunning()return p[u[I(K(16958),1332554269913)]]and M[u[I(K(14924),17478902824854)]]end function z.lastProgress()return p[u[I(K(17693),22269011284227)]]end function z.cfg()return M end end local r={}local n do local M=200 local k=1.5 local C=2500 local l=false local d=nil local e=setmetatable({},{[u[I(K(16729),23503852066177)]]=u[I(K(18745),27670097487017)]})local function y(M)for p,k in ipairs(p:GetPlayers())do local C=k[u[I(K(16298),21026654080126)]]if C and M:IsDescendantOf(C)then return true end end return false end local s={[u[I(K(17280),22960522122119)]]=true,[u[I(K(16034),19653296375679)]]=true,[u[I(K(16580),18225176166989)]]=true,[u[I(K(17965),15381821044725)]]=true,[u[I(K(15318),10504736843319)]]=true,[u[I(K(18785),11389527107951)]]=true;[u[I(K(19202),18343291372219)]]=true;[u[I(K(14592),10765664069418)]]=true,[u[I(K(15500),25656770125142)]]=true,[u[I(K(17137),31635547058966)]]=true,[u[I(K(14866),9061583790327)]]=true,[u[I(K(17519),18181151408676)]]=true;[u[I(K(15332),14740777612704)]]=true,[u[I(K(16419),4348787101650)]]=true,[u[I(K(16647),32493492958773)]]=true;[u[I(K(17241),29505178266454)]]=true;[u[I(K(18111),16917318712715)]]=true;[u[I(K(18925),31560382837456)]]=true;[u[I(K(18737),21232818801982)]]=true,[u[I(K(18477),5896096290163)]]=true,[u[I(K(16815),9841144144845)]]=true,[u[I(K(19183),16354660825983)]]=true}local function V(M)local p=M[u[I(K(16560),1395906970900)]]if not s[p]then return end if p==u[I(K(16489),11960775191427)]or p==u[I(K(17911),21748230606622)]then pcall(function()M[u[I(K(16602),34709763718725)]]=1 end)elseif p==u[I(K(14815),19475049793241)]or p==u[I(K(18821),17376894238519)]then pcall(function()M[u[I(K(18247),9688668152639)]]=false end)elseif p==u[I(K(17377),1494694233456)]then pcall(function()M[u[I(K(16716),5202437903085)]]=u[I(K(17046),31192078152057)]M[u[I(K(18838),6385737504571)]]=u[I(K(17980),8365777854063)]M[u[I(K(14649),11363756517719)]]=u[I(K(19194),20144011364680)]M[u[I(K(15195),254484578541)]]=u[I(K(18587),19587796125506)]M[u[I(K(14645),22375314968934)]]=u[I(K(19005),29897105992899)]M[u[I(K(17507),15876831132098)]]=u[I(K(17017),22041371070511)]M[u[I(K(16557),18854408078487)]]=0 M[u[I(K(16212),30927929602179)]]=0 M[u[I(K(16606),207238496449)]]=0 M[u[I(K(18294),19163655161271)]]=false end)elseif p==u[I(K(17016),17792445006010)]then pcall(function()M[u[I(K(18942),13518822125870)]]=0 M[u[I(K(16274),16982818962888)]]=0 end)elseif p==u[I(K(15723),15058614892232)]then pcall(function()M[u[I(K(17405),1461407221073)]]=false M[u[I(K(14561),29491219196745)]]=0 M[u[I(K(17692),2774633548312)]]=0 end)else pcall(function()M[u[I(K(17750),11875946998580)]]=false end)end end local function v(M,p)if M:IsA(u[I(K(18162),17653928083513)])then pcall(function()M[u[I(K(17465),1458185897294)]]=Enum[u[I(K(17656),9366535774739)]][u[I(K(17109),25944541716066)]]M[u[I(K(16467),12520211754380)]]=0 M[u[I(K(18907),17591649157119)]]=false end)if M:IsA(u[I(K(17199),9969997096005)])and not p then pcall(function()M[u[I(K(14376),5020969996868)]]=u[I(K(16265),30449026133701)]end)end pcall(function()local p=M:FindFirstChildOfClass(u[I(K(17469),17860092805369)])if p then p:Destroy()end end)elseif M[u[I(K(16411),18041560711586)]]==u[I(K(14827),3994441485960)]then pcall(function()M[u[I(K(18962),25604155170085)]]=u[I(K(16265),11970439162764)]end)end end local q={u[I(K(17501),18432414663438)],u[I(K(18372),8816763183123)],u[I(K(16312),25106997533526)],u[I(K(15727),16435193920458)];u[I(K(14790),2236672477219)],u[I(K(17408),12278612470955)];u[I(K(18891),29222775548495)];u[I(K(17833),6560762763230)];u[I(K(18670),27263136916270)];u[I(K(15232),12905696833267)];u[I(K(15071),1502210655607)],u[I(K(14500),20788276120480)];u[I(K(14375),32567583405690)],u[I(K(15757),12813352218269)],u[I(K(17623),2762822027789)];u[I(K(18353),9455659065958)];u[I(K(15082),32662075569874)],u[I(K(16024),2434247002331)],u[I(K(15982),12583564455367)],u[I(K(17477),22845628240668)],u[I(K(17589),32781264549697)],u[I(K(18561),7995325619478)];u[I(K(18005),19990461597881)];u[I(K(15857),13906454753943)],u[I(K(17088),9376199746076)],u[I(K(17923),13713175327203)],u[I(K(18447),32566509631097)];u[I(K(15465),26429887832102)];u[I(K(19090),895528010562)];u[I(K(18082),10500441744947)],u[I(K(16220),22679193178753)];u[I(K(16482),8910181572714)],u[I(K(16222),19691952261027)];u[I(K(18224),18358324216521)];u[I(K(18837),23043202765780)];u[I(K(17719),24851439180392)];u[I(K(19160),6046424733183)],u[I(K(17555),17577690087410)];u[I(K(18370),3269643635685)];u[I(K(18808),29375251540701)];u[I(K(19037),27746335483120)],u[I(K(16536),22935825306480)],u[I(K(14807),21084637908148)],u[I(K(18364),18092028117457)];u[I(K(17702),31383210029611)],u[I(K(18004),24936267373239)];u[I(K(15705),33598407014970)];u[I(K(18598),34754862251631)],u[I(K(18433),17321057959683)];u[I(K(16023),32260483872092)],u[I(K(16360),3031265676039)],u[I(K(17441),34382262467860)]}local function h(M)local p=string[u[I(K(15013),14894327379503)]](tostring(M[u[I(K(18395),9837922821066)]]))for M,k in ipairs(q)do if string[u[I(K(18574),34130999213098)]](p,k,1,true)then return true end end local k=M[u[I(K(18533),3201995836326)]]local C=0 while k and C<4 do local M=string[u[I(K(15249),26058361822924)]](tostring(k[u[I(K(16934),17102007942711)]]))for p,k in ipairs(q)do if string[u[I(K(19122),16580153490513)]](M,k,1,true)then return true end end k=k[u[I(K(18718),15435509774375)]]C=C+1 end return false end local function L(M)if not M:IsA(u[I(K(17373),17770969514150)])then return end if y(M)then return end if M[u[I(K(15702),24144895498198)]]then return end if h(M)then return end pcall(function()if M[u[I(K(18263),22593291211313)]]<1 then M[u[I(K(17857),30110787136906)]]=1 end M[u[I(K(15369),25756631162291)]]=false end)end local function S(M)if e[M]then return false end e[M]=true local p=M:IsA(u[I(K(14439),27022611407438)])and h(M)or false V(M)v(M,p)L(M)return true end local function Q()local M=game:GetService(u[I(K(19200),18185446507048)])pcall(function()M[u[I(K(17943),22752209851077)]]=false M[u[I(K(18178),27729155089632)]]=0 M[u[I(K(16886),10286760600940)]]=1 M[u[I(K(14740),32746903762721)]]=0 M[u[I(K(16940),8838238674983)]]=0 M[u[I(K(19165),566952985104)]]=Color3[u[I(K(19022),26135673593620)]](120,120,120)M[u[I(K(14792),13942963090105)]]=Color3[u[I(K(18070),26092722609900)]](170,170,170)M[u[I(K(17146),30617608744802)]]=100000 end)end local function z()local M,p=pcall(function()return workspace:FindFirstChildOfClass(u[I(K(18635),8656770768766)])end)if not M or not p then return end pcall(function()p[u[I(K(18593),19963617233056)]]=false p[u[I(K(15965),19533033621263)]]=0 p[u[I(K(19016),12012316371891)]]=0 p[u[I(K(16566),14739703838111)]]=0 end)end local function O()for M,p in ipairs(p:GetPlayers())do local k=p[u[I(K(19056),11340133476673)]]if k then local M=k:FindFirstChildOfClass(u[I(K(18969),13021664489311)])if M then pcall(function()M:RemoveAccessories()end)end for M,p in ipairs(k:GetChildren())do if p:IsA(u[I(K(18478),33644579322469)])or p:IsA(u[I(K(17209),17562657243108)])then pcall(function()p:Destroy()end)end end end end end local function Z() end local function W() end function r.run(p)local function k(M)if p then pcall(p,M)end end X[u[I(K(17323),35087732375461)]]=true Z()if l then k(u[I(K(17564),18646095807445)])return end l=true k(u[I(K(16905),4499115544670)])e=setmetatable({},{[u[I(K(14379),14609777112358)]]=u[I(K(17103),28197320812180)]})Q()local C={}pcall(function()C=workspace:GetDescendants()end)pcall(function()local M=game:GetService(u[I(K(18250),32476312565285)])for M,K in ipairs(M:GetDescendants())do C[#C+1]=K end end)local d=#C task[u[I(K(18782),5037076615763)]]()for p=1,d,1 do S(C[p])if p%M==0 then k(string[u[I(K(17012),33496398428635)]](u[I(K(18823),33259094243582)],p,d))task[u[I(K(14653),25447384079507)]]()end end k(u[I(K(16374),19866977519686)])for p=1,d,1 do v(C[p])if p%M==0 then k(string[u[I(K(18028),23512442262921)]](u[I(K(14668),18032970514842)],p,d))task[u[I(K(15784),31620514214664)]]()end end k(u[I(K(17757),11627905067597)])pcall(z)k(u[I(K(17213),25428056136833)])pcall(O)X[u[I(K(18254),21386368568781)]]=true l=false k(u[I(K(16041),31445488956005)])end function r.stop()X[u[I(K(18889),11706290612886)]]=false W()if X[u[I(K(14856),9287076454857)]]and(n and n[u[I(K(19054),28533412259789)]])then pcall(n[u[I(K(18371),13769011606039)]])end end end local O={}do local M=false local p=nil local k=0 local C=0 local function l()if not M then return end local p=os[u[I(K(18710),26569478529192)]]()if p-k<1.5 then return end k=p pcall(function()local M=game:GetService(u[I(K(15653),19063794124122)])local p=workspace[u[I(K(17427),16499620396038)]]local k=(p and p[u[I(K(16943),19770337806316)]])or CFrame[u[I(K(15427),33513578822123)]]()M:CaptureController()M:ClickButton2(Vector2[u[I(K(15353),13893569458827)]]())task[u[I(K(18129),30165549641149)]](function()pcall(function()M:Button2Down(Vector2[u[I(K(15069),24778422508068)]](0,0),k)task[u[I(K(17610),5337733501803)]](.05)M:Button2Up(Vector2[u[I(K(18845),9567331623630)]](0,0),k)end)end)end)end function O.setOn(k)M=k and true or false X[u[I(K(16780),26100239032051)]]=M if p then pcall(function()p:Disconnect()end)p=nil end if not M then return end p=e[u[I(K(17930),24134157752268)]]:Connect(function()l()end)l()C=C+1 local d=C task[u[I(K(18215),26622093484249)]](function()while M and d==C do task[u[I(K(18723),15558993852570)]](60)if M and d==C then l()end end end)end end local Z={}do local M=false local p=nil local k=nil local function C()local M=workspace[u[I(K(15725),13069984345996)]]if not M or not k then return end pcall(function()M[u[I(K(15467),3099987249991)]]=Enum[u[I(K(15656),18918834554067)]][u[I(K(18571),19422434838184)]]M[u[I(K(19211),15307730597808)]]=k end)end local function l()if p then return end local M=workspace[u[I(K(18198),16267685083950)]]if not M then return end local k,C=pcall(function()return{[u[I(K(15335),17150327799396)]]=M[u[I(K(15477),6427614713698)]],[u[I(K(19210),397296599410)]]=M[u[I(K(17262),21262884490586)]],[u[I(K(14355),21938288709583)]]=M[u[I(K(18027),19956100810905)]]}end)if k then p=C end end local function y()local M=e[u[I(K(15388),1562342032815)]]local p=M and M:FindFirstChild(u[I(K(14822),8862935490622)])local k=p and p[u[I(K(14674),18288528867976)]]or Vector3[u[I(K(18471),4249999839094)]](0,0,0)local C=Vector3[u[I(K(16710),13255747350585)]](k[u[I(K(19192),3979408641658)]],k[u[I(K(17912),29829458193540)]]+80,k[u[I(K(16959),33178561149107)]])return CFrame[u[I(K(14855),30569288888117)]](C,Vector3[u[I(K(16539),22177740443822)]](k[u[I(K(19013),24930898500274)]],k[u[I(K(14662),33271979538698)]],k[u[I(K(16579),22474102231490)]]))end local s=nil function Z.setOn(e)if e==M then return end M=e X[u[I(K(15018),13619756937612)]]=e if e then l()k=y()C()if not s then s=d[u[I(K(17244),1316447651018)]]:Connect(function()if M then C()end end)end else if s then pcall(function()s:Disconnect()end)s=nil end if p then local M=workspace[u[I(K(14968),26919529046510)]]if M then pcall(function()M[u[I(K(17316),33497472203228)]]=p[u[I(K(16185),19845502027826)]]M[u[I(K(15826),30311582985797)]]=p[u[I(K(17274),27899885249919)]]M[u[I(K(17317),12290423991478)]]=p[u[I(K(14534),24374683261100)]]end)end p=nil end k=nil end end function Z.isOn()return M end end n={}do local M={[u[I(K(16337),25468859571367)]]=false,[u[I(K(16772),22831669170959)]]=true,[u[I(K(15047),25016800467714)]]=true,[u[I(K(15628),29436456692502)]]=true;[u[I(K(18699),19449279203009)]]=false}local k={[u[I(K(14352),18957490439415)]]=setmetatable({},{[u[I(K(14930),15361419327458)]]=u[I(K(14985),31591522300653)]});[u[I(K(18663),13499494183196)]]=setmetatable({},{[u[I(K(15847),28743872080017)]]=u[I(K(15963),29785433435227)]}),[u[I(K(17672),9328953663984)]]=setmetatable({},{[u[I(K(17190),17595944255491)]]=u[I(K(14527),27563793802310)]});[u[I(K(15259),3091397053247)]]=setmetatable({},{[u[I(K(17302),30097901841790)]]=u[I(K(17730),20325479270897)]}),[u[I(K(15562),22255052214518)]]=setmetatable({},{[u[I(K(17233),14566826128638)]]=u[I(K(14576),31630178186001)]})}local C=nil local l=nil local d=setmetatable({},{[u[I(K(16238),15947700255236)]]=u[I(K(17730),27103144501913)]})local y=setmetatable({},{[u[I(K(18601),12574974258623)]]=u[I(K(17044),1658981746185)]})local s=0 local V=0 local v={[u[I(K(14891),32623419684526)]]=0,[u[I(K(18582),1141422392359)]]=0,[u[I(K(15717),7060067948975)]]=0,[u[I(K(14482),20525201345195)]]=0}local function q(M)if n[u[I(K(15758),8983198245038)]]then pcall(n[u[I(K(15350),29333374331574)]],M)end end local function h(M)local p=e[u[I(K(18906),22979850064793)]]if not p then return false end local k,C=pcall(function()return M:IsDescendantOf(p)end)return k and C end local L={u[I(K(18813),662518923881)],u[I(K(17130),17109524364862)];u[I(K(16867),27456416343010)];u[I(K(19142),4870641553848)];u[I(K(17503),30068909927779)],u[I(K(15211),10598155232910)],u[I(K(17402),27336153588594)],u[I(K(15933),21107187174601)];u[I(K(15001),27813983282479)],u[I(K(18747),17990019531122)],u[I(K(17668),5558931067961)],u[I(K(18831),8078006263139)];u[I(K(14509),5726439904469)],u[I(K(17398),30605797224279)];u[I(K(16575),30848470282297)];u[I(K(15088),973913555851)];u[I(K(14677),31369250959902)],u[I(K(16564),12503031360892)];u[I(K(14754),9912013267983)],u[I(K(18489),21033096727684)],u[I(K(17024),25305645833231)];u[I(K(16717),20443594476127)];u[I(K(17794),18016863895947)],u[I(K(15512),2993683565284)];u[I(K(18540),738756919984)],u[I(K(19011),17168581967477)],u[I(K(17612),1544087864734)];u[I(K(15879),23344933426413)],u[I(K(18184),34105228622866)];u[I(K(16733),34391926439197)],u[I(K(18044),14698900403577)];u[I(K(16442),16794908409113)];u[I(K(16831),11698774190735)],u[I(K(18128),22496651497943)];u[I(K(14972),23901148665587)],u[I(K(18286),15658854889719)];u[I(K(15694),24280191096916)],u[I(K(17226),8161760681393)],u[I(K(15234),19837985605675)];u[I(K(16214),29195931183670)],u[I(K(18233),12126136478749)],u[I(K(18547),2477197986051)];u[I(K(16970),33655317068399)];u[I(K(14434),34634599497215)];u[I(K(16794),25083374492480)],u[I(K(17737),34459574238556)];u[I(K(15135),23190309885021)],u[I(K(16163),6194605627017)];u[I(K(18779),16747662327021)];u[I(K(18620),34012884007868)],u[I(K(18333),34987871338312)]}local function S(M)local function p(M)if not M then return false end local p=M[u[I(K(18124),31585079653095)]]if p==nil then return false end p=string[u[I(K(19070),9539413484212)]](tostring(p))for M,k in ipairs(L)do if string[u[I(K(17512),9625315451652)]](p,k,1,true)then return true end end return false end if p(M)then return true end local k,C=M[u[I(K(14451),9859398312926)]],0 while k and C<3 do if p(k)then return true end k,C=k[u[I(K(16501),20105355479332)]],C+1 end return false end local function Q(M)local p=M[u[I(K(15306),7223281687111)]]if p==u[I(K(15446),33718669769386)]or p==u[I(K(17384),24747283044871)]then if d[M]then return end d[M]=true local p,C=pcall(function()return M[u[I(K(16376),1805015090833)]]end)k[u[I(K(18707),34225491377282)]][M]=p and C or 0 pcall(function()M[u[I(K(15934),23555393246641)]]=1 end)v[u[I(K(14990),22008084058128)]]=v[u[I(K(16003),29238882167390)]]+1 elseif p==u[I(K(17835),30143000374696)]then if d[M]then return end d[M]=true local p={}for K,I in ipairs({u[I(K(17084),26896979780057)];u[I(K(18064),29971196439816)],u[I(K(18437),12756442164840)];u[I(K(15490),14002020692720)];u[I(K(18778),15139147986707)]})do local u,k=pcall(function()return M[I]end)if u then p[I]=k end end k[u[I(K(14663),31450857828970)]][M]=p pcall(function()M[u[I(K(18401),13832364307026)]]=u[I(K(16265),343607869760)]M[u[I(K(17960),33870071986999)]]=u[I(K(16265),26660749369597)]M[u[I(K(16393),25520400751831)]]=u[I(K(16265),11330469505336)]M[u[I(K(14724),30229976116729)]]=u[I(K(16265),10163276522745)]end)v[u[I(K(14559),10821500348254)]]=v[u[I(K(15564),18814678418546)]]+1 end end local function z(M)if M:IsA(u[I(K(14483),31090069565722)])then if h(M)then return end if d[M]then return end if M[u[I(K(17819),21281138658667)]]then return end if S(M)then return end d[M]=true local p={}local C,l=pcall(function()return M[u[I(K(15130),2146475411407)]]end)p[u[I(K(16965),19800403494920)]]=C and l or 0 local e,y=pcall(function()return M[u[I(K(19162),26624241033435)]]end)p[u[I(K(16743),22774759117530)]]=e and y or u[I(K(16265),12273243597990)]local s,V=pcall(function()return M[u[I(K(18933),8889779855447)]]end)p[u[I(K(15947),22187404415159)]]=s and V or true k[u[I(K(18202),13515600802091)]][M]=p pcall(function()M[u[I(K(15205),17393000857414)]]=u[I(K(16265),15946626480643)]M[u[I(K(16395),86975742033)]]=1 M[u[I(K(17215),24398306302146)]]=false end)local q=M:FindFirstChildOfClass(u[I(K(14898),8949911232655)])if q then pcall(Q,q)end v[u[I(K(16510),7761242758204)]]=v[u[I(K(14949),7881505512620)]]+1 elseif M[u[I(K(16701),16194668411626)]]==u[I(K(18255),23006694429618)]then if S(M)then return end if d[M]then return end local p=M[u[I(K(15034),33054003296319)]]if p and(p:IsA(u[I(K(18807),9236609048986)])and p[u[I(K(14476),32289475786103)]])then return end d[M]=true local C,l=pcall(function()return M[u[I(K(16821),3096765926212)]]end)k[u[I(K(14699),22573963268639)]][M]=(C and l)or Vector3[u[I(K(18380),30640158011255)]](1,1,1)pcall(function()M[u[I(K(18354),26846512374186)]]=Vector3[u[I(K(17790),3455406640274)]](.001,.001,.001)end)v[u[I(K(17487),10657212835525)]]=v[u[I(K(14700),28886684100886)]]+1 end end local r local function O(M)if not M:IsA(u[I(K(14912),2839060023892)])then return end if d[M]then return end d[M]=true local p,C=pcall(function()return M[u[I(K(16396),25621335563573)]]end)k[u[I(K(16414),14076111139637)]][M]={[u[I(K(15317),12640474508796)]]=(p and C)or 1}r(M)v[u[I(K(17461),30484460695270)]]=v[u[I(K(16281),17889084719380)]]+1 end local Z={}local W=setmetatable({},{[u[I(K(17691),18911318131916)]]=u[I(K(18679),12035939412937)]})local t=nil local function g(M)local p,k=pcall(function()return M:GetPlayingAnimationTracks()end)if not p or not k then return end for M,p in ipairs(k)do pcall(function()p:Stop(0)end)v[u[I(K(18316),16925908909459)]]=v[u[I(K(17593),7807415065703)]]+1 end end local function J(p)pcall(g,p)if W[p]then return end local k,C=pcall(function()return p[u[I(K(14987),20344807213571)]]:Connect(function(p)if M[u[I(K(16586),4073900805842)]]and M[u[I(K(18043),5413971497906)]]then pcall(function()p:Stop(0)end)end end)end)if k then W[p]=C end end local function U()for M,K in pairs(W)do pcall(function()K:Disconnect()end)end W=setmetatable({},{[u[I(K(17841),6217154893470)]]=u[I(K(17681),32682477287141)]})end local function P(M)if not M then return end if M:IsA(u[I(K(17385),506821607896)])then J(M)end local p,k=pcall(function()return M:GetDescendants()end)if not p or not k then return end for M,p in ipairs(k)do if p:IsA(u[I(K(18622),28816888752341)])then J(p)end end end local function j()for M,p in ipairs(p:GetPlayers())do local k=p[u[I(K(19031),16167824046801)]]if k then for M,p in ipairs(k:GetChildren())do if p:IsA(u[I(K(17838),5695300441272)])and(p[u[I(K(15036),11374494263649)]]==u[I(K(16166),3983703740030)]and p[u[I(K(18434),13245009604655)]])then Z[p]=true pcall(function()p[u[I(K(17444),33150643009689)]]=false end)end end P(k)end end if not t then t=p[u[I(K(16384),8578385223477)]]:Connect(function(p)p[u[I(K(17508),17663592054850)]]:Connect(function(p)if not((M[u[I(K(17715),9115272519977)]]and M[u[I(K(18469),29203447605821)]]))then return end task[u[I(K(16707),27446752371673)]](.4)if not((M[u[I(K(18074),30769010962415)]]and M[u[I(K(15054),16110913993372)]]))then return end for M,p in ipairs(p:GetChildren())do if p:IsA(u[I(K(15992),17789223682231)])and p[u[I(K(16048),9676856632116)]]==u[I(K(17363),28518379415487)]then Z[p]=true pcall(function()p[u[I(K(18310),15061836216011)]]=false end)end end P(p)end)end)end end local function T()for M in pairs(Z)do pcall(function()if M and M[u[I(K(19164),4822321697163)]]then M[u[I(K(14681),4347713327057)]]=true end end)end Z={}U()if t then pcall(function()t:Disconnect()end)t=nil end end local E=nil local x=setmetatable({},{[u[I(K(17388),32676034639583)]]=u[I(K(16301),14225365808064)]})local function c()if E and E[u[I(K(18842),8780254846961)]]then return E end local M=game:GetService(u[I(K(18588),19811141240850)])local p=M:FindFirstChild(u[I(K(16229),20341585889792)])if not p then p=Instance[u[I(K(14881),23079711101942)]](u[I(K(19094),20550971935427)])p[u[I(K(18931),7831038106749)]]=u[I(K(18744),28684814477402)]pcall(function()p[u[I(K(18365),24007452350294)]]=0 end)p[u[I(K(17701),4838428316058)]]=M end pcall(function()p[u[I(K(15643),4491599122519)]]=0 end)E=p return p end r=function(M)if not M:IsA(u[I(K(17530),533665972721)])then return end local p=c()if not p then return end if x[M]==nil then local p,k=pcall(function()return M[u[I(K(14964),17700100391012)]]end)x[M]=p and k or false end pcall(function()if M[u[I(K(14526),32218606662965)]]~=p then M[u[I(K(18642),19916371150964)]]=p end if M[u[I(K(16158),31636620833559)]]then M[u[I(K(17188),24665676175803)]]=false end if M[u[I(K(18234),15146664408858)]]>0 then M[u[I(K(16805),25372219857997)]]=0 end end)end local function D()for M,p in pairs(x)do pcall(function()if M and M[u[I(K(16112),9124936491314)]]then M[u[I(K(16558),13116156653495)]]=(p~=false and p)or nil end end)end x=setmetatable({},{[u[I(K(15528),16629547121791)]]=u[I(K(16578),16857187335507)]})if E then pcall(function()E:Destroy()end)E=nil end for M,p in pairs(k[u[I(K(15614),5702816863423)]])do pcall(function()if M and M[u[I(K(15424),22662012785265)]]then M[u[I(K(17970),6711091206250)]]=p[u[I(K(17783),11136116304003)]]end end)end end local b=nil local function A()if b then return end b=task[u[I(K(15486),32048950277271)]](function()while M[u[I(K(15943),31869629920240)]]and M[u[I(K(15839),300656886040)]]do task[u[I(K(17920),23703574140475)]](.8)if not((M[u[I(K(16981),19363377235569)]]and M[u[I(K(17424),15012442584733)]]))then break end pcall(function()for M in pairs(x)do if M and(M[u[I(K(18786),14461596218524)]]and M[u[I(K(14763),25371146083404)]])then r(M)end end end)end b=nil end)end local function B(p,k)local C=d[p]if M[u[I(K(16614),6778739005609)]]and not k then Q(p)end if M[u[I(K(15037),4612935651528)]]and not k then z(p)end if M[u[I(K(17350),32522484872784)]]then O(p)end if M[u[I(K(16777),33329963366720)]]and p:IsA(u[I(K(15967),27361924178826)])then J(p)end if not C and d[p]then s=s+1 y[s]=p end end local function o(M,p,k,C)local l=#M for d=1,l,1 do pcall(B,M[d],C)if d%400==0 then if p then pcall(p,string[u[I(K(14918),27024758956624)]](u[I(K(18049),11062025857086)],k or u[I(K(16265),25876893916707)],d,l))end task[u[I(K(17728),33564046227994)]]()end end end local function a()local M={}local p,k=pcall(function()return workspace:GetDescendants()end)if p and k then for K=1,#k,1 do M[#M+1]=k[K]end end pcall(function()local p=(game:GetService(u[I(K(16015),12967975759661)])):GetDescendants()for K=1,#p,1 do M[#M+1]=p[K]end end)pcall(function()local p=e[u[I(K(16125),30575731535675)]]:GetDescendants()for K=1,#p,1 do M[#p+1]=p[K]end end)pcall(function()local p=(game:GetService(u[I(K(16244),27127841317552)])):GetDescendants()for K=1,#p,1 do M[#p+1]=p[K]end end)return M end local function m(p)local k=p[u[I(K(17060),15707174746404)]]if k==u[I(K(17311),68721573952)]or k==u[I(K(14952),32079015965875)]then pcall(function()if p[u[I(K(18741),34762378673782)]]<1 then p[u[I(K(16353),8391548444295)]]=1 end end)elseif k==u[I(K(16552),30297623916088)]then pcall(function()if p[u[I(K(16237),32892937107369)]]~=u[I(K(16265),6936583870780)]then p[u[I(K(17479),18827563713662)]]=u[I(K(16265),32356049810869)]end if p[u[I(K(14563),26469617492043)]]~=u[I(K(16265),8870451912773)]then p[u[I(K(16975),13693847384529)]]=u[I(K(16265),23825984444077)]end if p[u[I(K(14910),13686330962378)]]~=u[I(K(16265),226566439123)]then p[u[I(K(15798),33618808732237)]]=u[I(K(16265),841839280912)]end if p[u[I(K(19136),21552803630696)]]~=u[I(K(16265),12071373974506)]then p[u[I(K(18945),18538718348145)]]=u[I(K(16265),26568404754599)]end end)elseif k==u[I(K(16257),18094175666643)]then pcall(function()if p[u[I(K(14725),2016548685654)]]~=u[I(K(16265),27009726112322)]then p[u[I(K(18147),1564489582001)]]=u[I(K(16265),30770084737008)]end if p[u[I(K(17253),70869123138)]]<1 then p[u[I(K(17426),16512505691154)]]=1 end end)elseif k==u[I(K(16025),32019958363260)]then pcall(function()local M=p[u[I(K(18611),3663718911316)]]if M[u[I(K(17903),15208943335252)]]>.01 then p[u[I(K(14849),25993935347344)]]=Vector3[u[I(K(15855),5933678400918)]](.001,.001,.001)end end)elseif p:IsA(u[I(K(15030),23368556467459)])then pcall(r,p)elseif k==u[I(K(15334),28913528465711)]and M[u[I(K(18674),32301287306626)]]then J(p)end end local Y={}local R,w=1,0 local F=nil local function N(M)w=w+1 Y[w]=M end local function i()while M[u[I(K(17697),32280885589359)]]do if R>w then task[u[I(K(15605),19975428753579)]](.15)else local M=R+200 if M>w then M=w end for M=R,M,1 do local K=Y[M]if K then pcall(B,K)end Y[M]=nil end R=M+1 if R>w then R,w=1,0 end task[u[I(K(16925),22231429173472)]]()end end Y,R,w={},1,0 F=nil end local function H(p)if not C then C=game[u[I(K(16228),468165722548)]]:Connect(function(p)if M[u[I(K(17488),27851565393234)]]then N(p)end end)end if not F then F=task[u[I(K(15218),9028296777944)]](i)end if l then return end l=task[u[I(K(17135),9092723253524)]](function()local k=0 while M[u[I(K(17538),6088301942310)]]do task[u[I(K(15869),29425718946572)]](.8)if not M[u[I(K(16324),21911444344758)]]then break end local C=s if C>0 then local M=V+120 if M>C then M=C end for M=V+1,M,1 do local p=y[M]if p and p[u[I(K(17104),15553624979605)]]then pcall(m,p)end end V=(M>=C)and 0 or M end local l=os[u[I(K(17617),14997409740431)]]()if p and(l-k)>=3 then k=l pcall(p,string[u[I(K(18378),25095186013003)]](u[I(K(19106),32927297894345)],v[u[I(K(16020),3892432899625)]],v[u[I(K(17647),9806783357869)]],v[u[I(K(15125),18870514697382)]]))end end l=nil end)end local function f()if C then pcall(function()C:Disconnect()end)C=nil end end local function G(M)if not M then for M,p in pairs(k[u[I(K(16234),16181783116510)]])do pcall(function()if M and M[u[I(K(16233),5420414145464)]]then M[u[I(K(14590),18100618314201)]]=p end end)end for M,p in pairs(k[u[I(K(18898),3262127213534)]])do pcall(function()if M and M[u[I(K(17621),32232565732674)]]then for K,I in pairs(p)do pcall(function()M[K]=I end)end end end)end for M,p in pairs(k[u[I(K(18662),23275138077868)]])do pcall(function()if M and M[u[I(K(17165),21404622736862)]]then M[u[I(K(18069),8079080037732)]]=p[u[I(K(17396),15721133816113)]]M[u[I(K(16110),22984145163165)]]=p[u[I(K(14835),23102260368395)]]M[u[I(K(18556),24218985945115)]]=p[u[I(K(16195),8402286190225)]]end end)end for M,p in pairs(k[u[I(K(17811),29462227282734)]])do pcall(function()if M and M[u[I(K(15606),8116662148487)]]then M[u[I(K(15718),5873547023710)]]=p end end)end end k[u[I(K(19104),16185004440289)]]=setmetatable({},{[u[I(K(15695),14897548703282)]]=u[I(K(18078),2170098452453)]})k[u[I(K(15470),31411128169029)]]=setmetatable({},{[u[I(K(15687),23481302799724)]]=u[I(K(16854),18438857310996)]})k[u[I(K(14999),33802424187640)]]=setmetatable({},{[u[I(K(15212),17081606225444)]]=u[I(K(18675),12028422990786)]})k[u[I(K(15920),6173130135157)]]=setmetatable({},{[u[I(K(17830),31037454610665)]]=u[I(K(17650),13835585630805)]})pcall(D)k[u[I(K(16827),17891232268566)]]=setmetatable({},{[u[I(K(19171),18836153910406)]]=u[I(K(17932),23975239112504)]})d=setmetatable({},{[u[I(K(17277),16990335385039)]]=u[I(K(18748),3566005423353)]})y=setmetatable({},{[u[I(K(17247),15905823046109)]]=u[I(K(14362),16071184333431)]})s,V=0,0 v[u[I(K(18204),26254862573443)]],v[u[I(K(16016),1583817524675)]],v[u[I(K(16340),32172434355466)]],v[u[I(K(17776),24893316389519)]]=0,0,0,0 end function n.setOn(p,k)p=p and true or false if p==M[u[I(K(15062),18594554626981)]]then return end M[u[I(K(14734),26497535631461)]]=p X[u[I(K(15952),22898243195725)]]=p if p then q(u[I(K(17264),29563162094476)])if M[u[I(K(18733),11711659485851)]]then pcall(j)end if M[u[I(K(15108),1643948901883)]]then pcall(A)end task[u[I(K(15170),24842848983648)]](function()local M=X[u[I(K(14490),24485282044179)]]==true o(a(),k,u[I(K(16930),7428372634374)],M)H(k)if k then pcall(k,string[u[I(K(15272),19229155411444)]](u[I(K(15901),13751831212551)],v[u[I(K(17946),11448584710566)]],v[u[I(K(18387),19778928003060)]],v[u[I(K(18014),31736481870708)]],M and u[I(K(15836),25263768624104)]or u[I(K(16265),10759221421860)]))end end)else f()pcall(T)local M=X[u[I(K(15402),10815057700696)]]==true G(M)q(M and u[I(K(17230),31326299976182)]or u[I(K(14447),8140285189533)])if k then pcall(k,u[I(K(17008),30940814897295)])end end end function n.cfg()return M end function n.stats()return v end function n.isOn()return M[u[I(K(18476),21087859231927)]]end function n.onBoostStopped()if not M[u[I(K(17160),32219680437558)]]then return end task[u[I(K(15559),22274380157192)]](function()o(a(),nil,u[I(K(17877),24484208269586)],false)end)end function n.setAnim(p)p=p and true or false if p==M[u[I(K(16631),25327121325091)]]then return end M[u[I(K(17378),33070109915214)]]=p if not M[u[I(K(15139),4095376297702)]]then return end if p then task[u[I(K(16993),15465575462979)]](function()pcall(j)end)else pcall(T)end end end local W={}do local M={[u[I(K(16143),11387379558765)]]=false,[u[I(K(17525),28492608825255)]]=2.5;[u[I(K(15328),4300467244965)]]=0,[u[I(K(16035),24077247698839)]]=.12,[u[I(K(15642),34345754131698)]]=.3;[u[I(K(15754),8381884472958)]]=3,[u[I(K(16113),11391674657137)]]=false,[u[I(K(15883),3444668894344)]]=120;[u[I(K(15843),8623483756383)]]=true;[u[I(K(16898),7340323117748)]]={[u[I(K(14448),5658792105110)]]=true;[u[I(K(17977),3576743169283)]]=true}}local p={[u[I(K(16912),14413276361839)]]=false;[u[I(K(15779),894454235969)]]=false,[u[I(K(14694),9343986508286)]]=0,[u[I(K(17777),23324531709146)]]={},[u[I(K(15264),16764842720509)]]=0;[u[I(K(15966),15562215176349)]]=0,[u[I(K(17357),19537328719635)]]=false,[u[I(K(14595),35012568153951)]]=nil}local l=349.2 local d=nil local function y(M)W[u[I(K(17806),14399317292130)]]=M s(u[I(K(16973),9024001679572)],M)end W[u[I(K(15382),2613567359362)]]=u[I(K(14567),5527791604764)]local function v()local M=e[u[I(K(18325),33623103830609)]]and e[u[I(K(17659),33494250879449)]]:FindFirstChild(u[I(K(19116),24256568055870)])if not M then return Vector3[u[I(K(16448),3234209074116)]](0,0,0)end return M[u[I(K(14652),5496652141567)]]end local h=RaycastParams[u[I(K(17290),10475744929308)]]()pcall(function()h[u[I(K(15998),32377525302729)]]=Enum[u[I(K(16687),9183994093929)]][u[I(K(17232),2344049936519)]]end)pcall(function()if h[u[I(K(18916),24103018289071)]]~=Enum[u[I(K(15479),18672940172270)]][u[I(K(15039),25442015206542)]]then h[u[I(K(15026),16428751272900)]]=Enum[u[I(K(18257),8610598461267)]][u[I(K(16436),16424456174528)]]end end)h[u[I(K(17829),31098659762466)]]=true local function S(M,p,k)local C=e[u[I(K(16218),22311962267947)]]pcall(function()h[u[I(K(18330),4377779015661)]]=C and{C}or{}end)local l=(type(k)==u[I(K(18736),24397232527553)])and k or 0 local d,y=pcall(function()return workspace:Raycast(Vector3[u[I(K(18752),20315815299560)]](M,l,p),Vector3[u[I(K(17220),18344365146812)]](0,-120,0),h)end)if d and y then return y[u[I(K(15738),10398433158612)]][u[I(K(17352),16635989769349)]]end return nil end local function Q(p,k)local C=p[u[I(K(18265),34763452448375)]]if type(k)==u[I(K(18482),5703890638016)]then C=math[u[I(K(18552),14011684664057)]](p[u[I(K(18738),5704964412609)]],k)end local l=S(p[u[I(K(17973),25013579143935)]],p[u[I(K(18324),9540487258805)]],C+6)if l then return Vector3[u[I(K(18665),10089186075828)]](p[u[I(K(14876),24739766622720)]],l+M[u[I(K(14909),31936203945006)]],p[u[I(K(16909),31784801727393)]])end if type(k)==u[I(K(18904),23850681259716)]then return Vector3[u[I(K(14776),28201615910552)]](p[u[I(K(17818),13834511856212)]],k,p[u[I(K(18531),11173698414758)]])end return p end local function z(M)local p=e[u[I(K(17362),6478082119569)]]if not p then return false end local k=p:FindFirstChild(u[I(K(18858),33498545977821)])local l=p:FindFirstChildOfClass(u[I(K(16768),6533918398405)])if not k or not l or l[u[I(K(16625),15899380398551)]]<=0 then return false end pcall(function()if l[u[I(K(17986),18059814879667)]]then l[u[I(K(17601),33969933024148)]]=false end end)M=Q(M,k[u[I(K(16744),19378410079871)]][u[I(K(16907),32241155929418)]])if X[u[I(K(18990),4045982666424)]]==u[I(K(16807),5406455075755)]then local p=((M-k[u[I(K(14931),2486861957388)]]))[u[I(K(16477),32004925518958)]]local l=math[u[I(K(17528),1960712406818)]](p/math[u[I(K(14553),29179824564775)]](20,X[u[I(K(16013),27121398669994)]]),.05,2.5)local d=C:Create(k,TweenInfo[u[I(K(15183),33981744544671)]](l,Enum[u[I(K(14746),14208185414576)]][u[I(K(17003),9720881390429)]]),{[u[I(K(15655),29320489036458)]]=CFrame[u[I(K(16556),32977765300216)]](M)})pcall(function()d:Play()end)pcall(function()d[u[I(K(16039),31851375752159)]]:Wait()end)return true end pcall(function()k[u[I(K(14594),29796171181157)]]=CFrame[u[I(K(17206),32735092242198)]](M)end)return true end local function r(p)local k=e[u[I(K(18581),4236040769385)]]local C=k and k:FindFirstChildOfClass(u[I(K(16148),8159613132207)])local l=tick()while tick()-l<((p or.6))do if C and C[u[I(K(15916),12039160736716)]]~=Enum[u[I(K(17371),24900832811670)]][u[I(K(17887),32721133172489)]]then break end task[u[I(K(17062),20524127570602)]](.02)end task[u[I(K(17774),11692331543177)]](M[u[I(K(16119),15827437500820)]])end local function n(M)local p=e[u[I(K(17724),1010421892013)]]local k=p and p:FindFirstChild(u[I(K(16894),32474165016099)])if not k then return end pcall(function()k[u[I(K(14716),20120388323634)]]=M end)local C=p:FindFirstChildOfClass(u[I(K(15283),16114135317151)])if C then pcall(function()C[u[I(K(15827),11194100132025)]]=M end)end end local function O()local k=e[u[I(K(18435),22192773288124)]]local d=k and k:FindFirstChild(u[I(K(17767),5892874966384)])if not d or p[u[I(K(15113),6061457577485)]]then return false end p[u[I(K(16691),24522864154934)]]=d[u[I(K(15900),30008778550571)]]local y=Vector3[u[I(K(15448),23005620655025)]](d[u[I(K(18695),20037707679973)]][u[I(K(17727),34950289227557)]],l+M[u[I(K(15802),11610724674109)]],d[u[I(K(15616),22295855649052)]][u[I(K(18775),30508083736316)]])if X[u[I(K(15476),34381188693267)]]==u[I(K(15851),34663591411226)]then local M=C:Create(d,TweenInfo[u[I(K(17910),4889969496522)]](.6,Enum[u[I(K(15696),2298951403613)]][u[I(K(17924),30218164596206)]]),{[u[I(K(17802),1868367791820)]]=CFrame[u[I(K(17184),12974418407219)]](y)})pcall(function()M:Play()end)pcall(function()M[u[I(K(18084),12625441664494)]]:Wait()end)else pcall(function()d[u[I(K(16849),6347081619223)]]=CFrame[u[I(K(16665),1094176310267)]](y)end)end n(true)p[u[I(K(17902),33783096244966)]]=true return true end local function Z()if not p[u[I(K(17482),33348217534801)]]then return end local M=e[u[I(K(15096),17790297456824)]]local k=M and M:FindFirstChild(u[I(K(14462),8240146226682)])if k and p[u[I(K(15362),15803814459774)]]then pcall(function()k[u[I(K(17144),9905570620425)]]=CFrame[u[I(K(14819),28682666928216)]](Q(p[u[I(K(15608),8255179070984)]],nil))end)end n(false)p[u[I(K(17002),2698395552209)]]=false p[u[I(K(18412),9309625721310)]]=nil end V(function()e[u[I(K(16330),460649300397)]]:Connect(function()p[u[I(K(15480),34033285725135)]]=false end)end,u[I(K(15016),21005178588266)])local t=q(u[I(K(14705),16082995853954)],u[I(K(16164),15858576964017)])local g=q(u[I(K(16409),27541244535857)],u[I(K(14854),8583754096442)])local function J()local M,p=pcall(function()return workspace:GetServerTimeNow()end)if M and type(p)==u[I(K(16628),28162960025204)]then return p end return os[u[I(K(18443),30778674933752)]]()end local function U()if g then pcall(function()g:FireServer()end)end end local function P(M)if t then pcall(function()t:FireServer(u[I(K(18529),8044719250756)],J(),M)end)end end local function j(M)if t then pcall(function()t:FireServer(u[I(K(15120),18015790121354)],u[I(K(16543),31651653677861)],J(),M)end)end end local function T()if t then pcall(function()t:FireServer(u[I(K(14853),24808488196672)],u[I(K(17077),29579268713371)],J(),nil)end)end end local function E(M,p)if t then pcall(function()t:FireServer(u[I(K(17917),31942646592564)],M,p)end)end end local function x(M)if t then pcall(function()t:FireServer(u[I(K(17048),13840954503770)],M)end)end end local function c()if t then pcall(function()t:FireServer(u[I(K(16268),1728777094730)])end)end end local function D()if t then pcall(function()t:FireServer(u[I(K(16053),25504294132936)])end)end end local function b()if d~=nil then return d or nil end local M,p=pcall(function()local M=k:FindFirstChild(u[I(K(14693),11565626141203)])if not M then return nil end local p=M:FindFirstChild(u[I(K(16412),15618051455185)])if not p then return nil end local C,l=pcall(require,p)if C and type(l)==u[I(K(15393),12618999016936)]then return l end return nil end)if M and type(p)==u[I(K(15391),7454143224606)]then d=p return p end d=false return nil end local function A(M,p)local k=b()if k and type(k[u[I(K(14403),7894390807736)]])==u[I(K(19191),30829142339623)]then local C=(type(k[u[I(K(18244),4767559192920)]])==u[I(K(17132),12846639230652)])and k[u[I(K(17367),6973092206942)]]or 0 local d,e=pcall(k[u[I(K(16004),35177929441274)]],M,p,C)if d and typeof(e)==u[I(K(14839),20839817300944)]then return Vector3[u[I(K(15945),21929698512839)]](e[u[I(K(17984),7181404477984)]],l,e[u[I(K(15975),22620135576138)]])end end return Vector3[u[I(K(14810),23736861152858)]](M,l,p)end local function B(M)local p=b()if p and type(p[u[I(K(18225),12634031861238)]])==u[I(K(15673),35024379674474)]then local k,C=pcall(p[u[I(K(15236),15157402154788)]],M)if k and typeof(C)==u[I(K(17992),12337670073570)]then return C end end return M end local function o(M,p,k)local C,l=pcall(function()return M:GetAttribute(p)end)if C and type(l)==u[I(K(18584),22355987026260)]then return l end return k end local function a()local M,p=pcall(function()local M=k:FindFirstChild(u[I(K(15610),34547623755182)])local p=M and M:FindFirstChild(u[I(K(17052),29552424348546)])return p and p:FindFirstChild(u[I(K(17374),20218101811597)])end)if M then return p end return nil end local function m(M)if not M then return nil end local p=workspace:FindFirstChild(u[I(K(14519),33056150845505)])local k=p and p:FindFirstChild(u[I(K(18327),5317331784536)])if not k then return nil end local C=u[I(K(16590),2042319275886)]..tostring(M)for M,p in ipairs(k:GetChildren())do if string[u[I(K(15323),29220627999309)]](p[u[I(K(16010),6247220582074)]])==C then local M=p:FindFirstChild(u[I(K(15127),7425151310595)])if M and M:IsA(u[I(K(17868),6432983586663)])then return M[u[I(K(15545),23282654500019)]]end local k,C=pcall(function()return(p:GetPivot())[u[I(K(15104),24974923258587)]]end)if k then return C end end end return nil end local function Y()local M=a()if not M then return{}end local k=v()local C=B(k)local l={}for M,d in ipairs(M:GetChildren())do local e=o(d,u[I(K(16570),21420729355757)],nil)local y=o(d,u[I(K(14458),27768884749573)],nil)if e and y then local M=math[u[I(K(18984),3302930648068)]](math[u[I(K(16615),24913718106786)]](o(d,u[I(K(18210),20521980021416)],6)),1,20)local s=math[u[I(K(17354),13984840299232)]](o(d,u[I(K(16809),12522359303566)],0))local V=math[u[I(K(15858),21705279622902)]](2^M)-1 local v=p[u[I(K(16674),31907212030995)]][d]if s<V and((not v or tick()>v))then if v then p[u[I(K(17063),30698141839277)]][d]=nil end local q=A(e,y)local h=tonumber(d[u[I(K(15609),28377714943804)]])if not h then local M,p=pcall(function()return string[u[I(K(14381),16640284867721)]](d[u[I(K(17869),10078448329898)]],u[I(K(15106),16605924080745)])end)if M and p then h=tonumber(p)end end local L=b()local S=L and type(L[u[I(K(16007),19302172083768)]])==u[I(K(15871),13563920658776)]if not S then local M=m(h)if M then q=M end end local Q=u[I(K(17225),9686520603453)]pcall(function()local M=d:GetAttribute(u[I(K(18509),3558489001202)])if M then Q=tostring(M)end end)local X=false pcall(function()X=d:GetAttribute(u[I(K(19110),19271032620571)])~=nil end)local z=(Vector2[u[I(K(18153),24865398250101)]](C[u[I(K(17927),14799835215319)]]-e,C[u[I(K(18738),5101503091343)]]-y))[u[I(K(14404),19580279703355)]]local r=(Vector2[u[I(K(14770),18260610728558)]](k[u[I(K(15101),24223281043487)]]-q[u[I(K(17681),19898116982883)]],k[u[I(K(16569),21441131073024)]]-q[u[I(K(18866),16026085800525)]]))[u[I(K(16273),31011684020433)]]local n=r if S and(z>0 and z<200)then n=z end l[#l+1]={[u[I(K(16799),24754799467022)]]=d,[u[I(K(18824),13101123809193)]]=q;[u[I(K(16404),5449406059475)]]=n,[u[I(K(17394),12526654401938)]]=h,[u[I(K(15199),30253599157775)]]=M;[u[I(K(17814),9380494844448)]]=s,[u[I(K(15460),2545919560003)]]=V,[u[I(K(17200),25843606904324)]]=Q,[u[I(K(18390),18883399992498)]]=X}end end end table[u[I(K(14961),6464123049860)]](l,function(M,p)if M[u[I(K(15531),15330279864261)]]~=p[u[I(K(18827),6445868881779)]]then return M[u[I(K(16735),19180835554759)]]end return M[u[I(K(15595),21304761699713)]]<p[u[I(K(14458),6492041189278)]]end)return l end local function R()local M=workspace:FindFirstChild(u[I(K(18271),2504042350876)])local p=M and M:FindFirstChild(u[I(K(16094),32994945693704)])local k=p and p:FindFirstChild(u[I(K(15846),2214123210766)])return k and k:FindFirstChild(u[I(K(15301),1364767507703)])end local function w()local M=R()local p=M and M:FindFirstChild(u[I(K(18797),32774821902139)])local k=p and p:FindFirstChild(u[I(K(18594),23541434176932)])local C=k and k:FindFirstChild(u[I(K(15487),2812215659067)])if C and C:IsA(u[I(K(16840),30430771965620)])then return C[u[I(K(17576),10308236092800)]]end if k then local M,p=pcall(function()return(k:GetPivot())[u[I(K(18698),22997030458281)]]end)if M then return p end end return nil end local function F()local M=R()if not M then return{}end local p={}local k=M:FindFirstChild(u[I(K(14432),5484840621044)])if k then for M,k in ipairs(k:GetChildren())do local C,l=pcall(function()return k:GetAttribute(u[I(K(15364),29534170180465)])end)if C and l~=nil then p[#p+1]=k end end end if#p==0 then for M,k in ipairs(M:GetDescendants())do local C,l=pcall(function()return k:GetAttribute(u[I(K(18802),31288717865427)])end)if C and l~=nil then p[#p+1]=k end end end return p end local function N()local M=v()local k={}for C,l in ipairs(F())do if l and l[u[I(K(18183),32519263549005)]]then local C,d=pcall(function()return l:GetAttribute(u[I(K(18066),10832238094184)])end)local e,y=pcall(function()return l:GetAttribute(u[I(K(17049),2249557772335)])end)if C and(d==u[I(K(18023),16084069628547)]and not y)then local C,d=pcall(function()return(l:GetPivot())[u[I(K(14733),22740398330554)]]end)if C then local C=p[u[I(K(15057),14546424411371)]][l]if not C or tick()>C then if C then p[u[I(K(15031),10040866219143)]][l]=nil end k[#k+1]={[u[I(K(15832),4150138801945)]]=l;[u[I(K(16058),20331921918455)]]=d;[u[I(K(18943),32325984122265)]]=(Vector2[u[I(K(18668),32849986123649)]](M[u[I(K(17545),34793518136979)]]-d[u[I(K(16906),13590765023601)]],M[u[I(K(17300),14644137899334)]]-d[u[I(K(15890),14957680080490)]]))[u[I(K(16504),10801098630987)]]}end end end end end table[u[I(K(14459),28912454691118)]](k,function(M,p)return M[u[I(K(17803),22436520120735)]]<p[u[I(K(17361),3004421311214)]]end)return k end local function i()for M,p in ipairs(F())do if p and p[u[I(K(16850),22073584308301)]]then local M,k=pcall(function()return p:GetAttribute(u[I(K(14620),4593607708854)])end)local C,l=pcall(function()return p:GetAttribute(u[I(K(15585),13362051035292)])end)if M and(k==u[I(K(18148),14695679079798)]and(C and l==e[u[I(K(18863),9195805614452)]]))then return p end end end return nil end local function H()local M=e[u[I(K(15799),14646285448520)]]if not M then return nil,nil end local p,k=pcall(function()return M:GetAttribute(u[I(K(15357),25308867157010)])end)local C,l=pcall(function()return M:GetAttribute(u[I(K(15290),18649317131224)])end)return(p and k)or nil,(C and l)or nil end local function f()local M=e[u[I(K(18938),12996967673672)]]if not M then return false end local p,k=H()if p==u[I(K(15196),8553688407838)]then return true end local C,l=pcall(function()return M:GetAttribute(u[I(K(14454),11509789862367)])end)if C and type(l)==u[I(K(17755),28797560809667)]then local M=.82-((J()-l))if M>0 and M<2 then task[u[I(K(15299),1321816523983)]](M)end end local d=M:FindFirstChild(u[I(K(14575),1083438564337)])local y=k if typeof(y)~=u[I(K(18077),14404686165095)]then local p=d and d[u[I(K(17227),27038718026333)]]or Vector3[u[I(K(14524),35088806150054)]](0,0,0)y=CFrame[u[I(K(14420),18348660245184)]](p+Vector3[u[I(K(16789),15192836716357)]](1,-2.5,0))pcall(function()M:SetAttribute(u[I(K(18024),14339185914922)],y)end)end local s=J()pcall(function()M:SetAttribute(u[I(K(15474),13829142983247)],s)end)pcall(function()M:SetAttribute(u[I(K(15793),3519833115854)],u[I(K(16947),9958185575482)])end)j(y)task[u[I(K(16153),15445173745712)]](.18)return select(1,H())==u[I(K(17813),17812846723277)]end local function G()local M=e[u[I(K(15083),8772738424810)]]if not M then return false end for p=1,2,1 do local k,C=H()if k==u[I(K(17658),1212291515497)]and C==nil then return true end local l,d=pcall(function()return M:GetAttribute(u[I(K(17523),20712038124377)])end)if l and type(d)==u[I(K(17780),29530948856686)]then local M=.85-((J()-d))if M>0 and M<2 then task[u[I(K(16173),32421550061042)]](M)end end if p==2 and typeof(C)==u[I(K(16432),33474922936775)]then local M=C[u[I(K(16191),6897927985432)]]local p=v()if(Vector2[u[I(K(16344),16468480932841)]](p[u[I(K(19013),3738883132826)]]-M[u[I(K(15012),32106934105293)]],p[u[I(K(17406),20426414082639)]]-M[u[I(K(16652),2379484498088)]]))[u[I(K(18796),13308362305642)]]>3.5 then z(M)r(.4)end end local e=J()pcall(function()M:SetAttribute(u[I(K(18809),31457300476528)],nil)end)pcall(function()M:SetAttribute(u[I(K(15432),7543266515825)],e)end)pcall(function()M:SetAttribute(u[I(K(18103),18253094306407)],u[I(K(18038),24746209270278)])end)T()task[u[I(K(17382),23728270956114)]](.38)if select(1,H())==u[I(K(15746),8216523185636)]then return true end task[u[I(K(17673),17590575382526)]](.85)end return select(1,H())==u[I(K(15271),10087038526642)]end local function Mu(M,p)local k=0 for p=1,p,1 do if math[u[I(K(15828),14631252604218)]](M/(2^((p-1))))%2==0 then k=k+(2^((p-1)))end end return k end local function Ku(p)local k=b()if k and type(k[u[I(K(18535),11176919738537)]])==u[I(K(17985),34217974955131)]then local M=k[u[I(K(15166),26136747368213)]][p]if type(M)==u[I(K(18920),9829332624322)]and M[u[I(K(18965),16559751773246)]]~=nil then return M[u[I(K(18841),33935572237172)]]==true end end return M[u[I(K(16682),12985156153149)]][p]==true end local function Iu(k)if not k[u[I(K(18329),25649253702991)]]then return false end z(k[u[I(K(17931),25773811555779)]])r()if not f()then y(u[I(K(14858),19684435838876)])return false end if Ku(k[u[I(K(17337),28283222779620)]])then P(k[u[I(K(16135),23990271956806)]])task[u[I(K(15497),12469744348509)]](M[u[I(K(17843),17475681501075)]])end local C=0 pcall(function()C=tonumber(e:GetAttribute(u[I(K(18631),29947573398770)]))or 0 end)local l=1 while l<=5 and M[u[I(K(15971),5631947740285)]]do if not k[u[I(K(17353),16450226764760)]][u[I(K(15987),10174014268675)]]then break end local M=math[u[I(K(16092),26461027295299)]](o(k[u[I(K(16619),21149064383728)]],u[I(K(19195),27368366826384)],0))if M>=k[u[I(K(14478),9320363467240)]]then break end local p=Mu(M,k[u[I(K(15237),24096575641513)]])if p<=0 then break end E(k[u[I(K(16804),16963491020214)]],p)y(u[I(K(14801),11151149148305)]..(tostring(k[u[I(K(18130),15444099971119)]])..(u[I(K(18746),27270653338421)]..(tostring(p)..(u[I(K(18647),14623736182067)]..(l..u[I(K(14698),27485408257021)]))))))task[u[I(K(17030),21856681840515)]](.45)l=l+1 end local d=k[u[I(K(15574),13935446667954)]]if k[u[I(K(15631),13072131895182)]][u[I(K(17166),17229787119278)]]then d=math[u[I(K(15525),23472712602980)]](o(k[u[I(K(17181),1497915557235)]],u[I(K(18696),6430836037477)],0))end local s=0 pcall(function()s=tonumber(e:GetAttribute(u[I(K(18817),17348976099101)]))or 0 end)G()if d>=k[u[I(K(16987),9750947079033)]]or s>C then p[u[I(K(17351),19601755195215)]]=p[u[I(K(17705),34841837993664)]]+1 y(u[I(K(18405),30377083235970)]..(tostring(k[u[I(K(18963),34885862751977)]])..(u[I(K(15462),27561646253124)]..(d..(u[I(K(16404),24530380577085)]..k[u[I(K(17939),21271474687330)]])))))return true end y(u[I(K(18410),31119061479733)]..(tostring(k[u[I(K(17522),24372535711914)]])..u[I(K(17734),30363124166261)]))return false end local function uu()if not i()then return true end local M=w()if not M then y(u[I(K(17301),15877904906691)])D()return false end local k=0 pcall(function()k=tonumber(e:GetAttribute(u[I(K(14708),8305646476855)]))or 0 end)z(M)r()c()task[u[I(K(14813),6716460079215)]](.6)local C=0 pcall(function()C=tonumber(e:GetAttribute(u[I(K(18453),823585112831)]))or 0 end)if(not i())or C>k then p[u[I(K(15980),2159360706523)]]=p[u[I(K(14491),33826047228686)]]+1 y(u[I(K(15268),30181656260044)])return true end D()task[u[I(K(17799),33949531306881)]](.35)y(u[I(K(16725),35125314486217)])return false end local function pu(M)if not t then return false end if not G()then y(u[I(K(18977),3627210575154)])return false end z(M[u[I(K(17001),30486608244456)]])r()pcall(function()M[u[I(K(16490),26894832230871)]]:SetAttribute(u[I(K(14444),26119566974725)],e[u[I(K(18194),20610029538042)]])M[u[I(K(15425),29770400590925)]]:SetAttribute(u[I(K(16621),29057414261173)],1)M[u[I(K(16622),24884726192775)]]:SetAttribute(u[I(K(19131),27867672012129)],u[I(K(15891),9784234091416)])end)local p=e[u[I(K(17050),11147927824526)]]if p then pcall(function()p:SetAttribute(u[I(K(15894),1929572943621)],u[I(K(15092),26123862073097)])end)end x(M[u[I(K(15889),2874494585461)]])task[u[I(K(17475),1293898384565)]](.45)if not i()then y(u[I(K(16231),7584069950359)])return false end return uu()end local function ku()local M=e:FindFirstChild(u[I(K(17162),5635169064064)])if not M then return nil end local p=M:FindFirstChild(u[I(K(17891),19185130653131)])local k=p and p:FindFirstChild(u[I(K(14878),8730861215683)])if not k then return nil end for M,p in ipairs(k:GetDescendants())do if p:IsA(u[I(K(14704),18282086220418)])then local M=string[u[I(K(15766),7081543440835)]](tostring(p[u[I(K(16152),9127084040500)]]or u[I(K(16265),17652854308920)]),u[I(K(18742),29775769463890)])if M then return tonumber(M)end end end return nil end W[u[I(K(16123),4673067028736)]]=ku local function Cu()if not M[u[I(K(15587),7336028019376)]]or not p[u[I(K(18825),34744124505701)]]then return false end if p[u[I(K(17340),24509978859818)]]then return false end if i()then uu()task[u[I(K(17498),26011115740832)]](.1)return true end local k=Y()local C=k[1]local l=C and C[u[I(K(16914),23805582726810)]]or math[u[I(K(18118),15540739684489)]]local d=C and C[u[I(K(15692),20986924420185)]]or false local e=nil if M[u[I(K(15736),25982123826821)]]then local M=N()e=M[1]if e then if not C then elseif e[u[I(K(17352),4358451072987)]]+10<l then elseif d then e=nil else e=nil end end end if e then Z()local k=pu(e)if not k and e[u[I(K(16693),5010232250938)]][u[I(K(17524),8294908730925)]]then p[u[I(K(14581),34790296813200)]][e[u[I(K(16213),24289855068253)]]]=tick()+3 end if M[u[I(K(14457),831101534982)]]>0 then task[u[I(K(15496),8809246760972)]](M[u[I(K(17152),27049455772263)]])end return true end if C then Z()local k=Iu(C)if not k and C[u[I(K(16346),16977450089923)]][u[I(K(17125),15491346053211)]]then p[u[I(K(16426),1855482496704)]][C[u[I(K(18285),32012441941109)]]]=tick()+4 end if M[u[I(K(15701),10539097630295)]]>0 then task[u[I(K(16673),21617230106276)]](M[u[I(K(16968),21736419086099)]])end return true end if M[u[I(K(14390),2252779096114)]]then if not p[u[I(K(17011),33608070986307)]]then O()y(u[I(K(16194),10365146146229)])end else Z()y(u[I(K(17174),22158412501148)])end task[u[I(K(18621),31238250459556)]](.4)return false end local function lu(M,p,k)if not L then return end pcall(function()if k then if L:IsA(u[I(K(14871),29967975116037)])then L:InvokeServer(M,p)else L:FireServer(M,p)end else if L:IsA(u[I(K(18780),23203195180137)])then L:InvokeServer(M)else L:FireServer(M)end end end)end function W.start()if not L then y(u[I(K(16582),31568973034200)])return end y(u[I(K(18117),14884663408166)])p[u[I(K(15809),33842153847581)]]=true lu(u[I(K(18917),35057666686857)],u[I(K(18090),15527854389373)],true)task[u[I(K(16683),16055077714536)]](.7)lu(u[I(K(18012),30795855327240)],u[I(K(17114),6580090705904)],true)task[u[I(K(17551),5783349957898)]](.4)U()y(u[I(K(14408),4869567779255)]..(tostring(M[u[I(K(18251),2321500670066)]])..u[I(K(15111),18671866397677)]))task[u[I(K(16352),17767748190371)]](M[u[I(K(18080),22675971854974)]])p[u[I(K(15759),1279939314856)]]=false p[u[I(K(18725),32961658681321)]]=true p[u[I(K(16966),34665738960412)]]=0 end function W.stop()y(u[I(K(15419),5511684985869)])Z()p[u[I(K(17275),17399443504972)]]=false lu(u[I(K(15024),629231911498)],nil,true)p[u[I(K(18981),2014401136468)]]=false end function W.onEvent(M)if type(M)~=u[I(K(17636),33426603080090)]then return end local k=M[u[I(K(14789),7778423151692)]]if k==u[I(K(18883),4010548104855)]then p[u[I(K(15768),5433299440580)]]=true if not p[u[I(K(16643),30380304559749)]]then y(u[I(K(18061),27510105072660)])end elseif k==u[I(K(15378),27449973695452)]then p[u[I(K(15090),12463301700951)]]=false Z()y(u[I(K(19115),32953068484577)])elseif k==u[I(K(16097),26117419425539)]then p[u[I(K(15977),19650075051900)]]=p[u[I(K(16350),17368304041775)]]+1 elseif k==u[I(K(18763),18997220099356)]then y(u[I(K(17800),1156455236661)]..tostring(M[u[I(K(17237),21022358981754)]]or u[I(K(16265),16059372812908)]))end end function W.step()return Cu()end function W.cfg()return M end function W.leaveSky()Z()end end local t={}do local M={[u[I(K(17554),23639147664895)]]=false;[u[I(K(16713),28038402172416)]]=false;[u[I(K(15713),5777981084933)]]=false,[u[I(K(16848),5857440404815)]]=false;[u[I(K(15981),12394580126999)]]=false;[u[I(K(16933),7071879469498)]]=25,[u[I(K(18135),34650706116110)]]=90;[u[I(K(15321),17536886652876)]]={[u[I(K(16177),10467154732564)]]=false;[u[I(K(14373),20244946176422)]]=false,[u[I(K(18592),4637632467167)]]=false;[u[I(K(17421),19203384821212)]]=false;[u[I(K(16915),27931024713116)]]=false;[u[I(K(19207),30276148424228)]]=false}}local p={[u[I(K(16648),31171676434790)]]=false;[u[I(K(17035),23227891995776)]]=false;[u[I(K(17047),24805266872893)]]=0;[u[I(K(17014),7375757679317)]]=0;[u[I(K(14596),1873736664785)]]=false,[u[I(K(18340),4401402056707)]]=false;[u[I(K(16491),20246019951015)]]={}}local function C(M)local k=p[u[I(K(16613),10720565536512)]][M]if not k then return false end if os[u[I(K(16600),5046740587100)]]()<k then return true end p[u[I(K(17580),8658918317952)]][M]=nil return false end local l={u[I(K(18844),17068720930328)],u[I(K(16941),14624809956660)],u[I(K(15226),11106050615399)],u[I(K(19129),4850239836581)],u[I(K(18461),28612871579671)],u[I(K(18075),25889779211823)]}local function d(M)t[u[I(K(14370),34831100247734)]]=M s(u[I(K(14347),19900264532069)],M)if t[u[I(K(18283),20735661165423)]]then pcall(t[u[I(K(18771),3252463242197)]],M)end end t[u[I(K(19072),14896474928689)]]=u[I(K(18039),2859461741159)]local function y()return e[u[I(K(15743),4972650140183)]]end local function V()local M=y()return M and M:FindFirstChild(u[I(K(15540),14156644234112)])end local function q()local M=y()return M and M:FindFirstChildOfClass(u[I(K(19158),5921866880395)])end local function h(M,K)local I,u=pcall(function()return e:GetAttribute(M)end)if I and u~=nil then return u end return K end local function L(M)local p,k=pcall(function()return e:GetAttribute(u[I(K(17004),3715260091780)]..M)end)if not p or k==nil then return 100 end return tonumber(k)or 100 end local function S()local M=k:FindFirstChild(u[I(K(16617),15526780614780)])if not M then return nil end return M:FindFirstChild(u[I(K(14846),32809182689115)])end local function Q(M)local K=S()if not K then return nil end return K:FindFirstChild(M)end function t.isFainted()local M=y()if h(u[I(K(18911),22569668170267)],false)==true then return true end if M and M:GetAttribute(u[I(K(16417),13642306204065)])==true then return true end return false end function t.isFrozen()return h(u[I(K(16762),26165739282224)],false)==true end function t.isBlocked()return t[u[I(K(16288),31357439439379)]]()or t[u[I(K(14735),25743745867175)]]()end local function X()local M=y()local C=t[u[I(K(14683),2580280346979)]]()if C then local k=u[I(K(16265),28918897338676)]if M then k=tostring(M:GetAttribute(u[I(K(17972),23470565053794)])or u[I(K(16265),4373483917289)])end if k==u[I(K(17893),16856113560914)]then p[u[I(K(17536),21866345811852)]]=true elseif os[u[I(K(16529),32207868917035)]]()-p[u[I(K(19065),12197005601887)]]>=1.2 then local M=Q(u[I(K(17068),6529623300033)])if M then p[u[I(K(18939),15244377896821)]]=os[u[I(K(18176),14087922660160)]]()p[u[I(K(15440),17894453592345)]]=true pcall(function()M:FireServer(u[I(K(16250),7505684405070)])end)end end elseif p[u[I(K(16785),11858766605092)]]then p[u[I(K(17136),27271727113014)]]=false d(u[I(K(18850),33934498462579)])end local l=t[u[I(K(14391),20840891075537)]]()if l then local C=M~=nil and M:GetAttribute(u[I(K(15386),17635673915432)])~=nil if C then p[u[I(K(15630),26592027795645)]]=true elseif os[u[I(K(18159),16601628982373)]]()-p[u[I(K(18403),4024507174564)]]>=1.2 then local M=k:FindFirstChild(u[I(K(14643),21978018369524)])local C=M and M:FindFirstChild(u[I(K(15457),29906769964236)])if C then p[u[I(K(16283),6901149309211)]]=os[u[I(K(15307),25309940931603)]]()p[u[I(K(14920),2801477913137)]]=true pcall(function()C:FireServer(u[I(K(18691),30435067063992)])end)end end elseif p[u[I(K(18142),15576174246058)]]then p[u[I(K(18349),28503346571185)]]=false d(u[I(K(17613),7065436821940)])end end local function z()local M=workspace:FindFirstChild(u[I(K(15960),23456605984085)])if not M then return nil end return M:FindFirstChild(u[I(K(15469),17766674415778)]..tostring(e[u[I(K(16779),11715954584223)]]))end local function r()local M=Q(u[I(K(16208),5959448991150)])local p=Q(u[I(K(18914),5323774432094)])if M then pcall(function()M:FireServer()end)end if p then pcall(function()p:FireServer()end)end end local function n()local M=k:FindFirstChild(u[I(K(14360),30755051892706)])if not M then return false end local p=M:FindFirstChild(u[I(K(18970),27224481030922)])if not p then local k=M:FindFirstChild(u[I(K(15807),5260421731107)])p=k and k:FindFirstChild(u[I(K(16748),16242988268311)])end if not p then return false end pcall(function()if p:IsA(u[I(K(16149),25204711021489)])then p:InvokeServer()else p:FireServer()end end)local C=os[u[I(K(18105),12359145565430)]]()+8 while os[u[I(K(16992),29307603741342)]]()<C do if z()then return true end task[u[I(K(16899),34412328156464)]](.4)end return z()~=nil end local function O(M,p)local C={}local l=z()if l then local d=k:FindFirstChild(u[I(K(16879),835396633354)])local e=d and d:FindFirstChild(u[I(K(19084),6659550025786)])local y,s=false,nil if e then y,s=pcall(require,e)end if y and(type(s)==u[I(K(14980),1685826111010)]and type(s[u[I(K(14393),4102892719853)]])==u[I(K(19182),12152980843574)])then for k,l in ipairs(l:GetDescendants())do if l:IsA(u[I(K(17410),26333248118732)])then local k=l:GetAttribute(u[I(K(14796),20722775870307)])local d=l:GetAttribute(u[I(K(18454),16360029698948)])if k and d then local e=s[u[I(K(18618),10513327040063)]][tostring(k)]if type(e)==u[I(K(16790),32494566733366)]and type(e[u[I(K(16649),10109587793095)]])==u[I(K(15019),7394011847398)]then local k,y=nil,0 for p,C in ipairs(e[u[I(K(15409),25162833812362)]])do if type(C)==u[I(K(16550),32787707197255)]and C[u[I(K(17518),32713616750338)]]then local p=type(C[u[I(K(16252),33858260466476)]])==u[I(K(18818),13206353719307)]and tonumber(C[u[I(K(19035),11830848465674)]][M])or 0 local l=type(C[u[I(K(16866),5539603125287)]])==u[I(K(17020),5966965413301)]and tonumber(C[u[I(K(18420),15612682582220)]][M])or 0 local d=p>0 and(p*10)or l if d>y then y=d k=tostring(C[u[I(K(16291),34347901680884)]])end end end if k then local M=l:FindFirstChild(u[I(K(16530),33579079072296)],true)or l[u[I(K(15132),30705658261428)]]or l:FindFirstChildWhichIsA(u[I(K(17742),11274633226500)])if M then local e=p and((M[u[I(K(18959),20592849144554)]]-p))[u[I(K(15970),28765347571877)]]or 0 C[#C+1]={[u[I(K(16476),34737681858143)]]=l,[u[I(K(18337),18933867398369)]]=tostring(d),[u[I(K(17714),7965259930874)]]=k,[u[I(K(14732),2687657806279)]]=M,[u[I(K(15641),16568341969990)]]=M[u[I(K(15103),31203889672580)]],[u[I(K(18714),1452817024329)]]=e;[u[I(K(17962),9462101713516)]]=y-e*.001}end end end end end end end end table[u[I(K(18034),11239198664931)]](C,function(M,p)return M[u[I(K(16002),1733072193102)]]>p[u[I(K(15834),16574784617548)]]end)return C end local function Z(M,p)local k={}local C,l=pcall(function()return(game:GetService(u[I(K(17609),28160812476018)])):GetTagged(u[I(K(18995),18514021532506)])end)if not C then l={}end local d,e=pcall(function()return(game:GetService(u[I(K(16150),21229597478203)])):GetTagged(u[I(K(14555),1849039849146)])end)if not d then e={}end local function y(M)local p=M:GetAttribute(u[I(K(18875),29141168679427)])if p==nil and M[u[I(K(15164),4752526348618)]]then p=M[u[I(K(17994),28247788218051)]]:GetAttribute(u[I(K(18519),2293582530648)])end return p~=nil and tostring(p)or u[I(K(16265),31282275217869)]end local function s(M,C,l,d)local e=M:GetAttribute(u[I(K(16803),30313730534983)])or(M[u[I(K(17949),9891611550716)]]and M[u[I(K(17289),14780507272645)]]:GetAttribute(u[I(K(14577),12166939913283)]))local y=M:IsA(u[I(K(16672),26829331980698)])and M or M:FindFirstChildWhichIsA(u[I(K(16006),26680077312271)])if not e or not y then return end local s=p and((y[u[I(K(17096),1768506754671)]]-p))[u[I(K(18052),27627146503297)]]or 0 k[#k+1]={[u[I(K(15488),31722522800999)]]=M;[u[I(K(17481),22077879406673)]]=tostring(e);[u[I(K(17449),21428245777908)]]=C,[u[I(K(15553),18786760279128)]]=y;[u[I(K(18305),21425024454129)]]=y[u[I(K(15812),33756251880141)]];[u[I(K(17178),10847270938486)]]=s;[u[I(K(14731),6378221082420)]]=d;[u[I(K(14503),33122724870271)]]=true,[u[I(K(17418),21434688425466)]]=l-s*.02}end if M==u[I(K(16783),171803934880)]then for M,p in ipairs(l)do local k=y(p)if k~=u[I(K(18383),13706732679645)]then local M=((k==u[I(K(18188),25094112238410)]or k==u[I(K(19121),8113440824708)]or k==u[I(K(15025),33399758715265)]))and 20 or 0 s(p,u[I(K(15256),9616725254908)],50+M)end end elseif M==u[I(K(16471),17019327299050)]then local M={}local function p(p)for p,k in ipairs(p)do local C=y(k)local l,d=nil,50 if C==u[I(K(18885),32969175103472)]then l,d=u[I(K(15052),32601944192666)],80 elseif C==u[I(K(15680),21126515117275)]then l,d=u[I(K(15078),12782212755072)],70 elseif C==u[I(K(17852),6929067448629)]then l,d=u[I(K(14568),21007326137452)],60 elseif C==u[I(K(15278),10567015769713)]then l,d=u[I(K(18426),5590070531158)],55 elseif C==u[I(K(16405),4940436902393)]then l,d=u[I(K(14832),22417192178061)],50 end if l then local p=k:GetAttribute(u[I(K(17318),34646411017738)])or(k[u[I(K(14808),15628789201115)]]and k[u[I(K(18754),476755919292)]]:GetAttribute(u[I(K(15360),21039539375242)]))local C=p and tostring(p)or nil if not C or not M[C]then if C then M[C]=true end s(k,l,d)end end end end p(l)p(e)elseif M==u[I(K(16749),2063794767746)]then for M,p in ipairs(e)do if y(p)==u[I(K(15003),9176477671778)]then s(p,u[I(K(18986),25452752952472)],90,{11,13;15})end end elseif M==u[I(K(18554),5741472748771)]then for M,p in ipairs(l)do if y(p)==u[I(K(19096),26641421426923)]then s(p,u[I(K(16708),19251704677897)],80)end end end table[u[I(K(15804),30048508210512)]](k,function(M,p)return M[u[I(K(17840),23002399331246)]]>p[u[I(K(15538),23605860652512)]]end)return k end local function W(M,p)local k=O(M,p)for M,K in ipairs(Z(M,p))do k[#k+1]=K end table[u[I(K(17338),1809310189205)]](k,function(M,p)return M[u[I(K(18614),23301982442693)]]>p[u[I(K(17413),20192331221365)]]end)return k end local function g(M,p,k)local C=y()local l=RaycastParams[u[I(K(16954),32484902762029)]]()l[u[I(K(18792),23411507451179)]]=Enum[u[I(K(14767),31251135754672)]][u[I(K(15547),32114450527444)]]l[u[I(K(17520),4882453074371)]]={C,M}local d=Vector3[u[I(K(18543),32592280221329)]](p[u[I(K(16579),20137568717122)]],p[u[I(K(16578),31350996791821)]]+2.5,p[u[I(K(16730),28727765461122)]])for M,p in ipairs(k or{4.5;6.5,8.5})do for M=0,315,45 do local k=math[u[I(K(16059),33075478788179)]](M)local C=d+Vector3[u[I(K(15675),25911254703683)]](math[u[I(K(16043),26245198602106)]](k)*p,0,math[u[I(K(15988),11322953083185)]](k)*p)local e=workspace:Raycast(C,d-C,l)local y=workspace:Raycast(C+Vector3[u[I(K(15349),30969806811306)]](0,4,0),Vector3[u[I(K(15910),19332237772372)]](0,-14,0),l)if not e and y then return Vector3[u[I(K(16861),14090070209346)]](C[u[I(K(16519),3339438984230)]],y[u[I(K(18352),10483261351459)]][u[I(K(15544),8557983506210)]]+3,C[u[I(K(18527),122410303602)]])end end end return nil end local function J(p,k,C)local l=V()if not l or not q()then return false end local d=Q(u[I(K(19081),8057604545872)])if not d then return false end local e=math[u[I(K(16005),14641990350148)]](99.5,C)r()task[u[I(K(18918),5033855291984)]](.25)local s=g(k[u[I(K(16692),20859145243618)]],k[u[I(K(14738),12847713005245)]],k[u[I(K(16642),5058552107623)]])or(k[u[I(K(16811),22519200764396)]]+Vector3[u[I(K(16071),28114640168519)]](3,3,3))v[u[I(K(19166),15708248520997)]](s,55)task[u[I(K(16349),15024254105256)]](.25)pcall(function()d:FireServer({[u[I(K(18397),11535560452599)]]=k[u[I(K(15708),26927045468661)]];[u[I(K(18759),18664349975526)]]=k[u[I(K(18290),344681644353)]]})end)local S=os[u[I(K(18473),25521474526424)]]()local X=S+120 local z=L(p)local n=os[u[I(K(14783),6472713246604)]]()local O=0 local Z=false while M[u[I(K(15055),10362998597043)]]and(M[u[I(K(18076),3410308107368)]]and os[u[I(K(18880),271664972029)]]()<X)do if t[u[I(K(15304),23247219938450)]]()then break end local M=L(p)if M>=e then break end local C=tostring(h(u[I(K(18155),971766006665)],u[I(K(16265),124557852788)])or u[I(K(16265),6441573783407)])local l=y()local V=l and l:FindFirstChildOfClass(u[I(K(14418),28509789218743)])local q=V and((V[u[I(K(19180),16463112059876)]]or V[u[I(K(17671),9417003180610)]]~=nil))local Q=C==u[I(K(16265),18242356560477)]or string[u[I(K(17236),5001642054194)]](C,u[I(K(16559),9027223003351)],1,true)~=nil if(not Q)or q then Z=true end if M>z+.05 then z=M n=os[u[I(K(18375),22999178007467)]]()Z=true elseif os[u[I(K(17709),22908980941655)]]()-S>3 and(not Z and O<3)then O=O+1 local M=g(k[u[I(K(18087),12790802951816)]],k[u[I(K(17038),28113566393926)]],k[u[I(K(15563),7501389306698)]])or s v[u[I(K(16362),34894452948721)]](M,60)task[u[I(K(15625),19126073050516)]](.25)pcall(function()d:FireServer({[u[I(K(16115),30740019048404)]]=k[u[I(K(18197),16984966512074)]],[u[I(K(18625),24242608986161)]]=k[u[I(K(17504),34312467119315)]]})end)S=os[u[I(K(15038),31159864914267)]]()O=O elseif os[u[I(K(15257),31524948275887)]]()-n>8 and O<3 then O=O+1 pcall(function()d:FireServer({[u[I(K(18708),35010420604765)]]=k[u[I(K(17944),29360218696399)]];[u[I(K(17197),20269642992061)]]=k[u[I(K(18242),32123040724188)]]})end)n=os[u[I(K(17472),35108134092728)]]()elseif os[u[I(K(18470),21625820303020)]]()-n>25 then break end task[u[I(K(18732),6221449991842)]](.4)end r()task[u[I(K(14621),23634852566523)]](.3)return L(p)>=e end local function U()local M=e:GetAttribute(u[I(K(16057),31114766381361)])if M~=nil and tostring(M)~=u[I(K(16265),32712542975745)]then return tostring(M)end local p=y()for M,p in ipairs({workspace:FindFirstChild(u[I(K(17433),32342090741160)]),p})do if p then for M,p in ipairs(p:GetDescendants())do local k=p:GetAttribute(u[I(K(14540),19275327718943)])if k and(p:GetAttribute(u[I(K(16334),15784486517100)])==u[I(K(14925),5389274682267)]and p:GetAttribute(u[I(K(17066),608830194231)])==u[I(K(18174),14407907488874)])then local M=p:GetAttribute(u[I(K(14602),6683173066832)])if M==nil or M==e[u[I(K(18156),9890537776123)]]then return tostring(k)end end end end end return nil end local function P()local M={}local p=k:FindFirstChild(u[I(K(15825),20572447427287)])local C=p and p:FindFirstChild(u[I(K(15568),19385926502022)])if not C then return M end local l,d=pcall(require,C)if l and type(d)==u[I(K(15000),33015347410971)]then for p,k in ipairs(d)do if type(k)==u[I(K(18400),30359902842482)]and k[u[I(K(16996),28958626998617)]]then M[tostring(k[u[I(K(16021),9150707081546)]])]=tonumber(k[u[I(K(17741),33043265550389)]])or 30 end end end return M end local function j(M)local p={}if not M then return p end for M,k in ipairs(M:GetDescendants())do if k:IsA(u[I(K(15131),21216712183087)])and k:GetAttribute(u[I(K(14723),34983576239940)])then local M=string[u[I(K(14449),25130620574572)]](k[u[I(K(15816),8636369051499)]])local C=k:GetAttribute(u[I(K(15029),33803497962233)])==true if C or string[u[I(K(16453),8488188157665)]](M,u[I(K(14632),19756378736607)],1,true)then p[#p+1]={[u[I(K(14550),10294277023091)]]=k;[u[I(K(15650),34906264469244)]]=tostring(k:GetAttribute(u[I(K(16276),28522674513859)]));[u[I(K(15502),11198395230397)]]=C}end end end table[u[I(K(16507),9226945077649)]](p,function(M,p)return(M[u[I(K(18514),16151717427906)]]==true)and(p[u[I(K(15637),35005051731800)]]~=true)end)return p end local function T(M,p,C)local l=k:FindFirstChild(u[I(K(14372),30660559728522)])local d=l and l:FindFirstChild(u[I(K(17081),24673192597954)])local e,y=nil,false local s=M[u[I(K(16801),21057793543323)]]:Connect(function(M)if type(M)==u[I(K(16703),33465258965438)]and(M[u[I(K(16844),22743619654333)]]==u[I(K(14508),31134094324035)]and type(M[u[I(K(15831),18924203427032)]])==u[I(K(16134),25422687263868)])then local p=-1 for M,k in ipairs(M[u[I(K(19066),31080405594385)]])do if type(k)==u[I(K(15532),11200542779583)]and(k[u[I(K(18083),20240651078050)]]==true and k[u[I(K(15051),23820615571112)]])then local M=tostring(k[u[I(K(14826),20403864816186)]])local l=C[M]or 30 if l>p then p=l e=M end end end y=true end end)pcall(function()M:FireServer({[u[I(K(17292),9492167402120)]]=u[I(K(17842),15325984765889)],[u[I(K(19029),15420476930073)]]=p})end)local V=os[u[I(K(18214),28506567894964)]]()+2.5 while not y and os[u[I(K(16464),32757641508651)]]()<V do task[u[I(K(15392),9350429155844)]](.1)end pcall(function()s:Disconnect()end)pcall(function()if d then(require(d))[u[I(K(17435),27402727613360)]]()end end)return e end local function E(p,C)local l=k:FindFirstChild(u[I(K(17368),16824974097717)])local s=l and l:FindFirstChild(u[I(K(16858),27893442602361)])local V=l and l:FindFirstChild(u[I(K(18613),25532212272354)])if not s then return false end local q=math[u[I(K(16598),15936962509306)]](99.5,C)local S=P()local Q=j(p)if#Q==0 then return false end local X=L(u[I(K(14660),25539728694505)])for p,k in ipairs(Q)do if L(u[I(K(18910),33235471202536)])>=q then return true end if t[u[I(K(19051),16547940252723)]]()then return false end local C=k[u[I(K(17107),33929129589614)]]:FindFirstChildWhichIsA(u[I(K(18954),32328131671451)])or k[u[I(K(17698),10419908650472)]][u[I(K(15557),10229850547511)]]if C then v[u[I(K(14895),30949405094039)]](C[u[I(K(14472),1300341032123)]]+Vector3[u[I(K(16514),12908918157046)]](0,3,3),55)end local l=T(s,k[u[I(K(18518),26393379495940)]],S)if l then d(u[I(K(19008),22687783375497)]..(tostring(l)..u[I(K(15526),29443973114653)]))pcall(function()s:FireServer({[u[I(K(16447),3681973079397)]]=u[I(K(16345),30017368747315)],[u[I(K(16215),7083690990021)]]=l,[u[I(K(18088),4483008925775)]]=k[u[I(K(18777),24017116321631)]]})end)local p=nil local C=false local v=nil local S=os[u[I(K(16995),14393948419165)]]()+45 local Q=0 while M[u[I(K(17381),22036002197546)]]and(M[u[I(K(19155),19558804211495)]]and os[u[I(K(14648),29611481951161)]]()<S)do if t[u[I(K(16767),28408854407001)]]()then break end local M=e:GetAttribute(u[I(K(16999),28217722529447)])==true if M then C=true end local k=y()and(y()):GetAttribute(u[I(K(18530),19688730937248)])if k and(k~=u[I(K(15551),10917066287031)]and(V and os[u[I(K(18719),26208690265944)]]()-Q>=1))then Q=os[u[I(K(17364),10050530190480)]]()pcall(function()V:FireServer(u[I(K(15430),14426161656955)])end)end if not M then local M=C or(os[u[I(K(19127),18356176667335)]]()-Q>=2.5)p=U()if p then break end if C then v=v or os[u[I(K(14919),28911380916525)]]()if os[u[I(K(16295),8737303863241)]]()-v>=2.5 then break end end end task[u[I(K(15576),27898811475326)]](.3)end if p then d(u[I(K(15983),27199784215283)])pcall(function()s:FireServer({[u[I(K(18565),8047940574535)]]=u[I(K(15671),16189299538661)],[u[I(K(14684),3891359125032)]]=p})end)local k=os[u[I(K(15110),7208248842809)]]()+35 local C=false while M[u[I(K(14598),1626768508395)]]and(M[u[I(K(16737),30472649174747)]]and os[u[I(K(16219),25536507370726)]]()<k)do if t[u[I(K(16251),22368872321376)]]()then break end local M=L(u[I(K(16830),21049203346579)])if M>=q then break end if M>X+5 then C=true end local p=e:GetAttribute(u[I(K(14453),23029243696071)])==true local k=tostring(h(u[I(K(15015),3215954906035)],u[I(K(16265),5367799190407)])or u[I(K(16265),27680835232947)])if C and(not p and k==u[I(K(16265),4638706241760)])then break end task[u[I(K(18494),26451363323962)]](.4)end if L(u[I(K(15511),8172498427323)])>=q then return true end if L(u[I(K(16174),12363440663802)])>X+1 then return true end end end end return L(u[I(K(19174),2381632047274)])>=q end local function x(M)local p,k=nil,math[u[I(K(19025),32779117000511)]]local C,l=pcall(function()return(game:GetService(u[I(K(16031),3510169144517)])):GetTagged(u[I(K(18521),14797687666133)])end)if not C or type(l)~=u[I(K(15033),5889653642605)]then return nil end for C,l in ipairs(l)do local d=l:IsA(u[I(K(15410),26177550802747)])and l or l:FindFirstChildWhichIsA(u[I(K(17221),8045793025349)])local e=l:GetAttribute(u[I(K(15989),22323773788470)])or(l[u[I(K(14753),29108955441637)]]and l[u[I(K(16029),19317204928070)]]:GetAttribute(u[I(K(17111),13749683663365)]))if d and e then local C=((d[u[I(K(14424),21873862234003)]]-M))[u[I(K(16452),29201300056635)]]if C<k then k=C p={[u[I(K(17085),17380115562298)]]=tostring(e),[u[I(K(17772),5642685486215)]]=d[u[I(K(17749),3901023096369)]]}end end end return p end local function c(p)local k=x(p)if not k then return false end local C=Q(u[I(K(18171),4728903307572)])if not C then return false end pcall(function()e:RequestStreamAroundAsync(k[u[I(K(14669),26962480030230)]])end)v[u[I(K(14942),9861545862112)]](k[u[I(K(14670),16117356640930)]]+Vector3[u[I(K(17712),14750441584041)]](0,2.5,0),55)r()task[u[I(K(14511),27979344569801)]](.2)pcall(function()C:FireServer({[u[I(K(18458),30663781052301)]]=k[u[I(K(17239),18751325717559)]],[u[I(K(19060),17677551124559)]]=u[I(K(18277),12631884312052)]})end)local l=os[u[I(K(16843),4034171145901)]]()+20 while M[u[I(K(16085),17926666830135)]]and os[u[I(K(16332),32547181688423)]]()<l do if t[u[I(K(16434),21883526205340)]]()then break end local M=tostring(h(u[I(K(19039),34115966368796)],u[I(K(16265),10703385143024)])or u[I(K(16265),20725997194086)])if M~=u[I(K(16265),3676604206432)]and M~=u[I(K(18491),8472081538770)]then r()task[u[I(K(17533),31899695608844)]](.25)return true end local p=y()local k=p and p:FindFirstChildOfClass(u[I(K(18200),28758904924319)])if k and k[u[I(K(18720),16305267194705)]]then return true end task[u[I(K(17045),20453258447464)]](.3)end return false end local function D(p)local C=k:FindFirstChild(u[I(K(17770),34714058817097)])local l=C and C:FindFirstChild(u[I(K(16260),7461659646757)])local y=l and l:FindFirstChild(u[I(K(18264),19596386322250)])local s=k:FindFirstChild(u[I(K(17439),32473091241506)])local q=s and s:FindFirstChild(u[I(K(16186),25685762039153)])if not y or not q then return false end local S=math[u[I(K(16280),7559373134720)]](99.5,p)local Q=U()if not Q then local p=workspace:FindFirstChild(u[I(K(18276),27811835733293)])local k=p and p:FindFirstChild(u[I(K(16610),700101034636)])local C,l=pcall(function()return(k:GetPivot())[u[I(K(17428),34403737959720)]]end)if not C or type(l)~=u[I(K(14838),4218860375897)]then l=Vector3[u[I(K(18549),9935636309029)]](1224,350,3043)end local s=V()local q=s and((s[u[I(K(16591),21806214434644)]]-l))[u[I(K(17502),30237492538880)]]<=20 if not q then d(u[I(K(15491),24879357319810)])pcall(function()e:RequestStreamAroundAsync(l)end)v[u[I(K(16145),35145716203484)]](l+Vector3[u[I(K(18151),18117798707689)]](0,3,6),55)end d(u[I(K(19114),17107376815676)])c(l)for p,k in ipairs({u[I(K(17256),24555077392724)],u[I(K(17429),2411697735878)]})do if L(u[I(K(18921),25061899000620)])>=S then return true end local C,l=pcall(function()return y:InvokeServer(u[I(K(16577),24454142580982)],k)end)local d=C and(l~=false and not((type(l)==u[I(K(17464),33833563650837)]and l[u[I(K(18926),5209954325236)]]==false)))if d then local p=os[u[I(K(15731),8407655063190)]]()+22 while M[u[I(K(16389),24225428592673)]]and os[u[I(K(15053),30921486954621)]]()<p do Q=U()if Q then break end task[u[I(K(18104),5717849707725)]](.35)end end if Q then break end end if not Q then pcall(function()y:InvokeServer(u[I(K(17600),34154622254144)])end)return L(u[I(K(15756),15724355139892)])>=S end end local function X(p,k)local C=L(u[I(K(16728),13982692750046)])pcall(function()q:FireServer({[u[I(K(19044),9687594378046)]]=p;[u[I(K(17722),7390790523619)]]=k})end)local l=s and s:FindFirstChild(u[I(K(17789),26203321392979)])local d=os[u[I(K(16439),17272738102998)]]()+30 local y=false while M[u[I(K(15046),21171613650181)]]and(M[u[I(K(17072),18352955343556)]]and os[u[I(K(17660),21257515617621)]]()<d)do if t[u[I(K(16627),18734145324071)]]()then break end local M=L(u[I(K(17895),21522737942092)])if M>=S then break end if M>C+5 then y=true end if l and not y then pcall(function()l:FireServer(u[I(K(16929),3706669895036)])end)end local p=e:GetAttribute(u[I(K(15800),33747661683397)])==true local k=tostring(h(u[I(K(18566),10804319954766)],u[I(K(16265),10359777273264)])or u[I(K(16265),16223660325637)])if y and(not p and k==u[I(K(16265),14370325378119)])then break end if not y and(U()==nil and os[u[I(K(17908),7889021934771)]]()>d-24)then break end task[u[I(K(16147),10728081958663)]](.4)end return L(u[I(K(16595),16683235851441)])>=S,L(u[I(K(18422),8648180572022)])-C end d(u[I(K(16136),31046044807409)])local z=X(u[I(K(17884),10010800530539)],Q)if not z then local M=U()or Q if M then d(u[I(K(14586),35071625756566)])local p=workspace:FindFirstChild(u[I(K(18460),26576994951343)])local k=p and p:FindFirstChild(u[I(K(17176),6940878969152)])local C,l=pcall(function()return(k:GetPivot())[u[I(K(16688),25196120824745)]]end)if not C or type(l)~=u[I(K(14588),4687026098445)]then l=rp[u[I(K(18843),33047560648761)]]end c(l)z=X(u[I(K(18767),32194983621919)],M)end end return z end local function b(p)local C=math[u[I(K(17630),29286128249482)]](99.5,M[u[I(K(16300),30749683019741)]])local l,e=0,0 local y=L(p)while M[u[I(K(16976),33478144260554)]]and(M[u[I(K(17856),23440499365190)]]and l<4)do if L(p)>=C then return true end if t[u[I(K(17778),18210143322687)]]()then return false end l=l+1 local s=V()if not s then return false end if p==u[I(K(17752),33944162433916)]then if U()then d(u[I(K(17456),5488061944823)])local p=k:FindFirstChild(u[I(K(17935),30748609245148)])local l=p and p:FindFirstChild(u[I(K(15351),23743303800416)])if l then pcall(function()l:FireServer({[u[I(K(17721),14754736682413)]]=u[I(K(16179),7392938072805)];[u[I(K(14730),30462985203410)]]=U()})end)local p=os[u[I(K(17918),410181894526)]]()+30 while M[u[I(K(16498),5105798189715)]]and os[u[I(K(14441),28234902922935)]]()<p do if L(u[I(K(15984),29700605242380)])>=C then return true end task[u[I(K(16502),21713869819646)]](.4)end end end if L(u[I(K(16009),10112809116874)])>=C then return true end if not z()then n()s=V()end local l=z()if l and E(l,C)then return true end if L(u[I(K(17299),26712290550061)])>=C then return true end local y=W(p,s and s[u[I(K(15914),1543014090141)]]or Vector3[u[I(K(15014),5141232751284)]])if#y>0 then e=e%#y+1 d(string[u[I(K(14348),10626073372328)]](u[I(K(18417),33486734457298)],math[u[I(K(14433),22317331140912)]](L(u[I(K(18442),8439868300980)])),math[u[I(K(18421),11204837877955)]](C)))J(p,y[e],C)end if L(u[I(K(15926),11673003600503)])>=C then return true end if M[u[I(K(16964),8425909231271)]]then d(u[I(K(15592),3131126713188)])if D(C)then return true end end if L(u[I(K(18449),2666182314419)])<C then if not M[u[I(K(14828),8760926904287)]]then d(u[I(K(17138),21442204847617)])else d(u[I(K(15087),19196942173654)])end return false end return true end local v=s[u[I(K(19126),7448774351641)]]local q=W(p,v)if#q==0 and not z()then n()s=V()q=W(p,s and s[u[I(K(15155),24941636246204)]]or v)end if#q>0 then e=e%#q+1 local M=q[e]d(string[u[I(K(17586),16631694670977)]](u[I(K(14863),24281264871509)],p,math[u[I(K(17134),6562910312416)]](L(p)),math[u[I(K(15510),25523622075610)]](C),M[u[I(K(17812),3586407140620)]]and u[I(K(17619),9137821786430)]or u[I(K(16265),21924329639874)]))J(p,M,C)else d(u[I(K(15944),15010295035547)]..(p..u[I(K(17689),21943657582548)]))return false end if L(p)>=C then return true end if L(p)>M[u[I(K(14956),29707047889938)]]and L(p)>y then return true end task[u[I(K(17809),12110029859854)]](.3)end return L(p)>=C or(L(p)>M[u[I(K(17723),2374115625123)]]and L(p)>y)end local function A()M[u[I(K(17675),21221007281459)]]=true p[u[I(K(16379),9011116384456)]]=true local k=math[u[I(K(15169),31243619332521)]](99.5,M[u[I(K(17173),21393884990932)]])local e=os[u[I(K(15118),32944478287833)]]()+900 local y={}while M[u[I(K(18243),34472459533672)]]and(M[u[I(K(14996),27577752872019)]]and os[u[I(K(18465),409108119933)]]()<e)do if t[u[I(K(14493),20386684422698)]]()then d(u[I(K(15567),3802235833813)])task[u[I(K(18870),12966901985068)]](1)else local e,s=nil,math[u[I(K(16079),32382894175694)]]for p,l in ipairs(l)do if M[u[I(K(17798),5190626382562)]][l]and(not C(l)and not y[l])then local p=L(l)if p<=M[u[I(K(15297),23616598398442)]]and(p<k and p<s)then e,s=l,p end end end if not e then break end d(string[u[I(K(18456),14971639150199)]](u[I(K(14651),30392116080272)],e,math[u[I(K(17572),32156327736571)]](L(e))))local V=L(e)local v=b(e)local q=L(e)y[e]=true if v or q>=k then d(string[u[I(K(17121),26879799386569)]](u[I(K(14633),23110850565139)],e,math[u[I(K(14825),8469933989584)]](q)))elseif q>V+.5 then if q<=M[u[I(K(16724),13314804953200)]]then p[u[I(K(14954),12247473007758)]][e]=os[u[I(K(16551),758084862658)]]()+20 end d(string[u[I(K(18603),33207553063118)]](u[I(K(16207),29029496121755)],e,math[u[I(K(16562),10879484176276)]](q)))else p[u[I(K(17231),26661823144190)]][e]=os[u[I(K(18007),12492293614962)]]()+60 d(string[u[I(K(19196),10429572621809)]](u[I(K(16746),3038782098190)],e,math[u[I(K(16525),32803813816150)]](q)))end end end p[u[I(K(18867),2564173728084)]]=false M[u[I(K(17321),4894264594894)]]=false local s={}for p,k in ipairs(l)do if M[u[I(K(18833),14349923660852)]][k]and L(k)<=M[u[I(K(14728),31874998793205)]]then s[#s+1]=k end end if#s==0 then d(u[I(K(18377),30930077151365)])else d(u[I(K(16796),32244377253197)]..table[u[I(K(15261),12571752934844)]](s,u[I(K(15830),21309056798085)]))end end local function B()if not M[u[I(K(18814),33699341826712)]]then return false end if t[u[I(K(15407),23922624157447)]]()then return false end if C(u[I(K(17804),16479218678771)])then return false end return L(u[I(K(17883),30498419764979)])<=M[u[I(K(15228),35003977957207)]]end local function o()if not B()then return false end local k=V()if not k then return false end local C=W(u[I(K(17517),10427425072623)],k[u[I(K(16820),30525264129804)]])if#C==0 and not z()then n()k=V()C=W(u[I(K(18937),22114387742835)],k and k[u[I(K(17967),25209006119861)]]or Vector3[u[I(K(16138),16075479431803)]])end if#C==0 then p[u[I(K(16555),13117230428088)]][u[I(K(17179),9282781356485)]]=os[u[I(K(18112),828953985796)]]()+120 return false end local l=C[1]local e=Q(u[I(K(15558),31617292890885)])if not e then return false end d(u[I(K(17246),33526464117239)]..(math[u[I(K(17703),29058488035766)]](L(u[I(K(18988),13306214756456)]))..u[I(K(18766),30632641589104)]))M[u[I(K(18664),15991725013549)]]=true r()task[u[I(K(15955),17293139820265)]](.3)v[u[I(K(16657),21041686924428)]](l[u[I(K(18182),13209575043086)]]+Vector3[u[I(K(18018),128852951160)]](0,3,3),55)task[u[I(K(18228),34591648513495)]](.25)pcall(function()e:FireServer({[u[I(K(17516),25172497783699)]]=l[u[I(K(19209),7629168483265)]];[u[I(K(15165),34705468620353)]]=l[u[I(K(15854),8818910732309)]]})end)local s=os[u[I(K(18683),2012253587282)]]()+90 while M[u[I(K(16923),13573584630113)]]and os[u[I(K(18485),568026759697)]]()<s do if t[u[I(K(17336),6827058862294)]]()then break end local p=y()if p and p:GetAttribute(u[I(K(17325),7074027018684)])==true then break end if L(u[I(K(17845),28689109575774)])>M[u[I(K(17827),27941762459046)]]+5 then break end task[u[I(K(15371),24928750951088)]](.5)end M[u[I(K(17009),33979596995485)]]=false return true end function t.needsAttention()if not M[u[I(K(18000),1278865540263)]]then return false end if p[u[I(K(18512),9422372053575)]]then return true end if M[u[I(K(18321),29312972614307)]]and t[u[I(K(14922),3174077696908)]]()then return true end if M[u[I(K(14868),26880873161162)]]and B()then return true end if M[u[I(K(16705),35000756633428)]]then for p,k in ipairs(l)do if M[u[I(K(14460),9989325038679)]][k]and(L(k)<=M[u[I(K(16032),26691888832794)]]and not C(k))then return true end end end return false end function t.step()if not M[u[I(K(16847),33360029055324)]]then return false end local p=false if M[u[I(K(19079),4158728998689)]]then X()p=true end if M[u[I(K(17988),5400012428197)]]and B()then o()p=true end if M[u[I(K(15126),22076805632080)]]and not t[u[I(K(18615),11161886894235)]]()then local k=false for p,l in ipairs(l)do if M[u[I(K(18313),30241787637252)]][l]and(L(l)<=M[u[I(K(18653),2019770009433)]]and not C(l))then k=true break end end if k then A()p=true end end return p end function t.isWorking()return M[u[I(K(19169),17963175166297)]]end function t.cfg()return M end t[u[I(K(15590),33349291309394)]]=function()M[u[I(K(15050),32897232205741)]]=M[u[I(K(14641),17925593055542)]]or M[u[I(K(15972),13326616473723)]]or M[u[I(K(19015),31333816398333)]]if not M[u[I(K(15285),28233829148342)]]then p[u[I(K(14414),28376641169211)]]=false end end end local g={[u[I(K(17025),29219554224716)]]=0,[u[I(K(14795),5080027599483)]]=false}local J={}do local function M()local M=e[u[I(K(19201),7186773350949)]]if not M then return nil end return M,M:FindFirstChild(u[I(K(14566),24226502367266)]),M:FindFirstChildOfClass(u[I(K(18319),24240461436975)])end function J.parts()local K,I,u=M()return K,I,u end function J.attr(M,K)local I,u=pcall(function()return e:GetAttribute(M)end)if I and u~=nil then return u end return K end function J.num(M,K)local I=tonumber(M)if I==nil then return K end return I end function J.remote(M,K)local I=k for M,K in ipairs(M)do I=I and I:FindFirstChild(K)if not I then return nil end end return I:FindFirstChild(K)end function J.require(M)local p=k for M,K in ipairs(M)do p=p and p:FindFirstChild(K)if not p then return nil end end local C,l=pcall(require,p)if C and type(l)==u[I(K(18113),17365082717996)]then return l end return nil end function J.invoke(M,p,k)if not L then return{[u[I(K(14805),23422245197109)]]=false,[u[I(K(16684),31005241372875)]]=u[I(K(17119),2449279846633)]}end local C,l=pcall(function()if L:IsA(u[I(K(18550),14329521943585)])then if k==false then return L:InvokeServer(M)end return L:InvokeServer(M,p)else if k==false then L:FireServer(M)else L:FireServer(M,p)end return nil end end)if not C then return{[u[I(K(14937),33865776888627)]]=false,[u[I(K(16455),9206543360382)]]=tostring(l)}end if type(l)==u[I(K(15151),33815309482756)]then return l end return{[u[I(K(16706),3415676980333)]]=true}end function J.unsit()local p,k,C=M()if not C then return end local l=C[u[I(K(15147),14486293034163)]]or C[u[I(K(18783),18436709761810)]]~=nil or(p and p:GetAttribute(u[I(K(17341),29773621914704)])==true)if not l then return end pcall(function()C[u[I(K(19097),986798850967)]]=false end)pcall(function()C[u[I(K(18975),30630494039918)]]=true end)pcall(function()C:ChangeState(Enum[u[I(K(14573),30894642589796)]][u[I(K(16492),22337732858179)]])end)task[u[I(K(18273),13148369891285)]](.25)end local function p(M)if J[u[I(K(18865),20686267534145)]](u[I(K(17759),27356555305861)],nil)~=M then return end local p=k:FindFirstChild(u[I(K(17293),31194225701243)])local C=p and p:FindFirstChild(u[I(K(18520),6583312029683)])if C then pcall(function()C:FireServer(u[I(K(15459),1315373876425)],M)end)task[u[I(K(18409),16695047371964)]](.25)end end J[u[I(K(19036),34068720286704)]]=p function J.ensureShift(k,C)local function l()return(C==nil)or C()end if not l()then return false,u[I(K(18570),9306404397531)]end if J[u[I(K(16377),33943088659323)]](u[I(K(18560),21574279122556)],nil)==k then p(k)return true end local d=J[u[I(K(15740),26030443683506)]](u[I(K(17214),20824784456642)],nil)if d~=nil and d~=u[I(K(16265),33172118501549)]then J[u[I(K(19135),30248230284810)]](u[I(K(17729),22067141660743)],nil,false)local M=os[u[I(K(17888),34770968870526)]]()+4 while l()and os[u[I(K(17865),26734839816514)]]()<M do local M=J[u[I(K(16637),29736039803949)]](u[I(K(18479),35036191194997)],nil)if M==nil or M==u[I(K(16265),123484078195)]then break end task[u[I(K(15253),26219428011874)]](.1)end if not l()then return false,u[I(K(17643),9709069869906)]end end J[u[I(K(15367),34267368586409)]]()task[u[I(K(18888),16316004940635)]](.2)if not l()then return false,u[I(K(16429),13354534613141)]end local e=J[u[I(K(18650),19974354978986)]](u[I(K(14625),14863187916306)],k)if e[u[I(K(14463),14859966592527)]]==false then local M=tonumber(string[u[I(K(17089),26910938849766)]](tostring(e[u[I(K(16466),3758211075500)]]or u[I(K(16265),10014021854318)]),u[I(K(15569),24767684762138)]))if M and(M>0 and M<=30)then local p=(os[u[I(K(17285),13929004020396)]]()+M)+.6 while l()and os[u[I(K(18905),19209827468770)]]()<p do task[u[I(K(19062),24305961687148)]](.2)end if not l()then return false,u[I(K(18404),5354913895291)]end J[u[I(K(16487),18891990189242)]]()e=J[u[I(K(18500),7257642474087)]](u[I(K(14739),29432161594130)],k)end end if e[u[I(K(17448),7199658646065)]]==false then return false,tostring(e[u[I(K(17566),10688352298722)]]or(u[I(K(18258),33626325154388)]..k))end if typeof(e[u[I(K(17392),34186835491934)]])==u[I(K(14610),1735219742288)]then local p=false local k=os[u[I(K(18209),28785749289144)]]()+3 while l()and os[u[I(K(16460),30644453109627)]]()<k do local k,C=M()if C and((C[u[I(K(14926),1423825110318)]]-e[u[I(K(14777),29227070646867)]]))[u[I(K(18868),7585143724952)]]<=45 then p=true break end task[u[I(K(17105),11914602883928)]](.1)end if not p then local p,k=M()if k then pcall(function()k[u[I(K(18099),99861037149)]]=CFrame[u[I(K(15002),27740966610155)]](e[u[I(K(16064),26462101069892)]]+Vector3[u[I(K(18740),12970123308847)]](0,3,0))end)task[u[I(K(14676),31261873500602)]](.6)end end end task[u[I(K(17029),1551604286885)]](.35)if not l()then return false,u[I(K(14532),16196815960812)]end if J[u[I(K(15811),34342532807919)]](u[I(K(15921),13902159655571)],nil)~=k then local M=J[u[I(K(18672),33830342327058)]](u[I(K(18511),4400328282114)],k)local p=os[u[I(K(18576),19415992190626)]]()+5 while l()and os[u[I(K(18081),7923382721747)]]()<p do if J[u[I(K(17454),1424898884911)]](u[I(K(15689),18170413662746)],nil)==k then break end task[u[I(K(18506),25328195099684)]](.1)end if J[u[I(K(16788),9990398813272)]](u[I(K(17123),12843417906873)],nil)~=k then return false,tostring(M[u[I(K(18589),14513137398988)]]or(u[I(K(15217),2302172727392)]..k))end end p(k)return true end function J.frameOf(M)if not M or type(M[u[I(K(14369),7679635889136)]])~=u[I(K(17360),15201426913101)]then return nil end local p,k=pcall(function()return M[u[I(K(17039),8861861716029)]]()end)if not p or typeof(k)~=u[I(K(16860),16705785117894)]then return nil end if k[u[I(K(18177),2144327862221)]][u[I(K(18203),4604345454784)]]<1 then return nil end return k end function J.safeGo(p,k)local C,l=M()if not l or typeof(p)~=u[I(K(14958),5493430817788)]then return false end local d=((p-l[u[I(K(17550),25148874742653)]]))[u[I(K(16217),21732123987727)]]if k and d>k then return false end return J[u[I(K(18059),7983514098955)]](p)end function J.clockOut(M)local p=J[u[I(K(15242),27542318310450)]](u[I(K(16348),15898306623958)],nil)if p==nil or p==u[I(K(16265),16578005941327)]then return end if M and p~=M then return end J[u[I(K(18237),25471007120553)]]()J[u[I(K(16667),12776843882107)]](u[I(K(18987),26889463357906)],nil,false)local k=os[u[I(K(18058),20096765282588)]]()+4 while os[u[I(K(16040),25359334562881)]]()<k do local M=J[u[I(K(17117),9058362466548)]](u[I(K(16508),3543456156900)],nil)if M==nil or M==u[I(K(16265),16951679499691)]then break end task[u[I(K(18186),10313604965765)]](.1)end end function J.go(p,k)local C,l,d=M()if not l then return false end pcall(function()e:RequestStreamAroundAsync(p)end)task[u[I(K(17531),15279812458390)]](.05)local y=p+Vector3[u[I(K(18812),16483513777143)]](0,3,0)local s=((y-l[u[I(K(14829),33203257964746)]]))[u[I(K(17100),15215385982810)]]if s<1.5 then return true end if X[u[I(K(17156),27422055556034)]]==u[I(K(19140),4590386385075)]then v[u[I(K(18026),31910433354774)]](y,900,3)else v[u[I(K(17968),20127904745785)]](y,math[u[I(K(19147),22570741944860)]](60,X[u[I(K(18661),20887063383036)]]or 200))end task[u[I(K(16249),24308109236334)]](.08)return true end function J.pivot(M)if not M then return nil end local p,k=pcall(function()return M:GetPivot()end)if p and typeof(k)==u[I(K(17662),25793139498453)]then return k[u[I(K(17974),18311078134429)]]end return nil end function J.park(p,k)local C,l=M()if not l then return end if p[k]then pcall(function()l[u[I(K(17055),5974481835452)]]=true end)return end p[k]=l[u[I(K(15119),15023180330663)]]pcall(function()l[u[I(K(14504),28860913510654)]]=CFrame[u[I(K(14678),10690499847908)]](l[u[I(K(18903),31305898258915)]]+Vector3[u[I(K(14888),15532149487745)]](0,120,0))end)pcall(function()l[u[I(K(17606),1834007004844)]]=true end)end function J.unpark(p,k)local C=p[k]if not C then local p,k=M()if k then pcall(function()k[u[I(K(15676),25798508371418)]]=false end)end return end local l,d=M()if not d then p[k]=nil return end pcall(function()d[u[I(K(18869),13711027778017)]]=false end)pcall(function()d[u[I(K(17450),3097839700805)]]=CFrame[u[I(K(16926),6632705660961)]](C)end)pcall(function()d[u[I(K(18089),7183552027170)]]=Vector3[u[I(K(18315),34997535309649)]]end)p[k]=nil end end local U={}do local M={[u[I(K(17694),8621336207197)]]=false;[u[I(K(17786),25531138497761)]]=0;[u[I(K(16267),28054508791311)]]=false}local p={[u[I(K(17535),32233639507267)]]=false;[u[I(K(18389),15287328880541)]]={},[u[I(K(17756),4433615294497)]]={},[u[I(K(17013),7028928485778)]]=nil,[u[I(K(16503),12976565956405)]]=nil}local function C(M)U[u[I(K(16082),24080469022618)]]=M s(u[I(K(17710),27747409257713)],M)if U[u[I(K(17389),9355798028809)]]then pcall(U[u[I(K(17276),4769706742106)]],M)end end U[u[I(K(17796),3790424313290)]]=u[I(K(16988),17249115061952)]local function l(M,k)p[u[I(K(17899),28783601739958)]][M]=os[u[I(K(14769),27831163675967)]]()+((k or.4))end local function d(M)return os[u[I(K(18309),12533097049496)]]()>=((p[u[I(K(14747),22853144662819)]][M]or 0))end local function y()if p[u[I(K(17043),34481049730416)]]then return p[u[I(K(18897),11457174907310)]]end p[u[I(K(17881),6822763763922)]]=J[u[I(K(15359),24628094065048)]]({u[I(K(17139),7098723834323)],u[I(K(16284),29873482951853)]})return p[u[I(K(16604),10981492762611)]]end local function V()return J[u[I(K(14428),21800845561679)]]({u[I(K(17948),13088238514077)]},u[I(K(14554),10378031441345)])end local function v()if p[u[I(K(15375),30679887671196)]]and p[u[I(K(18355),33233323653350)]][u[I(K(14530),10281391727975)]]then return p[u[I(K(17760),4385295437812)]]end local M=k:FindFirstChild(u[I(K(19034),27646474445971)])p[u[I(K(17270),16654243937430)]]=M and M:FindFirstChild(u[I(K(18513),16175340468952)])or nil return p[u[I(K(17141),23467343730015)]]end local function q(M)local K=v()local I=K and K:FindFirstChild(M)if not I then return{}end return I:GetChildren()end local function h(M,...)local p=V()if not p then return false end local k=table[u[I(K(16044),3668014009688)]](...)return(pcall(function()p:FireServer(table[u[I(K(14531),15516042868850)]](k,1,k[u[I(K(15890),17875125649671)]]))end))end local function L(M,p,k,C,l)local d=M[u[I(K(17563),17810699174091)]]and M[u[I(K(14773),4231745671013)]][p]if not d then return nil end local e,y if d[u[I(K(18269),11709511936665)]]and not C then e=k+d[u[I(K(17238),2059499669374)]]y=u[I(K(16416),9264527188404)]elseif d[u[I(K(14589),11459322456496)]]then e=C+d[u[I(K(18936),23866787878611)]]y=u[I(K(16327),27854786717013)]else e=k+((d[u[I(K(16192),2338681063554)]]or 0))y=u[I(K(16681),18022232768912)]end local s=l-e local V=u[I(K(17947),18306783036057)]if s>=0 then if s<=M[u[I(K(18002),17338238353171)]]then V=u[I(K(14788),34724796563027)]elseif s<=M[u[I(K(19130),19855165999163)]]then V=u[I(K(19063),9479282107004)]elseif s<=M[u[I(K(14501),17310320213753)]]+M[u[I(K(15623),12702753435190)]]then V=u[I(K(16629),34933108834069)]else V=d[u[I(K(14886),11723471006374)]]and u[I(K(18828),8683615133591)]or u[I(K(18700),9700479673162)]end end return{[u[I(K(17417),23177424589905)]]=y;[u[I(K(18651),9289224004043)]]=s,[u[I(K(15946),6838870382817)]]=V,[u[I(K(19080),22404306882945)]]=d[u[I(K(15969),24371461937321)]]==true}end local function S(M,p)if type(p)~=u[I(K(17216),22002715185163)]or p==u[I(K(16265),9763832374149)]then return nil,nil,0,{},{}end local k,C,l=string[u[I(K(18619),7598029020068)]](p,u[I(K(17758),23393253283098)])if k==u[I(K(18851),1782465824380)]and(M[u[I(K(14612),33698268052119)]]and M[u[I(K(16204),30287959944751)]][C])then return u[I(K(17764),11439994513822)],C,J[u[I(K(18091),27178308723423)]](l,1),{},{}elseif k==u[I(K(17295),7770906729541)]then local p,k={},{}for C in string[u[I(K(14541),21947952680920)]](C or u[I(K(16265),13741093466621)],u[I(K(17159),34464943111521)])do if M[u[I(K(16121),21010547461231)]]and M[u[I(K(14896),32856428771207)]][C]then p[#p+1]=C k[C]=((k[C]or 0))+1 end end return u[I(K(16070),29045602740650)],nil,#p,p,k end return nil,nil,0,{},{}end local function Q()return M[u[I(K(14908),18808235770988)]]end local function X(M,p,...)local k=V()if not k then return false end local C=table[u[I(K(17282),17130999856722)]](...)for M=1,2,1 do local l=pcall(function()k:FireServer(table[u[I(K(15266),6881821366537)]](C,1,C[u[I(K(16806),16177488018138)]]))end)if not l then return false end local d=os[u[I(K(17751),25832869158394)]]()+.9 while Q()and os[u[I(K(17527),17476755275668)]]()<d do if p and p()then return true end task[u[I(K(16745),20826932005828)]](.05)end if p and p()then return true end if M==1 then task[u[I(K(14445),8364704079470)]](.25)end end return false end local function z(M)if not M then return end J[u[I(K(17666),26993619493427)]](M,400)end function U.step()if not M[u[I(K(14431),17396222181193)]]then return false end local k,l,d=J[u[I(K(14932),25225112738756)]]()if not l or not d or d[u[I(K(15783),9978587292749)]]<=0 then task[u[I(K(14970),1429193983283)]](.5)return true end if t[u[I(K(16421),14755810457006)]]()then C(u[I(K(16454),27116029797029)])task[u[I(K(17207),15590133315767)]](.5)return true end local s=y()if not s or not V()then C(u[I(K(17071),6336343873293)])task[u[I(K(18516),14322005521434)]](1)return true end if not v()then C(u[I(K(15993),23045350314966)])task[u[I(K(18170),18984334804240)]](1)return true end local h,Q=J[u[I(K(18341),13522043449649)]](u[I(K(17328),20703447927633)],function()return M[u[I(K(18680),19677993191318)]]end)if not h then C(u[I(K(15741),78385545289)]..tostring(Q))task[u[I(K(16022),27861229364571)]](2)return true end local r=J[u[I(K(15174),438100033944)]](s)if not r then C(u[I(K(15215),8717975920567)])p[u[I(K(16640),12447195082056)]]=false task[u[I(K(14836),20742103812981)]](1)return true end p[u[I(K(17319),26457805971520)]]=true local n=workspace:GetServerTimeNow()local O=k:GetAttribute(u[I(K(18248),19827247859745)])local Z,W,g,U,P=S(s,O)local function j(M,p)return r*Vector3[u[I(K(14609),316763504935)]](M,(s[u[I(K(18568),7084764764614)]]or 0),p)end local function T(M)return j(M[u[I(K(16959),1032971158466)]],math[u[I(K(16920),30090385419639)]](M[u[I(K(18768),13135484596169)]]-1.45,10.35))end local function E(M)local p=s[u[I(K(14845),19572763281204)]]and s[u[I(K(16473),4327311609790)]][M]if not p then return nil end return j(p[u[I(K(16526),20872030538734)]],((s[u[I(K(16633),21819099729760)]]and s[u[I(K(19204),30983765881015)]][u[I(K(18557),21607566134939)]]or 0))+1.2)end local function x(M)local p=s[u[I(K(15337),26492166758496)]]and s[u[I(K(14814),5826300941618)]][M]if not p then return j(s[u[I(K(19077),14035307705103)]][u[I(K(17419),32005999293551)]],s[u[I(K(18704),13087164739484)]][u[I(K(18035),21082490358962)]]-1.2)end return j(p[u[I(K(17545),2506189900062)]],math[u[I(K(17087),6598344873985)]](p[u[I(K(16519),17961027617111)]]-1.9,10.35))end local c,D,b={},{},{}local A={}for M,p in ipairs(q(u[I(K(18053),7706480253961)]))do local k=tonumber(p[u[I(K(16470),16979597639109)]])local C=p:GetAttribute(u[I(K(18468),26744503787851)])local l=p:GetAttribute(u[I(K(15343),18136052875770)])local d=p:GetAttribute(u[I(K(17065),21401401413083)])if k and(l and(s[u[I(K(15086),13564994433369)]]and s[u[I(K(14423),34820362501804)]][l]))then if C==u[I(K(15023),19723091724224)]then c[#c+1]={[u[I(K(16242),22001641410570)]]=k;[u[I(K(15633),28737429432459)]]=p;[u[I(K(16517),15152033281823)]]=l,[u[I(K(18887),17193278783116)]]=p:GetAttribute(u[I(K(18391),25423761038461)])or 0}elseif C==u[I(K(15216),10987935410169)]then b[#b+1]={[u[I(K(19053),13294403235933)]]=k;[u[I(K(16808),19617861814110)]]=p;[u[I(K(15939),23571499865536)]]=l}elseif C==u[I(K(15821),18559120065412)]and(d and(s[u[I(K(15281),2638264175001)]]and s[u[I(K(15415),17387631984449)]][d]))then local M=s[u[I(K(17726),20621841058565)]][d]local C,e={},0 for M,K in ipairs(M[u[I(K(18801),5551414645810)]]or{})do C[K]=((C[K]or 0))+1 e=e+1 end for M in string[u[I(K(17579),25064046549806)]](p:GetAttribute(u[I(K(17905),10682983425757)])or u[I(K(16265),25736229445024)],u[I(K(19019),1687973660196)])do if((C[M]or 0))>0 then C[M]=C[M]-1 e=e-1 end end for M,K in pairs(C)do if K>0 then A[M]=((A[M]or 0))+K end end D[#D+1]={[u[I(K(18971),32423697610228)]]=k;[u[I(K(18406),16249430915869)]]=p,[u[I(K(14757),34019326655426)]]=l;[u[I(K(19087),26291370909605)]]=d;[u[I(K(17657),35180076990460)]]=C,[u[I(K(17578),18329332302510)]]=e;[u[I(K(17839),15501010024548)]]=((p:GetAttribute(u[I(K(14812),27216964608771)])or n))+((p:GetAttribute(u[I(K(15186),13280444166224)])or 120))}end end end table[u[I(K(15941),21877083557782)]](c,function(M,p)return M[u[I(K(15099),22043518619697)]]<p[u[I(K(15618),6403991672652)]]end)table[u[I(K(14388),33710079572642)]](D,function(M,p)return M[u[I(K(16880),12198079376480)]]<p[u[I(K(14638),13976250102488)]]end)local B={[u[I(K(16659),35055519137671)]]={};[u[I(K(14523),8699721752486)]]={},[u[I(K(17788),33389020969335)]]={};[u[I(K(16612),6436204910442)]]={},[u[I(K(18415),30112934686092)]]={}}local o={}local a,m,Y,R=nil,nil,nil,nil local w=v()and(v()):FindFirstChild(u[I(K(14617),1274570441891)])for M,p in ipairs(s[u[I(K(18322),15004926162582)]]or{})do local k=w and w:FindFirstChild(tostring(M))local C=k and k:GetAttribute(u[I(K(17529),13197763522563)])local l=k and k:GetAttribute(u[I(K(16317),32738313565977)])local d=k and k:GetAttribute(u[I(K(17556),9951742927924)])if k and(C and l)then o[C]=((o[C]or 0))+1 local e=L(s,C,l,d,n)if e then if e[u[I(K(14946),138516922497)]]==u[I(K(15185),17778485936301)]and not e[u[I(K(18441),17903043789089)]]then R=R or{[u[I(K(19156),34165360000074)]]=M;[u[I(K(14411),8110219500929)]]=p;[u[I(K(17762),5883210995047)]]=k}elseif e[u[I(K(16061),8091965332848)]]==u[I(K(17309),34866534809303)]then if e[u[I(K(19050),23107629241360)]]>=.04 then if not a or e[u[I(K(18373),32518189774412)]]>a[u[I(K(16957),17406959927123)]]then a={[u[I(K(15838),23290170922170)]]=M;[u[I(K(16736),1100618957825)]]=p;[u[I(K(16272),10141801030885)]]=k;[u[I(K(17950),34774190194305)]]=e[u[I(K(15752),9759537275777)]]}end elseif e[u[I(K(15466),11814741846779)]]>=-0.85 then if not Y or e[u[I(K(15158),21253220519249)]]>Y[u[I(K(19006),10841902065521)]]then Y={[u[I(K(16286),28524822063045)]]=p,[u[I(K(14604),21245704097098)]]=u[I(K(16116),13954774610628)],[u[I(K(16592),1350808437994)]]=e[u[I(K(17211),33169970952363)]]}end end else if e[u[I(K(16538),20059183171833)]]>=.04 then if not m or e[u[I(K(16486),23857123907274)]]>m[u[I(K(16720),29918581484759)]]then m={[u[I(K(16873),33299897678116)]]=M;[u[I(K(17034),565879210511)]]=p,[u[I(K(14455),22617988026952)]]=k;[u[I(K(15930),929888797538)]]=e[u[I(K(16825),9538339709619)]];[u[I(K(14587),10189047112977)]]=e[u[I(K(17745),23219301799032)]]}end elseif e[u[I(K(16363),25404433095787)]]>=-0.85 then if not Y or e[u[I(K(19000),5784423732491)]]>Y[u[I(K(16431),260927226099)]]then Y={[u[I(K(15907),10533728757330)]]=p,[u[I(K(15235),16387947838366)]]=e[u[I(K(15979),28989766461814)]],[u[I(K(15691),15643822045417)]]=e[u[I(K(16437),5900391388535)]]}end end end end elseif B[p[u[I(K(17257),26520084897914)]]]then B[p[u[I(K(18121),34594869837274)]]][#B[p[u[I(K(18567),2528739166515)]]]+1]=M end end local F={}for M,p in pairs(A)do F[M]=(p-((o[M]or 0)))-((Z==u[I(K(18507),26575921176750)]and((P[M]or 0))or 0))end local N=s[u[I(K(15191),18097396990422)]]or 3 local i=(Z~=u[I(K(17273),11821184494337)])or(g<N)local H=false if a then z(T(a[u[I(K(17954),12757515939433)]]))local M=a[u[I(K(14584),22553561551372)]]if X(u[I(K(17358),6904370632990)],function()return not M[u[I(K(17287),15368935749609)]]or M:GetAttribute(u[I(K(18626),9260232090032)])~=nil or M:GetAttribute(u[I(K(16500),29503030717268)])==nil end,u[I(K(16180),12419276942638)],a[u[I(K(18450),13266485096515)]],workspace:GetServerTimeNow())then H=true C(u[I(K(18220),8328195743308)]..a[u[I(K(15396),16158160075464)]])end elseif m and i then z(T(m[u[I(K(16397),3366283349055)]]))local M=m[u[I(K(15093),22823078974215)]]local p=O if X(u[I(K(17486),34452057816405)],function()return M:GetAttribute(u[I(K(14695),13722839298540)])==nil or k:GetAttribute(u[I(K(15305),11909234010963)])~=p end,u[I(K(15909),10037644895364)],m[u[I(K(16356),19774632904688)]],workspace:GetServerTimeNow())then H=true C(u[I(K(14802),14055709422370)]..m[u[I(K(14865),11503347214809)]])end elseif Z==u[I(K(18438),13947258188477)]then local M=s[u[I(K(14528),21754673254180)]]and s[u[I(K(14497),7191068449321)]][W]local p={}if M then if M[u[I(K(14585),19828321634338)]]then p[#p+1]=M[u[I(K(15040),32411886089705)]]end if type(M[u[I(K(15080),12613630143971)]])==u[I(K(16371),9367609549332)]then for M in pairs(M[u[I(K(18756),12392432577813)]])do p[#p+1]=M end end end for M,p in ipairs(p)do local l=B[p]if l and#l>0 then local M=l[1]local d=s[u[I(K(17866),26803561390466)]]and s[u[I(K(15221),26211911589723)]][M]if d then z(T(d))local l=w and w:FindFirstChild(tostring(M))local e=O if X(u[I(K(18256),586280927778)],function()return(l and l:GetAttribute(u[I(K(15734),16434120145865)])~=nil)or k:GetAttribute(u[I(K(17010),1113504252941)])~=e end,u[I(K(18655),33542570736134)],M)then H=true C(u[I(K(16875),26522232447100)]..(tostring(W)..(u[I(K(15781),32415107413484)]..p)))end end break end end if not H then z(j(s[u[I(K(14572),14664539616601)]][u[I(K(17015),11348723673417)]],s[u[I(K(16890),27078447686274)]][u[I(K(19026),14473407739047)]]-1.2))local M=O if X(u[I(K(16908),21431467101687)],function()return k:GetAttribute(u[I(K(17484),32775895676732)])~=M end,u[I(K(16601),30373861912191)],nil)then H=true end end elseif R then z(T(R[u[I(K(16553),32833879504754)]]))local M=R[u[I(K(14603),33145274136724)]]if X(u[I(K(14688),17649632985141)],function()return M:GetAttribute(u[I(K(14953),12513769106822)])==nil end,u[I(K(18207),7259790023273)],R[u[I(K(17343),28023369328114)]])then H=true C(u[I(K(17937),33721891093165)]..R[u[I(K(15599),3474734582948)]])end elseif Z==u[I(K(15912),1020085863350)]then local M=nil for p,k in ipairs(D)do local C=0 for M,p in pairs(P)do local l=k[u[I(K(17890),34992166436684)]][M]or 0 if l>0 then C=C+math[u[I(K(19172),31631251960594)]](p,l)end end if C>0 then if not M or k[u[I(K(16098),2571690150235)]]<M[u[I(K(17075),31763326235533)]]-2 then M=k end end end if M then z(E(M[u[I(K(14766),8786697494519)]]))local p=M[u[I(K(17332),7969555029246)]]local k=p:GetAttribute(u[I(K(16282),5091839120006)])or u[I(K(16265),22478397329862)]if X(u[I(K(17249),31712858829662)],function()return not p[u[I(K(18998),25078005619515)]]or p:GetAttribute(u[I(K(16190),28976881166698)])~=u[I(K(18138),10852639811451)]or((p:GetAttribute(u[I(K(15406),19133589472667)])or u[I(K(16265),29603965529010)]))~=k end,u[I(K(19132),7624873384893)],M[u[I(K(17196),33425529305497)]])then H=true C(u[I(K(19014),23976312887097)]..M[u[I(K(15067),23412581225772)]])end elseif#c>0 then local M=c[1]z(E(M[u[I(K(17195),26812151587210)]]))local p=M[u[I(K(14364),2675846285756)]]if X(u[I(K(16793),20193404995958)],function()return not p[u[I(K(18572),17803182751940)]]or p:GetAttribute(u[I(K(16014),24486355818772)])~=u[I(K(14717),30896790138982)]end,u[I(K(17807),28224165177005)],M[u[I(K(14613),30873167097936)]])then H=true C(u[I(K(17284),26404117241870)]..M[u[I(K(14885),2950732581564)]])end else z(s[u[I(K(14413),10383400314310)]]and j(s[u[I(K(14821),814994916087)]][u[I(K(18992),9386937492006)]],s[u[I(K(14712),28317583566596)]][u[I(K(14382),8000694492443)]]-1.5)or j(s[u[I(K(14626),28846954440945)]][u[I(K(17406),1797498668682)]],s[u[I(K(14689),2230229829661)]][u[I(K(17727),7487430236989)]]-1.2))local M=O if X(u[I(K(18836),27904180348291)],function()return k:GetAttribute(u[I(K(16206),24793455352370)])~=M end,u[I(K(19040),10532654982737)],nil)then H=true end end elseif#c>0 then local M=c[1]z(E(M[u[I(K(16755),5875694572896)]]))local p=M[u[I(K(18692),6629484337182)]]if X(u[I(K(14686),435952484758)],function()return not p[u[I(K(16080),3236356623302)]]or p:GetAttribute(u[I(K(17474),1753473910369)])~=u[I(K(14692),18754547041338)]end,u[I(K(14380),23675656001057)],M[u[I(K(17324),214754918600)]])then H=true C(u[I(K(18687),24100870739885)]..M[u[I(K(16216),10622852048549)]])end elseif#b>0 then local M=b[1]z(E(M[u[I(K(15492),32496714282552)]]))local p=M[u[I(K(15007),29615777049533)]]local k=J[u[I(K(14793),22367798546783)]](e:GetAttribute(u[I(K(15527),14596891817242)]),0)if X(u[I(K(17098),23770148165241)],function()return not p[u[I(K(18597),12467596799323)]]or p:GetAttribute(u[I(K(17467),23545729275304)])~=u[I(K(16573),34108449946645)]or J[u[I(K(15397),33055077070912)]](e:GetAttribute(u[I(K(16285),3599292435736)]),0)>k end,u[I(K(17511),29537391504244)],M[u[I(K(18694),28983323814256)]])then H=true C(u[I(K(17570),20309372652002)]..M[u[I(K(15893),25368998534218)]])end elseif Z==nil then local M=nil for p,k in pairs(A)do if k>0 and((F[p]or 0))>0 then local k=s[u[I(K(18705),17047245438468)]]and s[u[I(K(18628),31182414180720)]][p]M=(k and k[u[I(K(18289),9639274521361)]])or p break end end if M then z(x(M))local p=O if X(u[I(K(17203),28987618912628)],function()return k:GetAttribute(u[I(K(18109),2101376878501)])~=p end,u[I(K(15247),4246778515315)],M)then H=true C(u[I(K(19118),30127967530394)]..tostring(M))end end end if not H and((a or Y or m))then local M=Y and Y[u[I(K(17021),25393695349857)]]or(m and m[u[I(K(17255),32585837573771)]])if M then z(T(M))end end if not H then if M[u[I(K(15258),12641548283389)]]then J[u[I(K(15193),2616788683141)]](p[u[I(K(17633),32512820901447)]],u[I(K(18855),27249177846561)])C(u[I(K(18816),13094681161635)])task[u[I(K(14425),20789349895073)]](.5)else J[u[I(K(18010),837544182540)]](p[u[I(K(15006),20554193259206)]],u[I(K(18583),15687846803730)])C(string[u[I(K(15974),13046361304950)]](u[I(K(15400),5333438403431)],#c,#D,#b))task[u[I(K(15223),13582174826857)]](.4)end else J[u[I(K(15770),25377588730962)]](p[u[I(K(18927),27895590151547)]],u[I(K(14502),9418076955203)])end p[u[I(K(16632),17959953842518)]]=false if M[u[I(K(15447),2555583531340)]]>0 then task[u[I(K(17189),4820174147977)]](M[u[I(K(15485),11377715587428)]])end return true end function U.setEnabled(k)M[u[I(K(15767),8056530771279)]]=k and true or false if not M[u[I(K(18013),28461469362058)]]then p[u[I(K(14385),21320868318608)]]=false J[u[I(K(16758),28944667928908)]](p[u[I(K(18652),6836722833631)]],u[I(K(15863),34428434775359)])J[u[I(K(18042),18839375234185)]](u[I(K(16798),28691257124960)])C(u[I(K(19124),20593922919147)])else C(u[I(K(18922),19661886572423)])end end function U.cfg()return M end function U.isWorking()return p[u[I(K(15542),33444857248171)]]end function U.unparkSky()J[u[I(K(17083),30038844239175)]](p[u[I(K(15732),12792950501002)]],u[I(K(14847),10977197664239)])end end local P={}do local M={[u[I(K(16994),4365967495138)]]=false,[u[I(K(15601),33144200362131)]]=0}local k={[u[I(K(18429),19266737522199)]]=false,[u[I(K(17346),20676603562808)]]=nil,[u[I(K(14998),10305014769021)]]=nil,[u[I(K(15700),449911554467)]]=nil}local function C(M)P[u[I(K(19186),32028548560004)]]=M s(u[I(K(15607),30057098407256)],M)if P[u[I(K(15387),6638074533926)]]then pcall(P[u[I(K(17158),33749809232583)]],M)end end P[u[I(K(16168),257705902320)]]=u[I(K(14522),8454901145282)]local function l()return J[u[I(K(18602),18992925000984)]]({u[I(K(17434),26567330980006)]},u[I(K(16576),33119503546492)])end local function y()if k[u[I(K(16357),30485534469863)]]then return k[u[I(K(15735),7022485838220)]]end k[u[I(K(15413),24427298216157)]]=J[u[I(K(19128),27036570477147)]]({u[I(K(18446),8793140142077)];u[I(K(15598),2048761923444)]})return k[u[I(K(18884),9871209833449)]]end local function V()if k[u[I(K(14499),33580152846889)]]then pcall(function()k[u[I(K(15189),19790739523583)]]:Disconnect()end)k[u[I(K(14356),13860282446444)]]=nil end end local function v()return workspace:FindFirstChild(u[I(K(16201),27623925179518)])end local function q(M,k)local C=M:GetAttribute(u[I(K(17445),812847366901)])if type(C)==u[I(K(15777),28843733117166)]and(C~=0 and C~=e[u[I(K(16155),3531644636377)]])then return false end for p,k in ipairs(p:GetPlayers())do if k~=e then local p=k[u[I(K(17451),4881379299778)]]local C=p and p:FindFirstChild(u[I(K(17969),7272675318389)])if C and((C[u[I(K(16292),22141232107660)]]-M[u[I(K(15298),18489324716867)]]))[u[I(K(15269),19355860813418)]]<5 then return false end end end return true end local function h()local M=v()local p,k=J[u[I(K(18157),23575794963908)]]()if not M or not k then return nil end local C=game:GetService(u[I(K(15168),8031833955640)])local l,d=nil,math[u[I(K(17810),28180140418692)]]for M,p in ipairs(M:GetChildren())do if p:IsA(u[I(K(18563),29434309143316)])and(C:HasTag(p,u[I(K(19067),16964564794807)])and q(p,k))then local M=((p[u[I(K(15959),26328953020360)]]-k[u[I(K(18266),16176414243545)]]))[u[I(K(17271),33072257464400)]]if M<d then d=M l=p end end end return l end local function L()local p=e[u[I(K(16089),25454900501658)]]:FindFirstChild(u[I(K(18302),35075920854938)])local l=p and p:FindFirstChild(u[I(K(18006),32213237790000)])local s=l and l:FindFirstChild(u[I(K(15724),21469049212442)])local v=s and s:FindFirstChild(u[I(K(15260),23649885410825)])local q=s and s:FindFirstChild(u[I(K(17797),1968228828969)])if not v or not q then return false end local h=y()if not((h and type(h[u[I(K(17882),23693910169138)]])==u[I(K(14591),20427487857232)]))then C(u[I(K(18379),31053561229560)])return false end local L,S,Q=false,nil,nil V()k[u[I(K(15859),17568026116073)]]=d[u[I(K(18212),28187656840843)]]:Connect(function()if not M[u[I(K(15649),27411317810104)]]then V()return end if not v[u[I(K(19032),23816320472740)]]or not q[u[I(K(17771),19089564714354)]]then V()return end local p=os[u[I(K(19027),32510673352261)]]()local k=v[u[I(K(17577),16983892737481)]][u[I(K(18992),23057161835489)]][u[I(K(17187),32397927019996)]]+v[u[I(K(18308),10056972838038)]][u[I(K(16569),23663844480534)]][u[I(K(17629),23497409418619)]]/2 local C=k-q[u[I(K(18964),32108007879886)]][u[I(K(16972),31543202443968)]][u[I(K(15252),2162582030302)]]local l=0 if S and Q then l=math[u[I(K(14634),31770842657684)]](((C-S))/math[u[I(K(16483),28434624997233)]](p-Q,.01),-500,500)end S,Q=C,p local d=(C+l*.15)>0 if d~=L then L=d pcall(function()if h and type(h[u[I(K(17680),34718353915469)]])==u[I(K(15374),25306719607824)]then h[u[I(K(18268),12833753935536)]](L)end end)end end)return true end function P.step()if not M[u[I(K(18318),16021790702153)]]then return false end local p,d,y=J[u[I(K(16738),32854281222021)]]()if not d or not y or y[u[I(K(16771),8909107798121)]]<=0 then task[u[I(K(17544),18115651158503)]](.5)return true end if t[u[I(K(18356),4151212576538)]]()then C(u[I(K(15383),17571247439852)])task[u[I(K(15803),7671045692392)]](.5)return true end local s=l()if not s then C(u[I(K(18716),23517811135886)])task[u[I(K(15762),14563604804859)]](1)return true end local v,q=J[u[I(K(18750),22552487776779)]](u[I(K(15010),28453952939907)],function()return M[u[I(K(18913),18987556128019)]]end)if not v then C(u[I(K(16104),28223091402412)]..tostring(q))task[u[I(K(17761),23763705517683)]](2)return true end k[u[I(K(14618),17343607226136)]]=true if e:GetAttribute(u[I(K(15573),34129925438505)])==true then C(u[I(K(17334),18461406577449)])pcall(function()s:FireServer(u[I(K(15225),2748862958080)])end)local p=os[u[I(K(19181),26017558388390)]]()+3 while M[u[I(K(15841),12959385562917)]]and os[u[I(K(14867),14430456755327)]]()<p do if e:GetAttribute(u[I(K(18262),24562593814875)])~=true then break end task[u[I(K(16287),17520780033981)]](.2)end end local S=J[u[I(K(18166),31517431853736)]]()if S and S:GetAttribute(u[I(K(18131),15633084299487)])~=nil then pcall(function()s:FireServer(u[I(K(18829),23573647414722)])end)local p=os[u[I(K(15112),20671234689843)]]()+3 while M[u[I(K(14492),32572952278655)]]and os[u[I(K(15056),28326173763340)]]()<p do local M=J[u[I(K(15570),22842406916889)]]()if not M or M:GetAttribute(u[I(K(17022),28526969612231)])==nil then break end task[u[I(K(15591),8360408981098)]](.2)end end C(u[I(K(17781),26087353736935)])local Q=((k[u[I(K(17169),28842659342573)]]and k[u[I(K(18127),17134221180501)]][u[I(K(17294),9312847045089)]]))and k[u[I(K(18339),22374241194341)]]or h()if not Q then C(u[I(K(18154),27506883748881)])J[u[I(K(19187),33352512633173)]](u[I(K(16513),34875125006047)],u[I(K(16343),23836722190007)])task[u[I(K(17793),12228145065084)]](1.5)Q=h()end if not Q then C(u[I(K(18232),4174835617584)])k[u[I(K(18795),1981114124085)]]=false task[u[I(K(17313),7207175068216)]](3)return true end k[u[I(K(17906),8160686906800)]]=Q J[u[I(K(17307),5691005342900)]](Q[u[I(K(18722),19398811797138)]],1200)local X=os[u[I(K(16782),24925529627309)]]()+6 while M[u[I(K(15589),6026023015916)]]and os[u[I(K(15866),26233387081583)]]()<X do local M,p=J[u[I(K(18107),17534739103690)]]()if p and((p[u[I(K(18840),1548382963106)]]-Q[u[I(K(17874),10818279024475)]]))[u[I(K(15341),11262821705977)]]<=8 then break end task[u[I(K(18191),29620072147905)]](.15)end local z=J[u[I(K(14772),18876957344940)]](u[I(K(18711),24559372491096)],0)pcall(function()s:FireServer(u[I(K(14862),10645401315002)],Q,false)end)local r=os[u[I(K(18497),8614893559639)]]()+10 while M[u[I(K(17120),20448963349092)]]and os[u[I(K(14582),10170792944896)]]()<r do if e:GetAttribute(u[I(K(17872),31490587488911)])==true then break end task[u[I(K(18929),26297813557163)]](.15)end if e:GetAttribute(u[I(K(15973),3622915476782)])~=true then C(u[I(K(14396),976061105037)])k[u[I(K(18317),20733513616237)]]=false task[u[I(K(19113),16429825047493)]](1.5)return true end local n,O,Z,W=false,false,nil,false local g=s[u[I(K(14760),32991724369925)]]:Connect(function(M,p)if typeof(M)~=u[I(K(15011),12055267355611)]then return end if M==u[I(K(18600),27846196520269)]and not n then n=true pcall(function()s:FireServer(u[I(K(14983),21449721269768)])end)elseif M==u[I(K(19208),24410117822669)]then Z=os[u[I(K(14906),7985661648141)]]()elseif M==u[I(K(17115),19882010363988)]then O=true elseif M==u[I(K(19086),12466523024730)]then W=true end end)C(u[I(K(16561),7944858213607)])pcall(function()s:FireServer(u[I(K(14785),15621272778964)],.08)end)local U=os[u[I(K(16027),4951174648323)]]()+45 local P=false while M[u[I(K(15273),33404053813637)]]and os[u[I(K(17858),16496399072259)]]()<U do if J[u[I(K(18864),22796234609390)]](u[I(K(17128),23827058218670)],0)>z then break end if W then break end if Z and(not P and not O)then P=L()if not P and os[u[I(K(14473),1885548185308)]]()-Z>4 then break end end task[u[I(K(14571),19024064464181)]](.1)end pcall(function()g:Disconnect()end)V()local j=J[u[I(K(15233),24718291130860)]](u[I(K(16402),15169213675311)],0)>z C(j and u[I(K(15747),29998040804641)]or u[I(K(15588),18224102392396)])pcall(function()s:FireServer(u[I(K(14505),34421992127801)])end)local T=os[u[I(K(17497),34870829907675)]]()+2 while M[u[I(K(16302),34539033558438)]]and os[u[I(K(18735),27865524462943)]]()<T do if e:GetAttribute(u[I(K(18715),31981302477912)])~=true then break end task[u[I(K(15495),25758778711477)]](.2)end k[u[I(K(16358),14474481513640)]]=false if M[u[I(K(16100),11155444246677)]]>0 then task[u[I(K(18323),24463806552319)]](M[u[I(K(14557),7521791023965)]])end return true end function P.setEnabled(p)M[u[I(K(16074),1480735163747)]]=p and true or false if not M[u[I(K(17644),30818404593693)]]then V()k[u[I(K(17155),17863314129148)]]=false local M=l()if M then pcall(function()M:FireServer(u[I(K(15905),15647043369196)])end)end J[u[I(K(16639),33093732956260)]](u[I(K(15156),21802993110865)])C(u[I(K(18834),11267116804349)])else C(u[I(K(15813),27852639167827)])end end function P.cfg()return M end function P.isWorking()return k[u[I(K(15515),28088869578287)]]end end local j={}do local M=nil local p=nil local C=false local function l()local M,p=pcall(function()return e[u[I(K(15201),20946120985651)]]:FindFirstChild(u[I(K(17161),493936312780)])end)if not M or not p then return nil end local k=p:FindFirstChild(u[I(K(16523),1588112623047)])local C=k and k:FindFirstChild(u[I(K(17147),8188605046218)])local l=C and C:FindFirstChild(u[I(K(14984),2787518843428)])local d=C and C:FindFirstChild(u[I(K(16296),31514210529957)])return l,d end local function y()if C then return p end C=true local M,l=pcall(function()local M=k:FindFirstChild(u[I(K(18770),28699847321704)])local p=M and M:FindFirstChild(u[I(K(17870),4799772430710)])if not p then return nil end return require(p)end)if M and type(l)==u[I(K(17369),30433993289399)]then p=l end return p end function j.start()if M then return end M=d[u[I(K(14951),10827942995812)]]:Connect(function()if not X[u[I(K(14959),17314615312125)]]then return end local M,p=l()if not M or not p or not M[u[I(K(17592),11945742347125)]]or not p[u[I(K(16624),12860598300361)]]then return end local k=M[u[I(K(17005),26443846901811)]][u[I(K(18338),35176855666681)]][u[I(K(16944),4960838619660)]]+M[u[I(K(18260),8617041108825)]][u[I(K(15595),10381252765124)]][u[I(K(15141),25488187514041)]]/2 local C=p[u[I(K(15267),7055772850603)]][u[I(K(19018),16514653240340)]][u[I(K(17595),3583185816841)]]/2 pcall(function()p[u[I(K(17878),27982565893580)]]=UDim2[u[I(K(16091),25302424509452)]](p[u[I(K(15173),16521095887898)]][u[I(K(15775),11810446748407)]][u[I(K(18221),27403801387953)]],p[u[I(K(14365),1722334447172)]][u[I(K(16463),26997914591799)]][u[I(K(16913),19117482853772)]],0,k-C)end)local d=y()if d and type(d[u[I(K(14989),13037771108206)]])==u[I(K(15615),2703764425174)]then pcall(function()d[u[I(K(15805),32822067984231)]](true)end)end end)end function j.stop()X[u[I(K(15583),11414223923590)]]=false if M then pcall(function()M:Disconnect()end)M=nil end local p=y()if p and type(p[u[I(K(17825),4165171646247)]])==u[I(K(14715),27753851905271)]then pcall(function()p[u[I(K(14484),8622409981790)]](false)end)end end end local T={}do local M={[u[I(K(16243),3526275763412)]]=false,[u[I(K(14741),17003220680155)]]=true}local p={[u[I(K(15660),4463680983101)]]=false;[u[I(K(15254),14195300119460)]]=nil}local function k(M)T[u[I(K(15737),24453068806389)]]=M s(u[I(K(16241),21493746028081)],M)if T[u[I(K(16347),15655633565940)]]then pcall(T[u[I(K(16784),24951300217541)]],M)end end T[u[I(K(17032),14416497685618)]]=u[I(K(17733),33462037641659)]local function C()return J[u[I(K(17607),18661128651747)]]({u[I(K(15853),10058046612631)]},u[I(K(17163),25676098067816)])end local function l()local M=workspace:FindFirstChild(u[I(K(18136),6831353960666)])local p,k=J[u[I(K(16542),4606493003970)]]()if not M or not k then return nil end local C=game:GetService(u[I(K(14349),23780885911171)])local l,d=nil,math[u[I(K(15925),15467723012165)]]for M,p in ipairs(M:GetChildren())do if p:IsA(u[I(K(15815),2087417808792)])and C:HasTag(p,u[I(K(16385),22751136076484)])then local M=p:GetAttribute(u[I(K(17057),17869756776706)])local C=(type(M)~=u[I(K(17651),23493114320247)]or M==0 or M==e[u[I(K(19089),21782591393598)]])if C then local M=((p[u[I(K(17615),34743050731108)]]-k[u[I(K(16066),5970186737080)]]))[u[I(K(16896),13979471426267)]]if M<d then d=M l=p end end end end return l end function T.step()if not M[u[I(K(16983),34571246796228)]]then return false end local d,y,s=J[u[I(K(16702),5223913394945)]]()if not y or not s or s[u[I(K(18279),7301667232400)]]<=0 then task[u[I(K(18332),31473407095423)]](.5)return true end if t[u[I(K(16877),10938541778891)]]()then k(u[I(K(17053),5237872464654)])task[u[I(K(17420),30422181768876)]](.5)return true end local V=C()if not V then k(u[I(K(14721),21251072970063)])task[u[I(K(14935),17561583468515)]](1)return true end local v,q=J[u[I(K(14412),2292508756055)]](u[I(K(14904),11474355300798)],function()return M[u[I(K(14440),14491661907128)]]end)if not v then k(u[I(K(15845),1005053019048)]..tostring(q))task[u[I(K(18811),21696689426158)]](2)return true end p[u[I(K(14680),30180582485451)]]=true local h=(P[u[I(K(19146),23183867237463)]]()and(P[u[I(K(14997),19719870400445)]]())[u[I(K(15672),28337985283863)]]or 0)local L=math[u[I(K(18402),4489451573333)]](.05,h*.5)local S=2 local Q=((p[u[I(K(19078),5411823948720)]]and p[u[I(K(17157),3707743669629)]][u[I(K(15580),11727766104746)]]))and p[u[I(K(18230),28202689685145)]]or l()if not Q then J[u[I(K(18134),8478524186328)]](u[I(K(15664),34817141178025)],u[I(K(18133),8655696994173)])task[u[I(K(16626),12743556869724)]](1.2)Q=l()end if not Q then k(u[I(K(15363),23944099649307)])p[u[I(K(15862),8924140642423)]]=false task[u[I(K(15138),30384599658121)]](2)return true end p[u[I(K(17720),28331542636305)]]=Q J[u[I(K(17785),31254357078451)]](Q[u[I(K(15877),26332174344139)]],1200)if e:GetAttribute(u[I(K(14848),29540612828023)])==true then pcall(function()V:FireServer(u[I(K(15651),33314930522418)])end)task[u[I(K(15620),6184941655680)]](.4)end local z=J[u[I(K(14628),25291686763522)]](u[I(K(15329),667887796846)],0)local r,n=false,false local O=V[u[I(K(15322),34296360500420)]]:Connect(function(p)if typeof(p)~=u[I(K(18881),3746399554977)]then return end if p==u[I(K(18525),404813021561)]and not r then r=true pcall(function()V:FireServer(u[I(K(16760),18886621316277)])end)elseif p==u[I(K(16189),22201363484868)]then if M[u[I(K(15005),1136053519394)]]then X[u[I(K(17897),13249304703027)]]=true j[u[I(K(18654),17647485435955)]]()end elseif p==u[I(K(18051),26263452770187)]then n=true end end)pcall(function()V:FireServer(u[I(K(15716),13100050034600)],Q,false)end)local Z=os[u[I(K(14991),8886558531668)]]()+5 while M[u[I(K(14893),11258526607605)]]and os[u[I(K(15089),19263516198420)]]()<Z do if e:GetAttribute(u[I(K(17349),14539981763813)])==true then break end task[u[I(K(18123),5595439404123)]](.1)end if e:GetAttribute(u[I(K(19092),34716206366283)])==true then pcall(function()V:FireServer(u[I(K(17397),1412013589795)],.08)end)k(u[I(K(14687),25073710521143)])local p=os[u[I(K(14718),23323457934553)]]()+8 while M[u[I(K(16331),350050517318)]]and os[u[I(K(14837),20118240774448)]]()<p do if r then break end local M=J[u[I(K(16315),34717280140876)]]()local p=M and M:GetAttribute(u[I(K(16458),11040550365226)])if p==u[I(K(16127),21635484274357)]or p==u[I(K(18304),19715575302073)]then r=true pcall(function()V:FireServer(u[I(K(14775),5575037686856)])end)break end task[u[I(K(19057),26323584147395)]](.03)end local C=os[u[I(K(14471),5578259010635)]]()+20 while M[u[I(K(17853),31466964447865)]]and os[u[I(K(17171),27089185432204)]]()<C do if n or J[u[I(K(14495),15581543119023)]](u[I(K(18847),13367419908257)],0)>z then break end task[u[I(K(17205),22380683841899)]](.05)end end pcall(function()O:Disconnect()end)j[u[I(K(15075),4432541519904)]]()local W=J[u[I(K(17871),9433109799505)]](u[I(K(18919),9232313950614)],0)>z k(W and u[I(K(18445),10492925322796)]or u[I(K(18386),27873040885094)])if e:GetAttribute(u[I(K(17000),1161824109626)])~=true then pcall(function()V:FireServer(u[I(K(16524),2174393550825)])end)local p=os[u[I(K(15769),16296676997961)]]()+1.2 while M[u[I(K(16715),2487935731981)]]and os[u[I(K(14762),17188983684744)]]()<p do if e:GetAttribute(u[I(K(17567),34758083575410)])~=true then break end task[u[I(K(15711),10881631725462)]](.1)end task[u[I(K(17707),31395021550134)]](.2)pcall(function()V:FireServer(u[I(K(18799),9295666651601)],Q,false)end)task[u[I(K(15206),23779812136578)]](.35)end if h>0 then task[u[I(K(16942),17341459676950)]](h*.5)end p[u[I(K(14384),16992482934225)]]=false return true end function T.setEnabled(l)M[u[I(K(15117),31589374751467)]]=l and true or false if not M[u[I(K(16083),30695994290091)]]then p[u[I(K(16077),23486671672689)]]=false local M=C()if M then pcall(function()M:FireServer(u[I(K(16391),17454206009215)])end)end k(u[I(K(16319),26632831230179)])else k(u[I(K(18347),2472902887679)])end end function T.cfg()return M end function T.isWorking()return p[u[I(K(17731),11829774691081)]]end end local E={}do local M={[u[I(K(17407),12994820124486)]]=false,[u[I(K(15990),18726628901920)]]=true;[u[I(K(16891),23642368988674)]]=false,[u[I(K(16472),3441447570565)]]=0}local p={[u[I(K(17510),25028611988237)]]=false;[u[I(K(16111),6726124050552)]]=nil;[u[I(K(14494),25735155670431)]]=0;[u[I(K(15493),29869187853481)]]=0}local function C(M)E[u[I(K(15244),26389084397568)]]=M s(u[I(K(14345),13412518441163)],M)if E[u[I(K(16399),24576552884584)]]then pcall(E[u[I(K(18671),34156769803330)]],M)end end E[u[I(K(16278),14450858472594)]]=u[I(K(16695),24712922257895)]local function l()return J[u[I(K(17582),17489640570784)]]({u[I(K(18871),34125630340133)];u[I(K(17496),24108387162036)]},u[I(K(18632),18451742606112)])end local function d(M)if not((M and M:IsA(u[I(K(14969),13819479011910)])))then return false end local p=tostring(M:GetAttribute(u[I(K(18192),3714186317187)])or u[I(K(16265),3000126212842)])if p==u[I(K(18609),2690879130058)]then return false end return string[u[I(K(17584),33703636925084)]](p,1,10)==u[I(K(17095),10929951582147)]end local function y()local M=workspace:FindFirstChild(u[I(K(17432),2655444568489)])return M and M:FindFirstChild(u[I(K(16306),13012000517974)]..tostring(e[u[I(K(14537),1619252086244)]]))end local function V()local M=k:FindFirstChild(u[I(K(16076),30354533969517)])local p=M and((M:FindFirstChild(u[I(K(17051),28423887251303)])or(M:FindFirstChild(u[I(K(15041),8915550445679)])and M[u[I(K(17509),31025643090142)]]:FindFirstChild(u[I(K(14344),24494946015516)]))))if not p then return false end pcall(function()if p:IsA(u[I(K(15340),13529559871800)])then p:InvokeServer()else p:FireServer()end end)local C=os[u[I(K(14615),25857565974033)]]()+8 while os[u[I(K(17415),17847207510253)]]()<C do if#E[u[I(K(16051),364009587027)]]()>0 then return true end task[u[I(K(15483),23542507951525)]](.3)end return#E[u[I(K(18360),28263894836946)]]()>0 end function E.findEasels()local M=y()if not M then return{}end local p={}local k={}for M,C in ipairs(M:GetDescendants())do if C:IsA(u[I(K(17828),25510736780494)])and(not k[C]and d(C))then k[C]=true p[#p+1]=C end end if#p==0 then local C=game:GetService(u[I(K(15624),18279938671232)])for M,K in ipairs(p)do k[K]=true end for K,I in ipairs(C:GetTagged(u[I(K(15032),34057982540774)]))do if not k[I]and(I:IsDescendantOf(M)and d(I))then k[I]=true p[#p+1]=I end end end return p end function E.summary()local M=E[u[I(K(17998),30846322733111)]]()if#M==0 then return u[I(K(18047),3182667893652)]end local p,k,C,l=0,0,0,0 for M,d in ipairs(M)do local e=d:GetAttribute(u[I(K(17753),23916181509889)])if type(e)==u[I(K(17735),20032338807008)]and e>=1 then p=p+1 l=l+math[u[I(K(19134),13402854469826)]](J[u[I(K(16599),22762947597007)]](d:GetAttribute(u[I(K(17763),28859839736061)]),0))elseif type(e)==u[I(K(17172),23401843479842)]and e>0 then k=k+1 else C=C+1 end end local d={string[u[I(K(18901),24622725192083)]](u[I(K(16060),13973028778709)],p,(p+k)+C)}if k>0 then d[#d+1]=k..u[I(K(14542),30718543556544)]end d[#d+1]=u[I(K(18564),11433551866264)]..(l..u[I(K(16700),2811141884474)])return table[u[I(K(14697),25844680678917)]](d,u[I(K(14711),26665044467969)])end local function v()local M,p,k={},{},{}for C,l in ipairs(E[u[I(K(19117),34813919854246)]]())do local d=l:GetAttribute(u[I(K(15063),3532718410970)])if type(d)==u[I(K(15555),25295981861894)]and d>=1 then M[#M+1]=l elseif type(d)==u[I(K(17453),14180267275158)]and d>0 then p[#p+1]=l else k[#k+1]=l end end return M,p,k end local function q(M)local p,k=pcall(function()return M:GetPivot()end)if not p or typeof(k)~=u[I(K(16679),1750252586590)]then return nil end local C=Vector3[u[I(K(18492),19666181670795)]](k[u[I(K(16290),19141105894818)]][u[I(K(14880),34070867835890)]],0,k[u[I(K(16734),10710901565175)]][u[I(K(16413),25562277960958)]])C=C[u[I(K(14512),15799519361402)]]>.01 and C[u[I(K(17854),17695805292640)]]or Vector3[u[I(K(19055),21763263450924)]](0,0,-1)local l=Vector3[u[I(K(16052),9001452413119)]](k[u[I(K(15434),17730166079616)]][u[I(K(18748),19862682421314)]],0,k[u[I(K(15908),24839627659869)]][u[I(K(16103),21054572219544)]])l=l[u[I(K(15887),21495893577267)]]>.01 and l[u[I(K(14709),2932478413483)]]or Vector3[u[I(K(19028),31566825485014)]](1,0,0)local d=Vector3[u[I(K(17380),34442393845068)]]((k[u[I(K(16823),541182394872)]][u[I(K(15095),273812521215)]]+C[u[I(K(15012),13531707420986)]]*1.85)+l[u[I(K(16959),25090890914631)]]*.45,k[u[I(K(14679),10127841961176)]][u[I(K(14880),20113945676076)]]+2.5,(k[u[I(K(16881),4546361626762)]][u[I(K(18564),15134852888335)]]+C[u[I(K(18992),17747346473104)]]*1.85)+l[u[I(K(17283),23096891495430)]]*.45)return CFrame[u[I(K(18940),1505431979386)]](d,Vector3[u[I(K(18896),33795981540082)]](k[u[I(K(14664),25748040965547)]][u[I(K(18175),29721006959647)]],d[u[I(K(18765),17739830050953)]],k[u[I(K(14939),21435762200059)]][u[I(K(15303),31347775468042)]]))end function E.sellAllFinished()local M=l()if not M then return 0 end local p=select(1,v())if#p==0 then return 0 end local k=J[u[I(K(16000),682920641148)]](e:GetAttribute(u[I(K(15198),4252147388280)]),0)for p,k in ipairs(p)do pcall(function()M:FireServer(k,u[I(K(14468),22261494862076)])end)end local d=os[u[I(K(14794),11188731259060)]]()+3 while os[u[I(K(17086),3217028680628)]]()<d do local M=0 for p,k in ipairs(p)do if k[u[I(K(14897),10837606967149)]]and J[u[I(K(16816),26717659423026)]](k:GetAttribute(u[I(K(14701),13539223843137)]),0)>=1 then M=M+1 end end if M==0 then break end task[u[I(K(14552),2457870043377)]](.1)end local y=J[u[I(K(14392),27404875162546)]](e:GetAttribute(u[I(K(17665),18052298457516)]),k)local s=math[u[I(K(14416),26932414341626)]](0,y-k)C(string[u[I(K(17101),978208654223)]](u[I(K(15224),18623546540992)],#p,s))return#p,s end function E.step()if not M[u[I(K(18656),21734271536913)]]then return false end local k=l()if not k then C(u[I(K(17140),24572257786212)])task[u[I(K(16388),30228902342136)]](1)return true end local d,y,s=J[u[I(K(16314),17327500607241)]]()if not y or not s or s[u[I(K(17543),33491029555670)]]<=0 then task[u[I(K(16800),26016484613797)]](.5)return true end if t[u[I(K(15210),22820931425029)]]()then C(u[I(K(18223),10491851548203)])task[u[I(K(15773),4907149890010)]](.5)return true end local h=J[u[I(K(15849),34525074488729)]](u[I(K(15666),22931530208108)],nil)if h and h~=u[I(K(16265),23761557968497)]then J[u[I(K(15028),4626894721237)]]()task[u[I(K(18502),27628220277890)]](.6)end local L=E[u[I(K(18384),15765158574426)]]()if#L==0 then if not V()then C(u[I(K(17958),524002001384)])task[u[I(K(18930),30489829568235)]](2)return true end end p[u[I(K(16878),17605608226828)]]=true local S,Q,X=v()local z for M,p in ipairs(L)do if p:GetAttribute(u[I(K(19048),35082363502496)])==e[u[I(K(15714),32346385839532)]]then local M=p:GetAttribute(u[I(K(18407),20922497944605)])if not((type(M)==u[I(K(18425),24804193098300)]and M>=1))then z=p break end end end if not z and(not M[u[I(K(16259),2744567859708)]]and(M[u[I(K(14656),296361787668)]]and#S>0))then z=S[1]end if not z and#Q>0 then z=Q[1]end if not z and#X>0 then z=X[1]end if not z then if M[u[I(K(16572),2942142384820)]]then E[u[I(K(19179),25093038463817)]]()else C(string[u[I(K(18504),13909676077722)]](u[I(K(15395),25609524043050)],#S))end p[u[I(K(15453),28831921596643)]]=false task[u[I(K(17191),3485472328878)]](.8)return true end local r=q(z)if not r then p[u[I(K(15668),22224986525914)]]=false task[u[I(K(16056),11096386644062)]](.3)return true end local n=z:GetAttribute(u[I(K(15058),25744819641768)])if not M[u[I(K(17473),22674898080381)]]and(type(n)==u[I(K(16341),8061899644244)]and n>=1)then if M[u[I(K(18165),20473660164731)]]then J[u[I(K(15065),16754104974579)]](r[u[I(K(17383),6350302943002)]],400)local M=J[u[I(K(14443),28324026214154)]](e:GetAttribute(u[I(K(16949),27583121744984)]),0)pcall(function()k:FireServer(z,u[I(K(17476),21505557548604)])end)local p=os[u[I(K(17067),1971450152748)]]()+3 while os[u[I(K(15484),2464312690935)]]()<p do if z:GetAttribute(u[I(K(14470),15275517360018)])==nil or J[u[I(K(17129),17178245938814)]](e:GetAttribute(u[I(K(19071),10295350797684)]),0)>M then break end task[u[I(K(15657),9224797528463)]](.08)end C(u[I(K(14860),30156959444405)])else C(u[I(K(14593),3729219161489)])task[u[I(K(16961),4399254507521)]](.8)end p[u[I(K(17605),23597270455768)]]=false return true end J[u[I(K(18146),909487080271)]](r[u[I(K(15885),2929257089704)]],400)pcall(function()k:FireServer(z,u[I(K(17372),26204395167572)])end)C(u[I(K(15728),5319479333722)])local O,Z=n,os[u[I(K(18636),20501578304149)]]()local W=os[u[I(K(16160),12831606386350)]]()+60 while M[u[I(K(15995),7139527268857)]]and os[u[I(K(16852),13884979262083)]]()<W do if t[u[I(K(18805),14862114141713)]]()then break end local M=z:GetAttribute(u[I(K(15293),30398558727830)])if type(M)==u[I(K(15898),16332111559530)]and M>=1 then break end if type(M)==u[I(K(15336),31327373750775)]and((O==nil or M>O))then O,Z=M,os[u[I(K(17208),15021032781477)]]()C(string[u[I(K(19102),13551035363660)]](u[I(K(15678),9397675237936)],math[u[I(K(16128),16535054957607)]](M*100+.5)))elseif os[u[I(K(19052),16163528948429)]]()-Z>8 then p[u[I(K(17251),26917381497324)]]=p[u[I(K(18067),11350871222603)]]+1 J[u[I(K(17304),29452563311397)]](r[u[I(K(16581),14057856971556)]],400)pcall(function()k:FireServer(z,u[I(K(15311),31391800226355)])end)Z=os[u[I(K(16835),31014905344212)]]()if p[u[I(K(16548),34832174022327)]]>=3 then p[u[I(K(15404),17637821464618)]]=0 V()end end task[u[I(K(16425),26718733197619)]](.1)end p[u[I(K(17732),7113756678625)]]=false if M[u[I(K(18193),33168897177770)]]>0 then task[u[I(K(14642),30035622915396)]](M[u[I(K(14410),7226503010890)]])end return true end function E.setEnabled(k)M[u[I(K(17170),33442709698985)]]=k and true or false if not M[u[I(K(17744),22927235109736)]]then p[u[I(K(15619),7975997676804)]]=false C(u[I(K(15333),17682919997524)])else C(u[I(K(14406),19462164498125)])end end function E.cfg()return M end function E.isWorking()return p[u[I(K(17637),15702879648032)]]end end local x={}do local M={[u[I(K(15861),3442521345158)]]=false;[u[I(K(15478),21775074971447)]]={};[u[I(K(15882),1352955987180)]]=10}local p={u[I(K(15354),3608956407073)],u[I(K(14907),11781454834396)],u[I(K(15710),19228081636851)],u[I(K(15833),30621903843174)];u[I(K(17822),23594049131989)];u[I(K(15355),17971765363041)]}local C={u[I(K(15541),3476882132134)],u[I(K(16773),25123104152421)],u[I(K(19173),11450732259752)],u[I(K(17168),25060825226027)];u[I(K(15358),11393822206323)],u[I(K(14727),12943278944022)]}local l={[u[I(K(14781),34818214952618)]]=false;[u[I(K(16916),5490209494009)]]={};[u[I(K(15294),3852703239684)]]={},[u[I(K(15578),18782465180756)]]=nil;[u[I(K(18484),29068152007103)]]=0;[u[I(K(15238),17417697673053)]]={}}local d=nil local function y(M)x[u[I(K(17879),22013452931093)]]=M s(u[I(K(14977),35086658600868)],M)if x[u[I(K(16603),19931403995266)]]then pcall(x[u[I(K(16901),4201679982409)]],M)end end x[u[I(K(14903),19211975017956)]]=u[I(K(15208),9732692910952)]local function V()return e[u[I(K(14397),29636178766800)]]end local function v()local M=V()return M and M:FindFirstChild(u[I(K(17322),258779676913)])end local function q()if d then return d end local M=k:FindFirstChild(u[I(K(18046),811773592308)])local p=M and M:FindFirstChild(u[I(K(15203),21590385741451)])if not p then return nil end local C,l=pcall(require,p)if C and type(l)==u[I(K(16239),2152918058965)]then d=l return l end return nil end function x.skillInfo(M)local p=tonumber(e:GetAttribute(u[I(K(15027),20692710181703)]..M))or 1 local k=tonumber(e:GetAttribute(u[I(K(15612),10084890977456)]..M))or 0 local C=100 local l=q()if l and type(l[u[I(K(17982),6642369632298)]])==u[I(K(14889),16986040286667)]then local M,k=pcall(l[u[I(K(14631),4172688068398)]],math[u[I(K(14899),21134031539426)]](p))if M and(tonumber(k)and tonumber(k)>0)then C=tonumber(k)end end return math[u[I(K(15458),23124809634848)]](p),k,C end function x.gainedOf(M)return l[u[I(K(16175),16364324797320)]][M]or 0 end local function h(M)local p=l[u[I(K(16991),5318405559129)]][M]return p~=nil and os[u[I(K(15438),4807288852861)]]()<p end local function L(M,p)l[u[I(K(17379),15181025195834)]][M]=os[u[I(K(18292),5142306525877)]]()+((p or 45))end local function S()local M=os[u[I(K(14844),22706037543578)]]()for p,k in pairs(l[u[I(K(16095),13908602303129)]])do if M>=k then l[u[I(K(15347),13060320374659)]][p]=nil end end for p,k in pairs(l[u[I(K(18430),12719933828678)]])do if M>=k then l[u[I(K(17552),12349481594093)]][p]=nil end end end local function Q(M,p)local k=v()if not k then return false end pcall(function()e:RequestStreamAroundAsync(M)end)task[u[I(K(15611),30194541555160)]](.15)pcall(function()k[u[I(K(17058),11928561953637)]]=CFrame[u[I(K(15794),3581038267655)]](M+Vector3[u[I(K(16653),2119631046582)]](0,3,(p or 4)))end)task[u[I(K(17468),12534170824089)]](.3)return true end local function X()local M=workspace:FindFirstChild(u[I(K(15284),2876642134647)])if not M then return nil end return M:FindFirstChild(u[I(K(14955),18495767364425)]..tostring(e[u[I(K(17928),15511747770478)]]))end local function z()local M=k:FindFirstChild(u[I(K(15548),32745829988128)])if not M then return false end local p=M:FindFirstChild(u[I(K(16668),11504420989402)])if not p then local k=M:FindFirstChild(u[I(K(18849),11458248681903)])p=k and k:FindFirstChild(u[I(K(18934),32111229203665)])end if not p then return false end pcall(function()if p:IsA(u[I(K(18229),16348218178425)])then p:InvokeServer()else p:FireServer()end end)local C=os[u[I(K(16726),6470565697418)]]()+8 while os[u[I(K(16712),16123799288488)]]()<C do if X()then return true end task[u[I(K(18579),5791940154642)]](.4)end return X()~=nil end local function r(M)if not M and(l[u[I(K(16630),16894769446262)]]and os[u[I(K(14877),23242924840078)]]()-l[u[I(K(18463),33239766300908)]]<60)then return l[u[I(K(18236),17115967012420)]]end local p=X()if not p then return nil end local k={[u[I(K(17669),17709764362349)]]={};[u[I(K(16842),7892243258550)]]={},[u[I(K(18928),1985409222457)]]={};[u[I(K(17267),5093986669192)]]={},[u[I(K(16293),32234713281860)]]={};[u[I(K(17532),19820805212187)]]={};[u[I(K(18859),25366850985032)]]=nil,[u[I(K(15140),11569921239575)]]={}}local C={}for M,p in ipairs(p:GetDescendants())do if p:IsA(u[I(K(16106),23390031959319)])then local M,k=pcall(function()return(p:GetPivot())[u[I(K(17288),16627399572605)]]end)if M and k then C[#C+1]={[u[I(K(16240),7705406479368)]]=p,[u[I(K(14564),19175466681794)]]=k,[u[I(K(16303),25840385580545)]]=(tostring(p:GetAttribute(u[I(K(15021),25619188014387)])or p[u[I(K(16802),24738692848127)]])):lower();[u[I(K(17370),17009663327713)]]=string[u[I(K(19111),28342280382235)]](p[u[I(K(16651),477829693885)]])}end end end for M,p in ipairs(C)do local C=p[u[I(K(16011),30815183269914)]]if C:find(u[I(K(17126),10624999597735)],1,true)or C:find(u[I(K(17654),2410623961285)],1,true)or C:find(u[I(K(18703),31069667848455)],1,true)then k[u[I(K(15848),29861671431330)]][#k[u[I(K(14817),34118113917982)]]+1]=p[u[I(K(15481),11120009685108)]]end end for M,p in ipairs(C)do local C,l,d,e=p[u[I(K(18125),12647990930947)]],p[u[I(K(14546),29912138837201)]],p[u[I(K(15167),14405759939688)]],p[u[I(K(14605),16023938251339)]]local y=tostring(d)if d:GetAttribute(u[I(K(15385),6760484837528)])and((d:GetAttribute(u[I(K(16496),25290612988929)])==true or l:find(u[I(K(18270),12175530110027)],1,true)))then if not k[u[I(K(14778),3177299020687)]]then k[u[I(K(16865),25916623576648)]]={[u[I(K(16813),13673445667262)]]=tostring(d:GetAttribute(u[I(K(18717),4771854291292)])),[u[I(K(18923),25856492199440)]]=e,[u[I(K(14690),23674582226464)]]=d}end end if C:find(u[I(K(18096),26074468441819)],1,true)or C:find(u[I(K(15045),4284360626070)],1,true)or C:find(u[I(K(15772),34721575239248)],1,true)or C:find(u[I(K(14851),12130431577121)],1,true)then k[u[I(K(15229),25679319391595)]][#k[u[I(K(18432),9767053697928)]]+1]={[u[I(K(15508),27682982782133)]]=d,[u[I(K(19141),18233766363733)]]=e;[u[I(K(15994),31595817399025)]]=y}elseif C:find(u[I(K(18419),16999999356376)],1,true)then k[u[I(K(15043),25122030377828)]][#k[u[I(K(15313),2933552188076)]]+1]={[u[I(K(16817),7966333705467)]]=d,[u[I(K(17686),8184309947846)]]=e;[u[I(K(15636),29602891754417)]]=y}elseif C:find(u[I(K(16045),29341964528318)],1,true)or C:find(u[I(K(17234),28063098988055)],1,true)or C:find(u[I(K(18398),13672371892669)],1,true)or C:find(u[I(K(14696),26435256705067)],1,true)or C:find(u[I(K(15745),395149050224)],1,true)or d:GetAttribute(u[I(K(17784),14814868059621)])==true then k[u[I(K(17674),14819163157993)]][#k[u[I(K(16365),29446120663839)]]+1]={[u[I(K(18935),18529054376808)]]=d,[u[I(K(18493),20823710682049)]]=e,[u[I(K(15957),23170981942347)]]=y}elseif C:find(u[I(K(15129),6148433319518)],1,true)then k[u[I(K(15339),21065309965474)]][#k[u[I(K(15755),3032339450632)]]+1]={[u[I(K(17143),18978965931275)]]=d,[u[I(K(18860),28659043887170)]]=e;[u[I(K(17664),21173761199367)]]=y}elseif C:find(u[I(K(15953),11520527608297)],1,true)then for M,p in ipairs(k[u[I(K(16694),21547434757731)]])do if((p-e))[u[I(K(18895),24602323474816)]]<=8 then k[u[I(K(18610),4597902807226)]][#k[u[I(K(14346),24957742865099)]]+1]={[u[I(K(17505),280255168773)]]=d;[u[I(K(18658),19244188255746)]]=e,[u[I(K(15176),17932035703100)]]=y}break end end elseif C:find(u[I(K(16753),25680393166188)],1,true)or C:find(u[I(K(14714),24721512454639)],1,true)then k[u[I(K(18899),17899822465310)]][#k[u[I(K(16441),19135737021853)]]+1]={[u[I(K(16904),24578700433770)]]=d;[u[I(K(16151),3255684565976)]]=e,[u[I(K(15571),32431214032379)]]=y}end end l[u[I(K(15913),5078953824890)]]=k l[u[I(K(19038),21643000696508)]]=os[u[I(K(17376),16880810376553)]]()return k end local n=game:GetService(u[I(K(17182),33484586908112)])local function O(M)local p={}for k,C in ipairs(n:GetTagged(u[I(K(18999),32498861831738)]))do if C:IsA(u[I(K(18974),32894010881962)])then local k=(tostring(C:GetAttribute(u[I(K(16394),8860787941436)])or C[u[I(K(17711),12388137479441)]])):lower()for M,l in ipairs(M)do if k:find(l,1,true)then local M,k=pcall(function()return(C:GetPivot())[u[I(K(16951),3126831614816)]]end)if M and k then p[#p+1]={[u[I(K(17265),24390789879995)]]=C;[u[I(K(16256),5437594538952)]]=k;[u[I(K(17791),10299645896056)]]=C[u[I(K(16364),27298571477839)]]}end break end end end end local k=v()if k and#p>1 then table[u[I(K(15904),26049771626180)]](p,function(M,p)return((M[u[I(K(18428),27601375913065)]]-k[u[I(K(15149),28203763459738)]]))[u[I(K(18902),32183172101396)]]<((p[u[I(K(18776),26163591733038)]]-k[u[I(K(14726),9407339209273)]]))[u[I(K(14994),21783665168191)]]end)end return p end local function Z(M,p)local k=r(false)local C={}local l=p>=7 and 3 or(p>=4 and 2 or 1)local function d(M,p,k)for M,l in ipairs(M or{})do local d={[u[I(K(19197),15167066126125)]]=p,[u[I(K(18048),34657148763668)]]=l[u[I(K(15824),2810068109881)]],[u[I(K(17631),29806908927087)]]=l[u[I(K(18908),32514968450633)]]}if k then for M,K in pairs(k)do d[M]=K end end d[u[I(K(14882),15930519861748)]]=p..(u[I(K(14876),14079332463416)]..tostring(l[u[I(K(16696),773117706960)]]))C[#C+1]=d end end local e=(({[u[I(K(16616),2559878629712)]]=u[I(K(14637),540108620279)],[u[I(K(17743),18192962929199)]]=u[I(K(17738),1824343033507)],[u[I(K(16756),33707932023456)]]=u[I(K(14597),11143632726154)],[u[I(K(14978),24013894997852)]]=u[I(K(17183),5840260011327)],[u[I(K(17639),14570047452417)]]=u[I(K(18393),22054256365627)]}))[M]if M==u[I(K(17901),35041560067962)]then d(k and k[u[I(K(15513),25745893416361)]],u[I(K(17037),31689235788616)])d(O({u[I(K(15529),1675088365080)],u[I(K(15923),731240497833)]}),u[I(K(16202),10527286109772)])if#C==0 then C[#C+1]={[u[I(K(17278),613125292603)]]=u[I(K(17634),17689362645082)];[u[I(K(15530),25541876243691)]]=Vector3[u[I(K(16308),25391547800671)]](897,351,2942);[u[I(K(18559),4600050356412)]]=u[I(K(17978),1343292015843)]}end elseif M==u[I(K(18980),15505305122920)]then C[#C+1]={[u[I(K(15276),27177234948830)]]=u[I(K(14779),9761684824963)],[u[I(K(19042),22580405916197)]]=u[I(K(16646),32992798144518)]}elseif M==u[I(K(16680),14134094967659)]then d(k and k[u[I(K(15246),25870451269149)]],u[I(K(19145),18230545039954)],{[u[I(K(19076),15397927663620)]]=e})elseif M==u[I(K(18607),18255241855593)]then d(k and k[u[I(K(15421),11402412403067)]],u[I(K(14900),19639337305970)])d(O({u[I(K(16462),11380936911207)],u[I(K(15439),12383842381069)];u[I(K(14682),32805961365336)],u[I(K(14545),6029244339695)]}),u[I(K(17447),2805773011509)])elseif M==u[I(K(16645),9885168903158)]then d(k and k[u[I(K(18357),34888010301163)]],u[I(K(15922),4826616795535)])d(O({u[I(K(16711),24885799967368)]}),u[I(K(15652),33711153347235)])elseif M==u[I(K(15068),30842027634739)]then local M=k and k[u[I(K(17440),33278422186256)]]if M then C[#C+1]={[u[I(K(15561),8867230588994)]]=u[I(K(17919),11545224423936)];[u[I(K(15720),199722074298)]]=M[u[I(K(18640),2985093368540)]];[u[I(K(15801),18403422749427)]]=u[I(K(16294),22793013285611)]..tostring(M[u[I(K(14995),23881820722913)]])}end end if e and k then for p,k in ipairs(k[u[I(K(15674),6219302442656)]]or{})do C[#C+1]={[u[I(K(16709),12620072791529)]]=u[I(K(17201),34206163434608)],[u[I(K(17526),20865587891176)]]=M..(u[I(K(18738),1035118707652)]..tostring(l)),[u[I(K(14806),9645717168919)]]=k[u[I(K(18343),917003502422)]],[u[I(K(14823),12956164239138)]]=k[u[I(K(15468),30947257544853)]];[u[I(K(18311),8353966333540)]]=u[I(K(14647),16615588052082)]..(M..(u[I(K(15975),13748609888772)]..tostring(k[u[I(K(16081),21862050713480)]])))}end end return C end local function W(M,p)for M,p in ipairs(Z(M,p))do if not h(p[u[I(K(16313),31884662764542)]])then return p end end return nil end local function g(M)local p=k:FindFirstChild(M)local C=p and p:FindFirstChild(u[I(K(15452),28735281883273)])return C and C:FindFirstChild(u[I(K(17395),7238314531413)])or nil end local function J(M)local p=k:FindFirstChild(u[I(K(17684),32736166016791)])local C=p and p:FindFirstChild(u[I(K(16978),28873798805770)])return C and C:FindFirstChild(M)or nil end local function U(M,p)if M[u[I(K(18029),8376515599993)]]==u[I(K(18307),13338427994246)]then local p=g(u[I(K(18140),10653991511746)])if not p then return false end p:FireServer(M[u[I(K(18639),14457301120152)]],u[I(K(15790),6705722333285)])return true elseif M[u[I(K(17547),28657970112577)]]==u[I(K(14611),25654622575956)]then local p=g(u[I(K(16159),3528423312598)])if not p then return false end p:FireServer(M[u[I(K(14768),32784485873476)]],u[I(K(17478),27599228363879)])return true elseif M[u[I(K(17355),5638390387843)]]==u[I(K(14366),18298192839313)]then local p=g(u[I(K(15197),21561393827440)])if not p then return false end p:FireServer(M[u[I(K(17229),14614072210730)]],u[I(K(17167),16672498105511)])return true elseif M[u[I(K(17546),9654307365663)]]==u[I(K(15524),11301477591325)]then local p=g(u[I(K(16953),7252273601122)])if not p then return false end p:FireServer(M[u[I(K(17817),10249178490185)]],u[I(K(17849),10635737343665)],M[u[I(K(19047),14207111639983)]]or u[I(K(15250),34725870337620)])return true elseif M[u[I(K(14456),9467470586481)]]==u[I(K(19004),17061204508177)]then local p=g(u[I(K(18721),18409865396985)])if not p then return false end p:FireServer(M[u[I(K(14666),8206859214299)]],u[I(K(15806),16930204007831)],M[u[I(K(16019),19149696091562)]])return true end return false end local function P(p,k)local C,d=x[u[I(K(18481),21523811716685)]](p)local e=false local y=nil local s=os[u[I(K(17542),3773243919802)]]()local V=s+26 while M[u[I(K(15850),21892116402084)]]and os[u[I(K(14965),10108514018502)]]()<V do if t[u[I(K(18050),18264905826930)]]()then break end if t[u[I(K(17142),2520148969771)]]()then break end local M,s=x[u[I(K(15774),13459764523255)]](p)if M>C or s>d+.05 then local V=(M>C)and(s+100)or(s-d)if V>0 then l[u[I(K(17961),31912580903960)]][p]=((l[u[I(K(16585),4173761842991)]][p]or 0))+V end e=true y=y or os[u[I(K(18381),5393569780639)]]()C,d=M,s if M>=k or M>=10 then break end end if y and os[u[I(K(16928),22066067886150)]]()-y>6.5 then break end task[u[I(K(18604),28616092903450)]](.7)end return e end local function j(p)if not z()then return false end local C=r(true)local l=C and C[u[I(K(18376),31938351494192)]]if not l then return false end local d=k:FindFirstChild(u[I(K(18734),25957427011182)])local e=d and d:FindFirstChild(u[I(K(18862),22481618653641)])if not e then return false end local y,s=nil,false local V=e[u[I(K(14675),15088680580836)]]:Connect(function(M)if type(M)==u[I(K(17076),17126704758350)]and(M[u[I(K(18586),3107503672142)]]==u[I(K(15632),9968923321412)]and type(M[u[I(K(16230),7821374135412)]])==u[I(K(16685),26895906005464)])then for M,p in ipairs(M[u[I(K(15681),27007578563136)]])do if type(p)==u[I(K(17133),24153485694942)]and(p[u[I(K(15897),6293392889573)]]==true and p[u[I(K(15042),17755936669848)]])then y=tostring(p[u[I(K(16131),9855103214554)]])break end end s=true end end)Q(l[u[I(K(16786),11397043530102)]],6)pcall(function()e:FireServer({[u[I(K(18553),24507831310632)]]=u[I(K(16359),25416244616310)];[u[I(K(17219),26270969192338)]]=l[u[I(K(16269),9512569119387)]]})end)local v=os[u[I(K(15931),24764463438359)]]()+3 while not s and os[u[I(K(19157),33082995210330)]]()<v do task[u[I(K(15937),5797309027607)]](.1)end pcall(function()V:Disconnect()end)if not y then L(u[I(K(15241),9179698995557)]..tostring(l[u[I(K(18688),4081417227993)]]),60)return false end local q,h=x[u[I(K(14797),26828258206105)]](u[I(K(15262),25451679177879)])pcall(function()e:FireServer({[u[I(K(16722),4222081699676)]]=u[I(K(17959),21168392326402)],[u[I(K(14799),4023433399971)]]=y;[u[I(K(16871),10091333625014)]]=l[u[I(K(16754),13615461839240)]]})end)local S=d:FindFirstChild(u[I(K(16984),17080532450851)])local X=os[u[I(K(17622),25991787798158)]]()+35 local n=false local O=nil while M[u[I(K(18418),20967596477511)]]and os[u[I(K(17628),31095438438687)]]()<X do if t[u[I(K(17149),1871589115599)]]()then break end if t[u[I(K(18464),20200921418109)]]()then break end local M,k=x[u[I(K(16475),28546297554905)]](u[I(K(17386),19726313048003)])if M>q or k>h+.05 then n=true O=O or os[u[I(K(17459),29816572898424)]]()q,h=M,k if M>=p or M>=10 then break end end if S then pcall(function()S:FireServer(u[I(K(16309),4582869962924)])end)end if O and os[u[I(K(16165),3854850788870)]]()-O>6.5 then break end task[u[I(K(16157),14647359223113)]](.8)end return n end local function T(M)local p=os[u[I(K(17534),2751010507266)]]()if((l[u[I(K(15837),31612997792513)]][u[I(K(18894),30362050391668)]..M]or 0))>p then return nil end for k,C in ipairs(C)do local d=M..(u[I(K(16463),23355671172343)]..C)if((l[u[I(K(17851),27017242534473)]][d]or 0))<=p then return C end end return nil end local function E(M)local p=J(u[I(K(15263),22423634825619)])if not p then return false end local k={}local C=v()for M,p in ipairs(n:GetTagged(u[I(K(16375),10876262852497)]))do if p:IsA(u[I(K(16663),23072194679791)])then local M=p[u[I(K(17514),9851881890775)]]if M:match(u[I(K(14639),28253157091016)])or M:match(u[I(K(16939),10138579707106)])or M==u[I(K(15482),7522864798558)]then local l,d=pcall(function()return(p:GetPivot())[u[I(K(14630),9986103714900)]]end)if l and d then local l=C and((d-C[u[I(K(14975),6771222583458)]]))[u[I(K(15509),22220691427542)]]or 999 k[#k+1]={[u[I(K(17198),26615650836691)]]=p,[u[I(K(16656),26186140999491)]]=d;[u[I(K(16832),4445426815020)]]=M;[u[I(K(16824),5069289853553)]]=l}end end end end table[u[I(K(17286),17474607726482)]](k,function(M,p)return M[u[I(K(17248),980356203409)]]<p[u[I(K(16534),26359018708964)]]end)for M,k in ipairs(k)do local C=T(k[u[I(K(15204),31518505628329)]])if C then if k[u[I(K(16761),9084133056780)]]>18 then Q(k[u[I(K(18020),2190500169720)]],8)end local M,d=x[u[I(K(18466),20452184672871)]](u[I(K(14921),24032149165933)])y(u[I(K(15519),8256252845577)]..(k[u[I(K(17175),779560354518)]]..(u[I(K(17192),28932856408385)]..(C..u[I(K(18527),33945236208509)]))))pcall(function()p:FireServer(k[u[I(K(18205),11128599881852)]],C)end)l[u[I(K(15282),7105166481881)]][u[I(K(15808),13853839798886)]..k[u[I(K(16518),26874430513604)]]]=os[u[I(K(14398),29624367246277)]]()+12 l[u[I(K(15091),16462038285283)]][k[u[I(K(14943),8204711665113)]]..(u[I(K(19013),29397800807154)]..C)]=os[u[I(K(14765),12344112721128)]]()+46 task[u[I(K(14963),10093481174200)]](1.3)local e,s=x[u[I(K(17907),6566131636195)]](u[I(K(18239),14154496684926)])if e>M or s>d+.05 then l[u[I(K(18201),13895717008013)]][u[I(K(17185),23521032459665)]]=((l[u[I(K(14873),28188730615436)]][u[I(K(18145),25382957603927)]]or 0))+(((e>M)and((s+100)-d)or(s-d)))return true end end end return false end local function c()if type(M[u[I(K(18423),4448648138799)]])==u[I(K(16567),19426729936556)]and#M[u[I(K(18106),15415108057108)]]>0 then local p={}for M,k in ipairs(M[u[I(K(14824),26396600819719)]])do if k~=u[I(K(17106),27466080314347)]then p[#p+1]=k end end if#p>0 then return p end end return p end local function D(M)local p,k,C=nil,math[u[I(K(17626),20411381238337)]],math[u[I(K(15064),12331227426012)]]local l=false for d,e in ipairs(c())do local y,s,V=x[u[I(K(15753),12481555869032)]](e)if y<M and y<10 then l=true if not h(u[I(K(15188),574469407255)]..e)then local M=V>0 and(s/V)or 0 if y<k or(y==k and M<C)then p,k,C=e,y,M end end end end return p,l end function x.step()if not M[u[I(K(19021),21515221519941)]]then return false end if t[u[I(K(14402),27344743785338)]]()then y(u[I(K(16178),30049581985105)])task[u[I(K(16623),23856050132681)]](1)return true end if t[u[I(K(16088),31699973534546)]]()then y(u[I(K(16440),5188478833376)])task[u[I(K(15868),12002652400554)]](.5)return true end S()local p=math[u[I(K(17620),14874999436829)]](math[u[I(K(15319),10652917737153)]](M[u[I(K(16068),15819921078669)]]or 10),1,10)local k,C=D(p)if not k then if not C then y(u[I(K(17683),23350302299378)]..tostring(p))M[u[I(K(14377),18030822965656)]]=false if x[u[I(K(17099),22150896078997)]]then pcall(x[u[I(K(15408),13334132895874)]])end return false end y(u[I(K(14804),1927425394435)])task[u[I(K(18800),2702690650581)]](3)return true end local d=W(k,x[u[I(K(15586),31557161513677)]](k))if not d then L(u[I(K(18245),6132326700623)]..k,45)y(u[I(K(17079),31893252961286)]..(k..u[I(K(15049),18314299458208)]))task[u[I(K(18727),25528990948575)]](2)return true end l[u[I(K(15245),8502147227374)]]=true if d[u[I(K(15648),34510041644427)]]==u[I(K(17990),12577121807809)]then y(u[I(K(18041),20249241274794)])E(p)elseif d[u[I(K(18810),25774885330372)]]==u[I(K(18874),18934941172962)]then y(u[I(K(14820),19290360563245)])j(p)task[u[I(K(15739),2004737165131)]](.4)else if d[u[I(K(14466),33573710199331)]]==u[I(K(15377),13047435079543)]and not X()then z()end if d[u[I(K(14361),5659865879703)]]then Q(d[u[I(K(17297),2697321777616)]],5)end if d[u[I(K(15782),26531896418437)]]==u[I(K(16170),3500505173180)]and not d[u[I(K(18822),16426603723714)]]then local M=O({u[I(K(16864),28030885750265)];u[I(K(17837),19088490939761)]})if#M>0 then d[u[I(K(18362),10616409400991)]],d[u[I(K(17966),32576173602434)]]=M[1][u[I(K(15685),6051793606148)]],M[1][u[I(K(15565),3752842202535)]]Q(d[u[I(K(17685),24523937929527)]],4)end end y(string[u[I(K(15379),89123291219)]](u[I(K(19093),20350176086536)],k,d[u[I(K(15704),24868619573880)]]))if not U(d,k)then L(d[u[I(K(14556),8912329121900)]],45)l[u[I(K(17061),28855544637689)]]=false return true end local M=P(k,p)if not M then L(d[u[I(K(16960),35054445363078)]],45)end task[u[I(K(14782),21004104813673)]](.4)end l[u[I(K(16253),19247409579525)]]=false return true end function x.cfg()return M end function x.setEnabled(p)M[u[I(K(17541),9785307866009)]]=p and true or false if not M[u[I(K(15852),14378915574863)]]then l[u[I(K(16418),6230040188586)]]=false y(u[I(K(15455),15254041868158)])else y(u[I(K(16658),30903232786540)]..(tostring(M[u[I(K(14353),31972712281168)]])..u[I(K(16404),7090133637579)]))end end x[u[I(K(15797),8335712165459)]]=p end local c={}do local M={[u[I(K(16354),24324215855229)]]=false,[u[I(K(15399),8428056780457)]]=u[I(K(16265),20436078053976)],[u[I(K(14659),33019642509343)]]=60}local p={[u[I(K(16183),7147043691008)]]=0;[u[I(K(15761),15857503189424)]]=nil;[u[I(K(15622),32396853245403)]]=nil}local k={u[I(K(17026),12665171324435)],u[I(K(15884),18674013946863)],u[I(K(17938),33192520218816)];u[I(K(16264),9155002179918)],u[I(K(16593),5514906309648)],u[I(K(16791),31399316648506)]}local function C(M,K)local I=tonumber(M)if I==nil then return K end return I end function c.balance()local M,p=pcall(function()return e:GetAttribute(u[I(K(15248),377968656736)])end)if M and p~=nil then return C(p,0)end return 0 end function c.level()for M,K in ipairs({u[I(K(16279),13246083379248)];u[I(K(15935),18530128151401)],u[I(K(15679),21290802630004)],u[I(K(17766),16529686084642)]})do local I,u=pcall(function()return e:GetAttribute(K)end)if I and u~=nil then return C(u,0)end end local M,p=pcall(function()local M=e:FindFirstChild(u[I(K(15314),5198142804713)])local p=M and M:FindFirstChild(u[I(K(16142),13963364807372)])return p and p[u[I(K(18143),12312973257931)]]end)if M and p~=nil then return C(p,0)end return nil end local l={u[I(K(15771),33269831989512)],u[I(K(18944),22016674254872)];u[I(K(16797),6665992673344)];u[I(K(15818),5964817864115)],u[I(K(18281),8171424652730)],u[I(K(17614),288845365517)]}local function d(M)local p=math[u[I(K(15153),29257136335471)]](tonumber(M)or 0)local k=p<0 local C=tostring(math[u[I(K(18149),28972586068326)]](p))local l=C while true do local M l,M=string[u[I(K(15962),7586217499545)]](l,u[I(K(17124),6161318614634)],u[I(K(15070),23552171922862)])if M==0 then break end end return((k and u[I(K(16579),7950227086572)]or u[I(K(16265),15519264192629)]))..l end c[u[I(K(16918),23744377575009)]]=d local function y()local M={}for p,k in ipairs(l)do local C=tonumber(e:GetAttribute(u[I(K(15454),28476502206360)]..k))or 0 M[#M+1]=string[u[I(K(16778),7540045192046)]](u[I(K(18358),15426919577631)],k,math[u[I(K(17112),25768442682814)]](C+.5))end return table[u[I(K(17649),19004736521507)]](M,u[I(K(19138),29351628499655)])end local function s()local M={}for p,k in ipairs(k)do local l=C(e:GetAttribute(u[I(K(14429),32869314066323)]..k),1)M[#M+1]=string[u[I(K(18097),27614261208181)]](u[I(K(17212),34819288727211)],k,math[u[I(K(16335),34471385759079)]](l))end return table[u[I(K(14400),2553435982154)]](M,u[I(K(15626),16718670413010)])end local function V()local M={}if(z[u[I(K(17926),3941826530903)]]())[u[I(K(15390),14769769526715)]]then M[#M+1]=u[I(K(17438),32372156429764)]end if(W[u[I(K(15308),21413212933606)]]())[u[I(K(16245),22741472105147)]]then M[#M+1]=u[I(K(19148),24943783795390)]end if(U[u[I(K(18524),1268127794333)]]())[u[I(K(17210),8504294776560)]]then M[#M+1]=u[I(K(17064),28893126748444)]end if(P[u[I(K(18218),19463238272718)]]())[u[I(K(15733),4335901806534)]]then M[#M+1]=u[I(K(18806),2926035765925)]end if(E[u[I(K(16980),27735597737190)]]())[u[I(K(15829),22250757116146)]]then M[#M+1]=u[I(K(15552),20357692508687)]end if(x[u[I(K(18666),25811393666534)]]())[u[I(K(15978),12935762521871)]]then M[#M+1]=u[I(K(16638),6139843122774)]end local p=e:GetAttribute(u[I(K(17971),10310383641986)])if p and p~=u[I(K(16265),18462480352042)]then M[#M+1]=u[I(K(18555),33561898678808)]..tostring(p)end if#M==0 then return u[I(K(17513),33163528304805)]end return table[u[I(K(14569),26807856488838)]](M,u[I(K(17499),11547371973122)])end function c.buildPayload()local M=c[u[I(K(15289),13545666490695)]]()local p=c[u[I(K(15420),955659387770)]]()local k={{[u[I(K(16109),7531454995302)]]=u[I(K(18960),26190436097863)];[u[I(K(18646),3066700237608)]]=u[I(K(17044),4854534934953)]..e[u[I(K(17259),21350934007212)]];[u[I(K(16732),9136748011837)]]=true},{[u[I(K(16718),30013073648943)]]=u[I(K(14667),25588048551190)];[u[I(K(14947),25043644832539)]]=u[I(K(17489),25585901002004)]..(d(M)..u[I(K(18312),31745072067452)]),[u[I(K(17553),29129357158904)]]=true}}if p then k[#k+1]={[u[I(K(14513),30056024632663)]]=u[I(K(18541),14003094467313)],[u[I(K(15550),10568089544306)]]=u[I(K(16774),10090259850421)]..(math[u[I(K(18949),30381378334342)]](p)..u[I(K(16541),6170982585971)]);[u[I(K(16563),23365335143680)]]=true}end k[#k+1]={[u[I(K(15380),27228776129294)]]=u[I(K(17425),23556467021234)];[u[I(K(16246),33410496461195)]]=y(),[u[I(K(18017),27528359240741)]]=false}k[#k+1]={[u[I(K(16885),1536571442583)]]=u[I(K(18856),5066068529774)],[u[I(K(14510),7024633387406)]]=s(),[u[I(K(15999),15310951921587)]]=false}k[#k+1]={[u[I(K(18682),25217596316605)]]=u[I(K(15928),6686394390611)];[u[I(K(16386),15974544620061)]]=V();[u[I(K(18185),7924456496340)]]=false}return{[u[I(K(18190),16159233850057)]]=u[I(K(16235),1084512338930)];[u[I(K(19030),19049835054413)]]={{[u[I(K(17458),24440183511273)]]=u[I(K(15940),21021285207161)],[u[I(K(15098),1731998418509)]]=15844367;[u[I(K(16316),34144958282807)]]=k;[u[I(K(18065),21294023953783)]]={[u[I(K(18424),11315436661034)]]=u[I(K(14966),12758589714026)]},[u[I(K(18189),425214738828)]]=os[u[I(K(18505),7614135638963)]](u[I(K(15860),8258400394763)])}}}end function c.send()if M[u[I(K(16444),18227323716175)]]==u[I(K(16265),16091586050698)]or not string[u[I(K(15330),25825352736243)]](M[u[I(K(17775),5497725916160)]],u[I(K(14368),13597207671159)],1,true)then p[u[I(K(14879),10012948079725)]]=u[I(K(16747),3003347536621)]return false,p[u[I(K(16122),32147737539827)]]end local k,C=pcall(function()return(game:GetService(u[I(K(14798),1225176810613)])):JSONEncode(c[u[I(K(15175),33248356497652)]]())end)if not k then p[u[I(K(16266),34570173021635)]]=u[I(K(14756),100934811742)]return false,p[u[I(K(15097),25741598317989)]]end local l=pcall(function()local p=(syn and syn[u[I(K(15142),3843039268347)]])or(http and http[u[I(K(15429),34678624255528)]])or http_request or request if p then p({[u[I(K(15143),25564425510144)]]=M[u[I(K(16963),24611987446153)]],[u[I(K(18158),27266358240049)]]=u[I(K(19075),11312215337255)],[u[I(K(18172),21001957264487)]]={[u[I(K(17495),28977954941291)]]=u[I(K(17091),3163339950978)]};[u[I(K(15712),22409675755910)]]=C})else error(u[I(K(15566),31764400010126)])end end)p[u[I(K(15683),1765285430892)]]=os[u[I(K(15366),9725176488801)]]()if l then p[u[I(K(17436),20482250361475)]]=nil if c[u[I(K(15398),8534360465164)]]then pcall(c[u[I(K(15177),15346386483156)]],u[I(K(18284),3785055440325)])end return true end p[u[I(K(14419),17805330301126)]]=u[I(K(15698),2261369292858)]if c[u[I(K(16162),22994882909095)]]then pcall(c[u[I(K(14671),671109120625)]],p[u[I(K(15230),8679320035219)]])end return false,p[u[I(K(18300),32324910347672)]]end local function v()if p[u[I(K(14834),12499810037113)]]then return end local k=((p[u[I(K(14536),22395716686201)]]or 0))+1 p[u[I(K(17070),23713238111812)]]=k p[u[I(K(14875),16060446587501)]]=task[u[I(K(18282),10860156233602)]](function()while M[u[I(K(18137),2147549186)]]and p[u[I(K(15463),4938289353207)]]==k do local l=math[u[I(K(19133),24651717106094)]](C(M[u[I(K(14409),24727955102197)]],60),1,720)*60 local d=os[u[I(K(15442),9424519602761)]]()while M[u[I(K(18161),17459574882180)]]and(p[u[I(K(18368),22026338226209)]]==k and os[u[I(K(18350),18844744107150)]]()-d<l)do task[u[I(K(18056),6295540438759)]](1)end if not M[u[I(K(15437),29054192937394)]]or p[u[I(K(18788),20275011865026)]]~=k then break end pcall(c[u[I(K(17463),17156770446954)]])end if p[u[I(K(17148),2013327361875)]]==k then p[u[I(K(17078),19699468683178)]]=nil end end)end function c.setEnabled(k)M[u[I(K(19109),19351565715046)]]=k and true or false if M[u[I(K(17889),6627336787996)]]then v()if c[u[I(K(15644),22446184092072)]]then pcall(c[u[I(K(19152),4306909892523)]],string[u[I(K(19083),31231807811998)]](u[I(K(18946),9892685325309)],M[u[I(K(16382),17498230767528)]],c[u[I(K(19082),26938856989184)]](M[u[I(K(15115),13707806454238)]])))end else p[u[I(K(15593),6806657145027)]]=((p[u[I(K(17823),12920729677569)]]or 0))+1 p[u[I(K(17040),26439551803439)]]=nil if c[u[I(K(14650),13983766524639)]]then pcall(c[u[I(K(17122),642117206614)]],u[I(K(16855),4071753256656)])end end end function c.restart()if not M[u[I(K(18761),18816825967732)]]then return end p[u[I(K(18259),30582174183233)]]=((p[u[I(K(16008),14533539116255)]]or 0))+1 p[u[I(K(16062),23747598898788)]]=nil v()end function c.hourText(M)local p=math[u[I(K(14389),3690563276141)]](tonumber(M)or 0,0,720)local k=p/60 local C if k==math[u[I(K(17193),34486418603381)]](k)then C=tostring(math[u[I(K(18060),32472017466913)]](k))else C=string[u[I(K(18630),24537896999236)]](u[I(K(18487),22278675255564)],k)C=string[u[I(K(16666),7820300360819)]](C,u[I(K(14973),33027158931494)],u[I(K(16265),19670476769167)])C=string[u[I(K(18893),4658034184434)]](C,u[I(K(14988),5943342372255)],u[I(K(16265),3856998338056)])C=string[u[I(K(16532),23828131993263)]](C,u[I(K(18392),24060067305351)],u[I(K(17632),14098660406090)])end return C..u[I(K(15634),33274127087884)]end function c.cfg()return M end function c.lastError()return p[u[I(K(16678),229787762902)]]end end local D={}do local M={[u[I(K(16367),31265094824381)]]=false}local p,k,C,l=nil,nil,nil,nil local d={}local function s()local M,p=pcall(function()return gethui()end)return(M and p)or game:GetService(u[I(K(19073),3270717410278)])end local function V(M)if c and c[u[I(K(15742),10374810117566)]]then return c[u[I(K(16255),22657717686893)]](M)end return tostring(math[u[I(K(16459),1146791265324)]](tonumber(M)or 0))end local function v()if c and type(c[u[I(K(18798),5562152391740)]])==u[I(K(17224),21460459015698)]then local M,p=pcall(c[u[I(K(16505),5682415146156)]])if M and p then return p end end return tonumber(e:GetAttribute(u[I(K(15865),3841965493754)]))or 0 end local function q()if c and type(c[u[I(K(18057),34748419604073)]])==u[I(K(15791),9536192160433)]then local M,p=pcall(c[u[I(K(17222),15842470345122)]])if M then return p end end return nil end local function h(M,p,k,C)local d=Instance[u[I(K(17736),24068657502095)]](u[I(K(14644),5721071031504)])d[u[I(K(14948),11807225424628)]]=UDim2[u[I(K(16129),12586785779146)]](1,0,0,0)d[u[I(K(15780),14890032281131)]]=Enum[u[I(K(18757),30338427350622)]][u[I(K(19018),22650201264742)]]d[u[I(K(18490),28136115660379)]]=1 d[u[I(K(17816),33125946194050)]]=C and Enum[u[I(K(18686),30075352575337)]][u[I(K(18093),3383463742543)]]or Enum[u[I(K(17815),32913338824636)]][u[I(K(16597),24821373491788)]]d[u[I(K(15597),21655885991624)]]=p d[u[I(K(16759),31618366665478)]]=k or Color3[u[I(K(15639),23652032960011)]](225,255,230)d[u[I(K(15172),19894895659104)]]=Enum[u[I(K(18693),28074910508578)]][u[I(K(16420),25875820142114)]]d[u[I(K(18187),35179003215867)]]=Enum[u[I(K(17470),24779496282661)]][u[I(K(19020),3848408141312)]]d[u[I(K(15109),28327247537933)]]=true d[u[I(K(18336),3018380380923)]]=M d[u[I(K(19017),11857692830499)]]=u[I(K(16265),7496020433733)]d[u[I(K(14902),8666434740103)]]=l return d end local function L()p=Instance[u[I(K(17765),7880431738027)]](u[I(K(15822),30531706777362)])p[u[I(K(16181),17419845222239)]]=u[I(K(17645),32754420184872)]p[u[I(K(18544),20043076552938)]]=true p[u[I(K(17330),8968165400736)]]=false p[u[I(K(18019),18909170582730)]]=Enum[u[I(K(15778),34939551481627)]][u[I(K(17915),34135294311470)]]p[u[I(K(18217),26266674093966)]]=-1 p[u[I(K(19002),20228839557527)]]=s()k=Instance[u[I(K(17916),9679004181302)]](u[I(K(17900),5113314611866)])k[u[I(K(17826),19060572800343)]]=u[I(K(18578),2560952404305)]k[u[I(K(16924),20896727354373)]]=UDim2[u[I(K(16522),12765032361584)]](1,0,1,0)k[u[I(K(17568),18771727434826)]]=UDim2[u[I(K(18452),1449595700550)]](0,0,0,0)k[u[I(K(14743),32008146842737)]]=Color3[u[I(K(15373),20987998194778)]](0,0,0)k[u[I(K(18032),28986545138035)]]=0 k[u[I(K(18163),18302487937685)]]=0 k[u[I(K(17925),23143063802929)]]=1 k[u[I(K(16751),33368619252068)]]=p local M=Instance[u[I(K(17653),27881631081838)]](u[I(K(19012),22349544378702)])M[u[I(K(15291),26757389082967)]]=u[I(K(16380),14414350136432)]M[u[I(K(17922),32708247877373)]]=Vector2[u[I(K(16461),29545981700988)]](.5,.5)M[u[I(K(14488),20471512615545)]]=UDim2[u[I(K(16936),27837606323525)]](.5,0,.5,0)M[u[I(K(17423),28044844819974)]]=UDim2[u[I(K(14713),19519074551554)]](.9,0,.9,0)M[u[I(K(16677),14916876645956)]]=1 M[u[I(K(16209),17056909409805)]]=2 M[u[I(K(16641),17991093305715)]]=k local e=Instance[u[I(K(17625),23280506950833)]](u[I(K(14363),2821879630404)])e[u[I(K(17792),13497346634010)]]=Enum[u[I(K(14565),12929319874313)]][u[I(K(17333),28890979199258)]]e[u[I(K(16481),22193847062717)]]=Enum[u[I(K(15514),1097397634046)]][u[I(K(14529),28772863994028)]]e[u[I(K(17272),19930330220673)]]=Enum[u[I(K(17218),10124620637397)]][u[I(K(18040),6189236754052)]]e[u[I(K(18009),16653170162837)]]=Enum[u[I(K(17754),743052018356)]][u[I(K(14367),20423192758860)]]e[u[I(K(17695),7930899143898)]]=UDim[u[I(K(17696),999684146083)]](0,10)e[u[I(K(14608),27653990868122)]]=M C=Instance[u[I(K(18762),13106492682158)]](u[I(K(17979),16144201005755)])C[u[I(K(14702),31382136255018)]]=UDim2[u[I(K(17678),11487240595914)]](1,0,0,34)C[u[I(K(17768),31356365664786)]]=1 C[u[I(K(16997),31047118582002)]]=Enum[u[I(K(14533),20492988107405)]][u[I(K(17342),8501073452781)]]C[u[I(K(16176),30955847741597)]]=true C[u[I(K(18580),29782212111448)]]=Color3[u[I(K(18036),5906834036093)]](225,255,230)C[u[I(K(16742),31606555144955)]]=y C[u[I(K(14944),18072700174783)]]=1 C[u[I(K(18206),13717470425575)]]=2 C[u[I(K(18457),23508147164549)]]=M local V=Instance[u[I(K(15085),13774380479004)]](u[I(K(14640),7410118466293)])V[u[I(K(16325),13699216257494)]]=u[I(K(18459),22785496863460)]V[u[I(K(14791),29087479949777)]]=UDim2[u[I(K(15744),15783412742507)]](.7,0,0,2)V[u[I(K(17391),18133905326584)]]=Color3[u[I(K(14890),8026465082675)]](57,255,20)V[u[I(K(16654),25301350734859)]]=0 V[u[I(K(17492),26482502787159)]]=2 V[u[I(K(19009),15852134316459)]]=2 V[u[I(K(17848),17856871481590)]]=M l=Instance[u[I(K(16568),26238755954548)]](u[I(K(15819),25373293632590)])l[u[I(K(16769),15630936750301)]]=u[I(K(16607),20419971435081)]l[u[I(K(18510),11655823207015)]]=UDim2[u[I(K(18839),5386053358488)]](1,0,0,0)l[u[I(K(17056),33624177605202)]]=Enum[u[I(K(17987),10499367970354)]][u[I(K(17006),21567836474998)]]l[u[I(K(15182),944921641840)]]=1 l[u[I(K(17335),15843544119715)]]=3 l[u[I(K(18546),16585522363478)]]=2 l[u[I(K(14831),6128031602251)]]=M local v=Instance[u[I(K(14539),12221702417526)]](u[I(K(15372),26191509872456)])v[u[I(K(16770),695805936264)]]=Enum[u[I(K(14928),22699594896020)]][u[I(K(14496),12705974758969)]]v[u[I(K(18110),3395275263066)]]=Enum[u[I(K(18483),26789602320757)]][u[I(K(16506),3193405639582)]]v[u[I(K(18599),28840511793387)]]=Enum[u[I(K(16956),32193909847326)]][u[I(K(15613),34605607583204)]]v[u[I(K(15520),1000757920676)]]=UDim[u[I(K(18115),33554382256657)]](0,14)v[u[I(K(18008),32136999793897)]]=l d[u[I(K(16017),19781075552246)]]=h(1,20,Color3[u[I(K(15417),11616093547074)]](57,255,20),true)d[u[I(K(17997),17165360643698)]]=h(2,26,Color3[u[I(K(18297),11093165320283)]](255,215,0),true)d[u[I(K(15760),13231050534946)]]=h(3,18,nil,false)d[u[I(K(14506),25687909588339)]]=h(4,17,nil,false)d[u[I(K(15094),2199090366464)]]=h(5,17,nil,false)d[u[I(K(18623),13066763022217)]]=h(6,18,Color3[u[I(K(14655),19600681420622)]](160,255,180),true)d[u[I(K(15661),2491157055760)]]=h(7,17,Color3[u[I(K(19188),17636747690025)]](255,215,0),true)end local function S()if not M[u[I(K(14883),29588932684708)]]or not l then return end local p,k,C={},{},{}d[u[I(K(18108),23276211852461)]][u[I(K(19206),3731366710675)]]=u[I(K(18496),9776717669265)]..e[u[I(K(14986),2597460740467)]]d[u[I(K(15292),27056972194414)]][u[I(K(17896),31077184270606)]]=V(v())..u[I(K(16900),3343734082602)]local y=q()d[u[I(K(15412),29362366245585)]][u[I(K(14521),30817330819100)]]=y and(u[I(K(18669),11246715087082)]..math[u[I(K(15178),26149632663329)]](y))or u[I(K(16265),11686962670212)]for M,k in ipairs({u[I(K(16383),3976187317879)],u[I(K(17223),8716902145974)],u[I(K(14736),19344049292895)];u[I(K(16012),21478713183779)],u[I(K(15560),27160054555342)];u[I(K(18326),921298600794)]})do local C=tonumber(e:GetAttribute(u[I(K(17611),8448458497724)]..k))or 1 p[#p+1]=k..(u[I(K(14894),20745325136760)]..math[u[I(K(19163),10666876806862)]](C))end d[u[I(K(17952),5941194823069)]][u[I(K(18835),6166687487599)]]=u[I(K(17308),34404811734313)]..table[u[I(K(16662),24902980360856)]](p,u[I(K(16792),28014779131370)])for M,p in ipairs({u[I(K(18173),4339123130313)],u[I(K(15022),20503725853335)];u[I(K(17153),24279117322323)];u[I(K(15472),7735472167972)],u[I(K(16982),1931720492807)],u[I(K(18684),8201490341334)]})do local C=tonumber(e:GetAttribute(u[I(K(18141),9644643394326)]..p))or 0 k[#k+1]=p..(u[I(K(17015),20891358481408)]..(math[u[I(K(16046),26791749869943)]](C+.5)..u[I(K(14362),514338030047)]))end d[u[I(K(16765),2725239917034)]][u[I(K(18222),22801603482355)]]=u[I(K(18101),16918392487308)]..table[u[I(K(16050),13485535113487)]](k,u[I(K(18739),30598280802128)])if(z[u[I(K(19168),4984461660706)]]())[u[I(K(15315),24499241113888)]]then C[#C+1]=u[I(K(18590),25628851985724)]end if(W[u[I(K(18098),21805140660051)]]())[u[I(K(16099),8996083540154)]]then C[#C+1]=u[I(K(17036),3488693652657)]end if(U[u[I(K(16950),27137505288889)]]())[u[I(K(19193),9771348796300)]]then C[#C+1]=u[I(K(17164),10516548363842)]end if(P[u[I(K(17108),27693720528063)]]())[u[I(K(14359),22771537793751)]]then C[#C+1]=u[I(K(17652),22975554966421)]end if(T[u[I(K(15287),24526085478713)]]())[u[I(K(17688),14807351637470)]]then C[#C+1]=u[I(K(18274),2107819526059)]end if(E[u[I(K(16520),2681215158721)]]())[u[I(K(15008),22260421087483)]]then C[#C+1]=u[I(K(18952),15130557789963)]end if(x[u[I(K(18982),10190120887570)]]())[u[I(K(16757),17603460677642)]]then C[#C+1]=u[I(K(18950),12890663988965)]end d[u[I(K(17263),6111924983356)]][u[I(K(17194),11806151650035)]]=u[I(K(15279),6952690489675)]..((#C>0 and table[u[I(K(16277),16281644153659)]](C,u[I(K(15719),3921424813636)])or u[I(K(19023),12287202667699)]))if d[u[I(K(15504),635674559056)]]then local M=D[u[I(K(16055),6985977502058)]]()if M and(M[u[I(K(17955),20957932506174)]]and M[u[I(K(15077),20765726854027)]]>0)then d[u[I(K(15079),30966585487527)]][u[I(K(14351),25960648334961)]]=u[I(K(16906),24314551883892)]..(V(M[u[I(K(14646),23022801048513)]])..(u[I(K(15214),1956417308446)]..tostring(M[u[I(K(19098),32915486373822)]]or u[I(K(16400),25057603902248)])))else d[u[I(K(14755),22185256865973)]][u[I(K(15150),4840575865244)]]=u[I(K(16265),10840828290928)]end end end local Q={}local X=nil local function r(M)if not M:IsA(u[I(K(14357),27708753372365)])then return false end if M[u[I(K(17412),23872156751576)]]==u[I(K(18872),21512000196162)]or M[u[I(K(16065),25176792882071)]]==u[I(K(16033),1180078277707)]or M[u[I(K(16812),23576868738501)]]==u[I(K(15240),1519391049095)]then return false end return true end local function n()Q={}local function p(M)if not M then return end for M,p in ipairs(M:GetChildren())do if r(p)then Q[#Q+1]={[u[I(K(16845),14532465341662)]]=p;[u[I(K(14616),11392748431730)]]=p[u[I(K(17929),10557351798376)]]}pcall(function()p[u[I(K(18966),1476440065375)]]=false end)end end end pcall(function()p(e:FindFirstChild(u[I(K(18272),382263755108)]))end)pcall(function()p(s())end)if X then pcall(function()X:Disconnect()end)X=nil end local k=e:FindFirstChild(u[I(K(15300),14304825127946)])if k then X=k[u[I(K(15076),6521033103289)]]:Connect(function(p)if M[u[I(K(15697),12701679660597)]]and r(p)then pcall(function()p[u[I(K(16698),20022674835671)]]=false end)end end)end end local function O()if X then pcall(function()X:Disconnect()end)X=nil end for M,p in ipairs(Q)do pcall(function()if p[u[I(K(14600),15016737683105)]]and p[u[I(K(17131),29794023631971)]][u[I(K(14744),10517622138435)]]then p[u[I(K(18957),14173824627600)]][u[I(K(18100),26732692267328)]]=p[u[I(K(16433),27423129330627)]]~=false end end)end Q={}end local Z={[u[I(K(17604),31012757795026)]]=0;[u[I(K(16271),32834953279347)]]=u[I(K(16882),2088491583385)];[u[I(K(18411),9543708582584)]]=0}function D.lastGain()return Z end function D.reportGain(M,p)local k=tonumber(M)or 0 if k<=0 then return end Z={[u[I(K(16546),11944668572532)]]=k;[u[I(K(19001),11227387144408)]]=tostring(p or u[I(K(15581),5623357543541)]);[u[I(K(17018),2803625462323)]]=os[u[I(K(18538),5329143305059)]]()}end function D.setOn(C)M[u[I(K(15579),16498546621445)]]=C and true or false if M[u[I(K(16401),11884537195324)]]then if not p or not k or not k[u[I(K(14467),17924519280949)]]then pcall(L)end if k then k[u[I(K(17480),18103839637980)]]=true end pcall(n)pcall(S)D[u[I(K(16741),24028927842154)]]=task[u[I(K(17339),18643948258259)]](function()while M[u[I(K(15489),24617356319118)]]do pcall(S)task[u[I(K(16636),9045477171432)]](1.5)end end)else if k then k[u[I(K(15536),10151465002222)]]=false end pcall(O)end end function D.isOn()return M[u[I(K(15596),30664854826894)]]end function D.destroy()M[u[I(K(16660),33611292310086)]]=false pcall(O)if p then pcall(function()p:Destroy()end)end p,k,C,l,d=nil,nil,nil,nil,{}end end local b={}do local M={[u[I(K(14548),21165171002623)]]=false;[u[I(K(16565),845060604691)]]=50,[u[I(K(18296),16404054457261)]]=25;[u[I(K(16917),4414287351823)]]=80;[u[I(K(17573),26491092983903)]]=160,[u[I(K(14771),1713744250428)]]=55;[u[I(K(17569),5131568779947)]]=80,[u[I(K(16544),29681277299706)]]=.18,[u[I(K(15152),15984208591398)]]=.5}local p,k,C local l={}local d=nil local e={}local y=60 local s=40 local V=45 local v={[u[I(K(18973),35053371588485)]]=-1,[u[I(K(17281),10223407899953)]]=-1,[u[I(K(15251),691510837892)]]=-1}local q,h,L=1,1,1 local S,Q=0,0 local z=Color3[u[I(K(19088),13321247600758)]](57,255,20)local r=Color3[u[I(K(14387),570174308883)]](255,214,64)local n=Color3[u[I(K(16248),14107250602834)]](255,70,70)local O=Color3[u[I(K(14748),18694415664130)]](120,190,140)local Z=Color3[u[I(K(18773),8959575203992)]](4,14,8)local function W()local M,p=pcall(function()return gethui()end)return(M and p)or game:GetService(u[I(K(18900),11844807535383)])end local function t(M,K,I,u,p)local k=.12 if p then if M==1 then if K<I*((1-k))then M=(K>=u*((1-k)))and 2 or 3 end elseif M==2 then if K>=I*((1+k))then M=1 elseif K<u*((1-k))then M=3 end else if K>=u*((1+k))then M=(K>=I*((1+k)))and 1 or 2 end end else if M==1 then if K>I*((1+k))then M=(K<=u*((1+k)))and 2 or 3 end elseif M==2 then if K<=I*((1-k))then M=1 elseif K>u*((1+k))then M=3 end else if K<=u*((1-k))then M=(K<=I*((1-k)))and 1 or 2 end end end return M end local function g(M)if M==1 then return z end if M==2 then return r end return n end local function J()local M=nil pcall(function()local p=(game:GetService(u[I(K(15985),1726629545544)]))[u[I(K(17245),13837733179991)]]local k=p and p[u[I(K(16495),12154054618167)]][u[I(K(18781),26287075811233)]]if k then M=k:GetValue()end end)return M end local function U()local M=nil pcall(function()local p=(game:GetService(u[I(K(18517),22188478189752)])):FindFirstChild(u[I(K(18448),22027412000802)])if not p then return end local k=p:FindFirstChild(u[I(K(16478),16427677498307)])if not k then return end local C=k:GetValue()if not C or C<=0 then return end local l=p:FindFirstChild(u[I(K(15348),23483450348910)])or p:FindFirstChild(u[I(K(14940),27547687183415)])if not l then return end local d=l:GetValue()if not d then return end M=math[u[I(K(18932),4456164560950)]]((d/C)*100,0,100)end)return M end local function P(M)local p=Instance[u[I(K(17663),25770590232)]](u[I(K(14967),8246588874240)])p[u[I(K(18879),26401969692684)]]=UDim2[u[I(K(18359),24545413421387)]](0,46,1,0)p[u[I(K(15958),15216459757403)]]=1 p[u[I(K(18168),28575289468916)]]=Enum[u[I(K(18249),16827121646903)]][u[I(K(17291),31323078652403)]]p[u[I(K(18126),28810446104783)]]=12 p[u[I(K(17940),3818342452708)]]=O p[u[I(K(19170),32154180187385)]]=Enum[u[I(K(18877),5907907810686)]][u[I(K(18826),13044213755764)]]p[u[I(K(19205),20588554046182)]]=Enum[u[I(K(15820),333943898423)]][u[I(K(17898),31709637505883)]]p[u[I(K(14354),4703132717340)]]=M p[u[I(K(17344),272738746622)]]=u[I(K(16265),10123546862804)]p[u[I(K(15823),13762568958481)]]=k return p end local function j()p=Instance[u[I(K(18295),28190878164622)]](u[I(K(18227),9118493843756)])p[u[I(K(16450),27213743284992)]]=u[I(K(17583),7326364048039)]p[u[I(K(19043),19165802710457)]]=true p[u[I(K(17557),13782970675748)]]=false p[u[I(K(14464),15651338467568)]]=Enum[u[I(K(16381),18024380318098)]][u[I(K(19099),3588554689806)]]p[u[I(K(19046),1409866040609)]]=20 p[u[I(K(15776),12441826209091)]]=W()k=Instance[u[I(K(18199),27487555806207)]](u[I(K(14436),22497725272536)])k[u[I(K(17836),14250062623703)]]=u[I(K(14606),32271221618022)]k[u[I(K(16144),2054130796409)]]=Vector2[u[I(K(14607),29363440020178)]](.5,0)k[u[I(K(15886),11925340629858)]]=UDim2[u[I(K(16635),12085333044215)]](.5,0,0,10)k[u[I(K(16664),852577026842)]]=UDim2[u[I(K(14623),23080784876535)]](0,154,0,26)k[u[I(K(18261),34017179106240)]]=Z k[u[I(K(17847),8169277103544)]]=.2 k[u[I(K(18408),31484144841353)]]=0 k[u[I(K(17667),30744314146776)]]=true k[u[I(K(17679),17821436920021)]]=p local M=Instance[u[I(K(17090),34783854165642)]](u[I(K(16299),22292634325273)])M[u[I(K(18031),8062973418837)]]=UDim[u[I(K(16320),33008904763413)]](1,0)M[u[I(K(17269),19764968933351)]]=k local d=Instance[u[I(K(17676),7953448410351)]](u[I(K(14479),27026906505810)])d[u[I(K(18474),21683804131042)]]=z d[u[I(K(17411),32013515715702)]]=1 d[u[I(K(17217),8144580287905)]]=.35 d[u[I(K(15418),374747332957)]]=k local e=Instance[u[I(K(16838),31236102910370)]](u[I(K(16275),27166497202900)])e[u[I(K(14982),20867735440362)]]=UDim[u[I(K(15665),5103650640529)]](0,8)e[u[I(K(15436),22287265452308)]]=UDim[u[I(K(17235),23525327558037)]](0,8)e[u[I(K(17981),26838995952035)]]=k local y=Instance[u[I(K(14850),22510610567652)]](u[I(K(16752),14437973177478)])y[u[I(K(15255),10426351298030)]]=Enum[u[I(K(17118),7281265515133)]][u[I(K(18366),31668834071349)]]y[u[I(K(19176),20261052795317)]]=Enum[u[I(K(17069),8017874885931)]][u[I(K(16370),31644137255710)]]y[u[I(K(15187),17786002358452)]]=Enum[u[I(K(14525),28677298055251)]][u[I(K(14619),1173635630149)]]y[u[I(K(16589),29739261127728)]]=Enum[u[I(K(19112),27652917093529)]][u[I(K(16719),154623541392)]]y[u[I(K(16740),7698963831810)]]=UDim[u[I(K(15338),17273811877591)]](0,0)y[u[I(K(16971),30040991788361)]]=k l[u[I(K(18820),33487808231891)]]=P(1)l[u[I(K(16750),14982376896129)]]=P(2)l[u[I(K(15765),7635611130823)]]=P(3)C=k end local T,E,x=false,nil,nil local function c()local M=game:GetService(u[I(K(14374),5350618796919)])C[u[I(K(16373),2631821527443)]]:Connect(function(M)if M[u[I(K(14465),23270842979496)]]==Enum[u[I(K(14538),25385105153113)]][u[I(K(17113),32684624836327)]]or M[u[I(K(17404),3589628464399)]]==Enum[u[I(K(19074),28878093904142)]][u[I(K(14560),20304003779037)]]then T=true E=M[u[I(K(16902),11887758519103)]]x=k[u[I(K(15394),18168266113560)]]end end)M[u[I(K(16938),30566067564338)]]:Connect(function(M)if not T then return end if M[u[I(K(15873),14673129813345)]]==Enum[u[I(K(15154),22826300297994)]][u[I(K(14914),28514084317115)]]or M[u[I(K(18068),29061709359545)]]==Enum[u[I(K(18612),14946942334560)]][u[I(K(18643),27960016627127)]]then local p=M[u[I(K(18534),13263263772736)]]-E k[u[I(K(18753),16952753274284)]]=UDim2[u[I(K(15121),11619314870853)]](x[u[I(K(14516),22560004198930)]][u[I(K(17638),21254294293842)]],x[u[I(K(16986),4753600123211)]][u[I(K(15986),16255873563427)]]+p[u[I(K(17730),24048255784828)]],x[u[I(K(16232),892306686783)]][u[I(K(18003),22609397830208)]],x[u[I(K(19018),13284739264596)]][u[I(K(16919),12916434579197)]]+p[u[I(K(17082),22235724271844)]])end end)M[u[I(K(15280),31850301977566)]]:Connect(function(M)if M[u[I(K(14452),5169150890702)]]==Enum[u[I(K(15976),3287897803766)]][u[I(K(18627),1788908471938)]]or M[u[I(K(14515),29964753792258)]]==Enum[u[I(K(16211),25985345150600)]][u[I(K(19069),131000500346)]]then T=false end end)end local function D(M,p,k)if e[p]~=k then e[p]=k M[u[I(K(14929),4554951823506)]]=k end end local function A(M,p,k)if M<0 then return p end if math[u[I(K(17240),21546360983138)]](p-M)>=k then return p end return M end local function B()if d then return end d=(game:GetService(u[I(K(18948),6754042189970)]))[u[I(K(15501),1463554770259)]]:Connect(function(p)S=S+p Q=Q+1 if S<M[u[I(K(17494),7300593457807)]]then return end local k=Q/math[u[I(K(15577),33225807231199)]](S,.0001)S,Q=0,0 local C=J()local d=U()local e=M[u[I(K(16671),28504420345778)]]y=y+((k-y))*e if C then s=s+((C-s))*e end if d then V=V+((d-V))*e end local X=A(v[u[I(K(15181),21960837976036)]],math[u[I(K(15506),28583879665660)]](s+.5),4)v[u[I(K(17661),9241977921951)]]=X D(l[u[I(K(16069),22854218437412)]],u[I(K(14974),15044655822523)],X..u[I(K(15213),11325100632371)])if C then q=t(q,s,M[u[I(K(16133),11270338128128)]],M[u[I(K(18751),23965575141167)]],false)l[u[I(K(17704),29221701773902)]][u[I(K(14407),10065563034782)]]=g(q)else l[u[I(K(16172),32046802728085)]][u[I(K(15179),31442267632226)]]=O D(l[u[I(K(17746),31468038222458)]],u[I(K(16184),29955089820921)],u[I(K(17648),30334132252250)])end if d then local p=A(v[u[I(K(18498),14312341550097)]],math[u[I(K(17805),30796929101833)]](V+.5),3)v[u[I(K(15617),5692079117493)]]=p D(l[u[I(K(14703),25610597817643)]],u[I(K(17964),26334321893325)],u[I(K(15220),1755621459555)]..p)h=t(h,V,M[u[I(K(18551),34327499963617)]],M[u[I(K(16197),173951484066)]],false)l[u[I(K(15450),8268064366100)]][u[I(K(14461),27590638167135)]]=g(h)else D(l[u[I(K(16073),4598976581819)]],u[I(K(19177),3745325780384)],u[I(K(14911),22523495862768)])l[u[I(K(16321),22325921337656)]][u[I(K(15917),15161697253160)]]=O end local z=A(v[u[I(K(17993),17776338387115)]],math[u[I(K(17995),23104407917581)]](y+.5),2)v[u[I(K(14941),5187405058783)]]=z D(l[u[I(K(18569),4997346955822)]],u[I(K(18769),10962164819937)],z..u[I(K(16872),6346007844630)])L=t(L,y,M[u[I(K(16406),15118746269440)]],M[u[I(K(18690),22906833392469)]],true)l[u[I(K(16101),34096638426122)]][u[I(K(14923),31609776468734)]]=g(L)end)end local function o()if d then pcall(function()d:Disconnect()end)d=nil end end function b.setOn(k)k=k and true or false if k==M[u[I(K(15703),16593038785629)]]then return end M[u[I(K(18116),4740714828095)]]=k X[u[I(K(14936),3450037767309)]]=k if k then if not p or not p[u[I(K(14938),3359840701497)]]then pcall(j)pcall(c)end if p then p[u[I(K(15835),18880178668719)]]=true end pcall(B)else pcall(o)if p then p[u[I(K(19058),4791182233966)]]=false end end end function b.cfg()return M end function b.isOn()return M[u[I(K(17963),17866535452927)]]end function b.destroy()pcall(o)if p then pcall(function()p:Destroy()end)end p,k,C,l=nil,nil,nil,{}end end local A=u[I(K(16430),19877715265616)]local function B(M)local function p(p,k)M=string[u[I(K(14979),11549519522308)]](M,p,k,1)end local function k(p,k)local C,l={},1 while true do local d,e=string[u[I(K(14518),13436141482209)]](M,p,l,true)if not d then break end C[#C+1]=string[u[I(K(15324),8677172486033)]](M,l,d-1)C[#C+1]=k l=e+1 end C[#C+1]=string[u[I(K(19107),23480229025131)]](M,l)M=table[u[I(K(18299),5135863878319)]](C)end p(u[I(K(18086),34463869336928)],u[I(K(18958),18493619815239)])p(u[I(K(15239),24004231026515)],u[I(K(15518),18376578384602)])p(u[I(K(14517),17164286869105)],u[I(K(19041),13629420908949)])p(u[I(K(17491),10862303782788)],u[I(K(14394),16893695671669)])p(u[I(K(17455),15983134816805)],u[I(K(18252),3862367211021)])p(u[I(K(17260),14389653320793)],u[I(K(15433),13705658905052)])p(u[I(K(17655),10116030440653)],u[I(K(18179),5355987669884)])p(u[I(K(18537),5249683985177)],u[I(K(15654),2949658806971)])p(u[I(K(15539),31913654678553)],u[I(K(18181),29722080734240)])p(u[I(K(17846),220123791565)],u[I(K(18462),33346069985615)])p(u[I(K(16196),21568910249591)],u[I(K(18475),18458185253670)])p(u[I(K(16888),15419403155480)],u[I(K(18677),4930772931056)])p(u[I(K(17097),30213869497834)],u[I(K(16227),30007704775978)])p(u[I(K(14427),3296488000510)],u[I(K(18989),8582680321849)])p(u[I(K(15556),1665424393743)],u[I(K(18764),26637126328551)])p(u[I(K(15686),4265032683396)],u[I(K(14749),17234082217650)])p(u[I(K(15231),23852828808902)],u[I(K(15327),24635610487199)])local C={[1]={{u[I(K(17808),34092343327750)],u[I(K(15997),13040992431985)]};{u[I(K(14859),14020274860801)];u[I(K(16026),19187278202317)]};{u[I(K(16140),25205784796082)],u[I(K(17540),24229723691045)]},{u[I(K(15788),18834006361220)],u[I(K(17713),1634284930546)]},{u[I(K(18079),29404243454712)],u[I(K(16270),11911381560149)]},{u[I(K(18878),26753093984595)];u[I(K(17956),31223217615254)]};{u[I(K(17252),5026338869833)];u[I(K(17700),18465701675821)]},{u[I(K(17875),9128157815093)],u[I(K(17080),32972396427251)]},{u[I(K(16851),6712164980843)],u[I(K(16428),9714438742871)]};{u[I(K(14761),21958690426850)],u[I(K(16480),1540866540955)]},{u[I(K(16018),6251515680446)],u[I(K(19137),23465196180829)]},{u[I(K(15222),28753536051354)],u[I(K(15505),4955469746695)]},{u[I(K(15582),16221512776451)],u[I(K(16787),109525008486)]};{u[I(K(15124),13924708922024)],u[I(K(18208),21278991109481)]},{u[I(K(15316),24244756535347)],u[I(K(18606),16940941753761)]};{u[I(K(14426),1042635129803)],u[I(K(17073),18898432836800)]},{u[I(K(15662),16778801790218)],u[I(K(17565),24561520040282)]},{u[I(K(17677),14330595718178)];u[I(K(15423),32045728953492)]}};[2]={{u[I(K(14446),26681151086864)];u[I(K(14371),31225365164440)]};{u[I(K(15954),26312846401465)];u[I(K(14358),4698837618968)]},{u[I(K(18280),15639526947045)],u[I(K(19190),17644264112176)]};{u[I(K(15961),23890410919657)];u[I(K(18548),22784423088867)]},{u[I(K(16998),3491914976436)];u[I(K(16193),20741030038388)]};{u[I(K(15929),11621462420039)];u[I(K(19150),25707237531013)]};{u[I(K(18226),13703511355866)],u[I(K(14520),5253979083549)]},{u[I(K(17844),7488504011582)];u[I(K(15431),29426792721165)]}}}k(u[I(K(19167),17383336886077)],u[I(K(17591),18494693589832)])k(u[I(K(17618),5227134718724)],u[I(K(17699),15162771027753)])k(u[I(K(14498),25254104652767)],u[I(K(17347),6801288272062)])k(u[I(K(16841),1593481496012)],u[I(K(19143),6114072532542)])local l=150 local function d()k(u[I(K(14852),10885926823834)],u[I(K(18416),8434499428015)]..(u[I(K(18196),3404939234403)]..(u[I(K(18976),3612177730852)]..(u[I(K(14574),10230924322104)]..(u[I(K(18119),17420918996832)]..(u[I(K(17471),33370766801254)]..(u[I(K(15516),9499683824271)]..(u[I(K(16146),3358766926904)]..(u[I(K(17242),30702436937649)]..(u[I(K(18345),2777854872091)]..(tostring(l-40)..u[I(K(14945),15888642652621)])))))))))))k(u[I(K(18499),1531202569618)],u[I(K(17074),20520906246823)])k(u[I(K(17936),6439426234221)],u[I(K(15856),25696499785083)])k(u[I(K(16132),18932793623776)],u[I(K(17042),28021221778928)]..(tostring(l)..u[I(K(16126),13525264773428)]))k(u[I(K(18953),28452879165314)],u[I(K(19125),22536381157884)]..(tostring(l)..u[I(K(18522),11360535193940)]))end local e=pcall(d)local y={}for p=1,2,1 do y[p]={}for C,l in ipairs(C[p])do local d,e=l[1],l[2]if string[u[I(K(18293),26978586649125)]](M,d,1,true)then local M=u[I(K(16028),13627273359763)]..(p..(u[I(K(18216),31432603660889)]..(C..u[I(K(18073),3508021595331)])))k(d,M)y[p][C]={[u[I(K(16203),11412076374404)]]=M,[u[I(K(15721),19985092724916)]]=e}end end end for M=1,2,1 do for M,p in pairs(y[M])do k(p[u[I(K(14870),8385105796737)]],p[u[I(K(16424),2186205071348)]])end end return M end local o=game:HttpGet(A)do local M,p=pcall(B,o)if M and(type(p)==u[I(K(14960),16555456674874)]and#p>0)then o=p end end local a=(loadstring(o))()a:AddTheme(u[I(K(17860),33527537891832)],{[u[I(K(18819),10252399813964)]]=Color3[u[I(K(15535),25332490198056)]](4,14,8);[u[I(K(17258),7848218500237)]]=Color3[u[I(K(16224),17079458676258)]](8,30,16);[u[I(K(17608),16494251523073)]]=Color3[u[I(K(19178),15869314709947)]](14,52,28);[u[I(K(18846),16763768945916)]]=Color3[u[I(K(14841),23807730275996)]](30,120,60),[u[I(K(15114),5908981585279)]]=Color3[u[I(K(19198),5429004342208)]](57,255,20);[u[I(K(17976),3759284850093)]]=Color3[u[I(K(15748),4818026598791)]](28,140,20);[u[I(K(18644),561584112139)]]=Color3[u[I(K(15471),2604977162618)]](225,255,230);[u[I(K(18678),17775264612522)]]=Color3[u[I(K(18278),28951110576466)]](120,190,140)})a:SetTheme(u[I(K(15663),8974608048294)])pcall(function()local M,p=pcall(function()return gethui()end)local k=(M and p)or game:GetService(u[I(K(15964),22800529707762)])local C=k:FindFirstChild(u[I(K(16225),12820868640420)])if C then C[u[I(K(17779),4800846205303)]]=10 end end)local m=a:CreateWindow(y,u[I(K(16822),25895148084788)])local Y local function R(M)if Y then Y:Set(M)end s(u[I(K(17913),22969112318863)],M)end local w={}local F=false local function N(M)local p=z[u[I(K(16584),16954900823470)]]()if M then if(W[u[I(K(14707),16190373313254)]]())[u[I(K(18947),19373041206906)]]then p[u[I(K(18983),28968290969954)]]=false return false,u[I(K(17054),10947131975635)]end p[u[I(K(17442),3196626963361)]]=true task[u[I(K(16829),14123357221729)]](function()pcall(z[u[I(K(17305),29299013544598)]])end)else p[u[I(K(18649),490714989001)]]=false task[u[I(K(15444),30005557226792)]](function()pcall(z[u[I(K(18306),9302109299159)]])end)end return true end local function i(M)local p=W[u[I(K(17795),34195425688678)]]()if M then if(z[u[I(K(15443),14843859973632)]]())[u[I(K(14934),27073078813309)]]then p[u[I(K(14800),26137821142806)]]=false return false,u[I(K(15435),33341774887243)]end p[u[I(K(16072),33016421185564)]]=true task[u[I(K(15227),25029685762830)]](function()pcall(W[u[I(K(17880),34352196779256)]])end)else p[u[I(K(15646),16538276281386)]]=false task[u[I(K(16001),8241220001275)]](function()pcall(W[u[I(K(16049),33801350413047)]])end)end return true end local H={[u[I(K(16036),10205153731872)]]={[u[I(K(16515),15042508273337)]]=u[I(K(17787),6424393389919)];[u[I(K(14558),27838680098118)]]=function()return z[u[I(K(15270),22606176506429)]]()end,[u[I(K(14901),1706227828277)]]=N},[u[I(K(16469),5398938653604)]]={[u[I(K(17466),26804635165059)]]=u[I(K(18985),34863313485524)];[u[I(K(18351),5988440905161)]]=function()return W[u[I(K(14562),15703953422625)]]()end;[u[I(K(15942),15294845302692)]]=i};[u[I(K(15726),11936078375788)]]={[u[I(K(17326),17283475848928)]]=u[I(K(17296),7058994174382)];[u[I(K(18440),2534108039480)]]=function()return U[u[I(K(15645),16609145404524)]]()end,[u[I(K(17422),24269453350986)]]=U[u[I(K(18848),31734334321522)]]};[u[I(K(18951),28624683100194)]]={[u[I(K(18396),17664665829443)]]=u[I(K(15880),16285939252031)];[u[I(K(19105),3954711826019)]]=function()return P[u[I(K(14629),8284170984995)]]()end;[u[I(K(18832),5238946239247)]]=P[u[I(K(17315),19989387823288)]]},[u[I(K(15554),10897738344357)]]={[u[I(K(15911),5384979583895)]]=u[I(K(16512),25360408337474)];[u[I(K(15715),11177993513130)]]=function()return T[u[I(K(14657),12204522024038)]]()end;[u[I(K(18882),4885674398150)]]=T[u[I(K(16137),21332679839131)]]},[u[I(K(16876),25613819141422)]]={[u[I(K(15895),4519517261937)]]=u[I(K(17690),21532401913429)],[u[I(K(18730),4614009426121)]]=function()return E[u[I(K(18749),28208058558110)]]()end,[u[I(K(17864),1599924143570)]]=E[u[I(K(15521),19054130152785)]]},[u[I(K(17904),34990018887498)]]={[u[I(K(15659),17575542538224)]]=u[I(K(18886),29273242954366)],[u[I(K(16342),16704711343301)]]=function()return x[u[I(K(18968),20282528287177)]]()end;[u[I(K(15411),29178750790182)]]=x[u[I(K(16814),33543644510727)]]}}local function f()for M,p in pairs(H)do if(p[u[I(K(18660),27580974195798)]]())[u[I(K(16927),29893884669120)]]then return M end end return nil end function setJobEnabled(M,p)local k=H[M]if not k then return false,u[I(K(14884),11734208752304)]end if not p then k[u[I(K(17859),6812026017992)]](false)return true end local C=f()if C and C~=M then local M=H[C]M[u[I(K(14840),3970818444914)]](false)task[u[I(K(15352),2218418309138)]](.4)end local l,d=k[u[I(K(17041),10555204249190)]](true)if l==false then return false,d end return true end local G=m:CreateFolder(u[I(K(18132),430583611793)],u[I(K(15368),13616535613833)])local Mu=G:Label(u[I(K(16407),31177045307755)])local Ku=G:Toggle(u[I(K(18320),19195868399061)],false,function(M)local p,k=setJobEnabled(u[I(K(18685),18162897240595)],M)if not p then dToggle:Set(false)Mu:Set(k)R(k)else R(M and u[I(K(15376),35143568654298)]or u[I(K(16676),5009158476345)])end end,u[I(K(15145),3968670895728)])G:Section(u[I(K(16839),34211532307573)])local Iu=G:Toggle(u[I(K(18025),23184941012056)],true,function(M)(z[u[I(K(16952),20075289790728)]]())[u[I(K(17740),4227450572641)]]=M end,u[I(K(17873),33575857748517)])local uu=G:Toggle(u[I(K(16836),30933298475144)],true,function(M)(z[u[I(K(14450),18803940672616)]]())[u[I(K(18503),17149254024803)]]=M end,u[I(K(16449),17285623398114)])local pu=G:Slider(u[I(K(17150),19748862314456)],10,300,60,function(M)(z[u[I(K(18532),11500125891030)]]())[u[I(K(14830),33038970452017)]]=M end)G:Section(u[I(K(18275),13001262772044)])local ku=G:Slider(u[I(K(15677),28006188934626)],0,100,0,function(M)(z[u[I(K(14580),2853019093601)]]())[u[I(K(17801),11506568538588)]]=M/10 end)local Cu=G:Slider(u[I(K(18508),32184245875989)],0,500,0,function(M)(z[u[I(K(14720),29631883668428)]]())[u[I(K(16063),25728713022873)]]=M/100 end)local lu=m:CreateFolder(u[I(K(17558),31158791139674)],u[I(K(15107),231935312088)])local du=lu:Label(u[I(K(19091),21145843059949)])local eu=lu:Toggle(u[I(K(15572),10633589794479)],false,function(M)local p,k=setJobEnabled(u[I(K(16618),6141990671960)],M)if not p then mToggle:Set(false)du:Set(k)R(k)else R(M and u[I(K(17575),29625441020870)]or u[I(K(16833),29877778050225)])end end,u[I(K(15451),8475302862549)])lu:Section(u[I(K(16527),17937404576065)])local yu=lu:Toggle(u[I(K(14486),452059103653)],true,function(M)(W[u[I(K(14917),14622662407474)]]())[u[I(K(15627),15750125730124)]]=M end,u[I(K(15274),7125568199148)])local su=lu:Toggle(u[I(K(18657),5963744089522)],false,function(M)(W[u[I(K(16188),25323900001312)]]())[u[I(K(16608),27355481531268)]]=M if not M then W[u[I(K(16258),27903106573698)]]()end end,u[I(K(17894),25967090982519)])lu:Section(u[I(K(16834),26521158672507)])local Vu=lu:Slider(u[I(K(15707),6241851709109)],0,300,0,function(M)(W[u[I(K(17832),32550403012202)]]())[u[I(K(14474),29291497122447)]]=M/10 end)local vu=m:CreateFolder(u[I(K(14578),18971449509124)],u[I(K(17329),34889084075756)])local qu=vu:Label(u[I(K(14759),14313415324690)])t[u[I(K(17250),23912960186110)]]=function(M)qu:Set(M)end local hu=vu:Toggle(u[I(K(15584),18056593555888)],false,function(M)(t[u[I(K(18287),29795097406564)]]())[u[I(K(18915),16594112560222)]]=M t[u[I(K(18676),29381694188259)]]()end,u[I(K(17462),6569352959974)])local Lu=vu:Toggle(u[I(K(15600),22359208350039)],false,function(M)(t[u[I(K(18037),17302803791602)]]())[u[I(K(14422),27006504788543)]]=M t[u[I(K(15951),33652095744620)]]()end,u[I(K(17268),6693910812762)])local Su=vu:Toggle(u[I(K(17303),1407718491423)],false,function(M)(t[u[I(K(16535),27106365825692)]]())[u[I(K(19095),29894958443713)]]=M t[u[I(K(16078),32231491958081)]]()end,u[I(K(18526),28628978198566)])vu:Section(u[I(K(17996),10644327540409)])local Qu={u[I(K(18314),13167697833959)],u[I(K(14786),27927803389337)],u[I(K(17561),13474797367557)];u[I(K(16499),11181214836909)],u[I(K(16328),5944416146848)];u[I(K(17574),32583690024585)]}local Xu={}for M,p in ipairs(Qu)do Xu[p]=vu:Toggle(p,false,function(M)(t[u[I(K(18238),7278044191354)]]())[u[I(K(18731),2515853871399)]][p]=M end,u[I(K(15084),22929382658922)])end vu:Section(u[I(K(16117),27908475446663)])local zu=vu:Slider(u[I(K(18659),16656391486616)],0,100,25,function(M)(t[u[I(K(15786),7308109879958)]]())[u[I(K(17646),25760926260663)]]=M end)local ru=vu:Slider(u[I(K(17457),19113187755400)],0,100,90,function(M)(t[u[I(K(14950),96639713370)]]())[u[I(K(17989),12077816622064)]]=M end)vu:Section(u[I(K(14481),34854723288780)])local nu=vu:Toggle(u[I(K(16427),19497599059694)],false,function(M)(t[u[I(K(18689),30785117581310)]]())[u[I(K(19203),9594175988455)]]=M end,u[I(K(18267),9156075954511)])local Ou=m:CreateFolder(u[I(K(17748),16595186334815)],u[I(K(18794),23445868238155)])local Zu=Ou:Label(u[I(K(17365),6877526268165)])x[u[I(K(16093),32197131171105)]]=function(M)Zu:Set(M)end Ou:Section(u[I(K(15575),22974481191828)])local Wu={}for M,p in ipairs(x[u[I(K(14892),33007830988820)]])do Wu[p]=Ou:Label(p..u[I(K(18515),18278864896639)])end local function tu()for M,p in pairs(Wu)do local k,C,l,d=pcall(x[u[I(K(16037),5820932068653)]],M)if k then local k=x[u[I(K(14507),16015348054595)]](M)p:Set(string[u[I(K(14816),7369315031759)]](u[I(K(15867),23137694929964)],M,C,l,d,k>0 and string[u[I(K(17596),32924076570566)]](u[I(K(17093),16454521863132)],k)or u[I(K(16265),20098912831774)]))end end end tu()Ou:Section(u[I(K(19108),12081037945843)])local gu=x[u[I(K(18575),19953953261719)]]local Ju={u[I(K(15160),7250126051936)]}for M,K in ipairs(gu)do Ju[#Ju+1]=K end local Uu=Ou:Dropdown(u[I(K(15669),30330910928471)],Ju,function(M)local p={}if type(M)==u[I(K(17769),34170728873039)]then for M,K in ipairs(M)do p[#p+1]=K end elseif type(M)==u[I(K(14622),11025517520924)]then p[1]=M end;(x[u[I(K(16859),27692646753470)]]())[u[I(K(17773),1214439064683)]]=p end,u[I(K(15892),9786381640602)],true,#Ju)Uu:Set({u[I(K(18439),29259283884657)]});(x[u[I(K(19007),25602007620899)]]())[u[I(K(19159),7759095209018)]]={u[I(K(18342),25191825726373)]}local Pu=Ou:Slider(u[I(K(16087),9006821286084)],1,10,10,function(M)(x[u[I(K(16323),7406897142514)]]())[u[I(K(18791),26319289049023)]]=M end);(x[u[I(K(17399),18172561211932)]]())[u[I(K(14579),20675529788215)]]=10 Ou:Section(u[I(K(14383),30578952859454)])local ju ju=Ou:Toggle(u[I(K(18246),5864956826966)],false,function(M)local p,k=setJobEnabled(u[I(K(14803),21726755114762)],M)if not p then ju:Set(false)Zu:Set(k)R(k)elseif not M then Zu:Set(u[I(K(18072),20854850145246)])end end,u[I(K(16661),11592470506028)])x[u[I(K(15915),33383652096370)]]=function()if ju then pcall(ju[u[I(K(15991),34585205865937)]],ju,false)end end local Tu=m:CreateFolder(u[I(K(15795),15479534532688)],u[I(K(15044),25796360822232)])local Eu=Tu:Label(u[I(K(16474),30832363663402)])U[u[I(K(15180),6015285269986)]]=function(M)Eu:Set(M)end local xu=Tu:Toggle(u[I(K(15948),10762442745639)],false,function(M)local p,k=setJobEnabled(u[I(K(16415),27140726612668)],M)if not p then ckToggle:Set(false)Eu:Set(k)R(k)end end,u[I(K(18528),16968859893179)])Tu:Section(u[I(K(19185),3379168644171)])local cu=Tu:Toggle(u[I(K(18361),29867040304295)],false,function(M)(U[u[I(K(16042),60131377208)]]())[u[I(K(15549),9557667652293)]]=M if not M then U[u[I(K(15219),31281201443276)]]()end end,u[I(K(16156),7312404978330)])Tu:Section(u[I(K(16704),23421171422516)])local Du=Tu:Slider(u[I(K(16236),15399001438213)],0,300,0,function(M)(U[u[I(K(15475),9727324037987)]]())[u[I(K(14971),11966144064392)]]=M/10 end)local bu=m:CreateFolder(u[I(K(16289),14722523444623)],u[I(K(17933),21543139659359)])local Au=bu:Label(u[I(K(16479),28437846321012)])P[u[I(K(16329),6902223083804)]]=function(M)Au:Set(M)end local Bu=bu:Toggle(u[I(K(15667),23948394747679)],false,function(M)local p,k=setJobEnabled(u[I(K(17202),1942458238737)],M)if not p then fsToggle:Set(false)Au:Set(k)R(k)end end,u[I(K(14722),22118682841207)])bu:Section(u[I(K(18961),27215890834178)])local ou=bu:Slider(u[I(K(17855),13155886313436)],0,300,0,function(M)(P[u[I(K(16261),2696248003023)]]())[u[I(K(14437),4577501089959)]]=M/10 end)bu:Section(u[I(K(15146),18846891656336)])local au=bu:Toggle(u[I(K(19085),32305582404998)],false,function(M)local p,k=setJobEnabled(u[I(K(16378),899823108934)],M)if not p then ifToggle:Set(false)R(k)end end,u[I(K(17725),34013957782461)])local mu=m:CreateFolder(u[I(K(15996),34361860750593)],u[I(K(16921),14579711423754)])local Yu=mu:Label(u[I(K(16609),13213870141458)])E[u[I(K(16893),4536697655425)]]=function(M)Yu:Set(M)end mu:Section(u[I(K(19189),3865588534800)])local Ru=mu:Label(u[I(K(16443),21964059299815)])local function wu()local M,p=pcall(E[u[I(K(15503),340386545981)]])if M and p then Ru:Set(p)end end wu()mu:Section(u[I(K(16766),13772232929818)])local Fu=mu:Toggle(u[I(K(17831),5664160978075)],false,function(M)local p,k=setJobEnabled(u[I(K(14438),753789764286)],M)if not p then ptToggle:Set(false)Yu:Set(k)R(k)end end,u[I(K(18486),24346765121682)])local Nu=mu:Toggle(u[I(K(16967),5172372214481)],true,function(M)(E[u[I(K(15684),7579774851987)]]())[u[I(K(18641),24944857569983)]]=M end,u[I(K(15072),22288339226901)])local iu=mu:Toggle(u[I(K(14874),22529938510326)],false,function(M)(E[u[I(K(16644),27853712942420)]]())[u[I(K(17862),27527285466148)]]=M end,u[I(K(14549),3341586533416)])local Hu=mu:Slider(u[I(K(15498),33320299395383)],0,300,0,function(M)(E[u[I(K(15331),20730292292458)]]())[u[I(K(16856),30406075149981)]]=M/10 end)mu:Button(u[I(K(15709),13471576043778)],function()local M,p,k=pcall(E[u[I(K(18523),1635358705139)]])if M and(p and p>0)then Yu:Set(string[u[I(K(16435),33730481289909)]](u[I(K(18467),2776781097498)],p,k or 0))else Yu:Set(u[I(K(19045),33429824403869)])end wu()end,u[I(K(16596),25817836314092)])local fu=m:CreateFolder(u[I(K(15116),14470186415268)],u[I(K(17243),4675214577922)])local Gu=fu:Label(u[I(K(16509),24202879326220)])c[u[I(K(16263),14689236432240)]]=function(M)Gu:Set(M)end local MB=fu:InputRow(u[I(K(18335),18098470765015)],u[I(K(15534),2637190400408)],function(M)(c[u[I(K(16297),23475933926759)]]())[u[I(K(16124),21450795044361)]]=tostring(M or u[I(K(16265),3281455156208)])Gu:Set(#(c[u[I(K(16118),10811836376917)]]())[u[I(K(18022),28997282883965)]]>0 and u[I(K(18495),15636305623266)]or u[I(K(18054),22693152248462)])end)pcall(function()if MB and MB[u[I(K(16322),23522106234258)]]then MB[u[I(K(19120),30613313646430)]][u[I(K(16945),7509979503442)]]:Connect(function()(c[u[I(K(17110),26532970193030)]]())[u[I(K(15844),4128663310085)]]=tostring(MB:Get()or u[I(K(16265),21824468602725)])end)end end)MB:Set((c[u[I(K(17670),6619820365845)]]())[u[I(K(17549),27139652838075)]])local KB=fu:Toggle(u[I(K(14993),24283412420695)],false,function(M)c[u[I(K(15682),24676413921733)]](M)end,u[I(K(16198),15463427913793)])local IB local uB=fu:Slider(u[I(K(18697),34984650014533)],1,720,60,function(M)(c[u[I(K(18369),19305393407547)]]())[u[I(K(18637),10609966753433)]]=M if IB then IB:Set(u[I(K(16570),12748925742689)]..(c[u[I(K(15128),6159171065448)]](M)..u[I(K(15346),20714185673563)]))end c[u[I(K(16521),17279180750556)]]()end)IB=fu:Label(u[I(K(16361),26659675595004)])IB:Set(u[I(K(16986),11441068288415)]..(c[u[I(K(17359),5462291354591)]](uB:Get())..u[I(K(18605),23388958184726)]))fu:Button(u[I(K(16120),29751072648251)],function()local M,p=c[u[I(K(15789),19338680419930)]]()Gu:Set(M and u[I(K(18591),33788465117931)]or(u[I(K(15638),10925656483775)]..tostring(p)))end,u[I(K(16910),20076363565321)])local pB=m:CreateFolder(u[I(K(17028),12381694831883)],u[I(K(16333),28475428431767)])local kB=pB:Label(u[I(K(15401),9291371553229)])Y=pB:Label(u[I(K(16265),15056467343046)])pB:ThemePicker(u[I(K(14774),5140158976691)],u[I(K(15148),26703700353317)])local CB=pB:Toggle(u[I(K(18095),16582301039699)],false,function(M)if M then task[u[I(K(15163),21902854148014)]](function()r[u[I(K(17708),34527222037915)]](function(M)kB:Set(M)end)end)else r[u[I(K(17266),2627526429071)]]()kB:Set(u[I(K(18114),30441509711550)])end end,u[I(K(14691),25668581645665)])local lB=pB:Toggle(u[I(K(14784),12599671074262)],false,function(M)O[u[I(K(15722),18294971515534)]](M)kB:Set(M and u[I(K(17627),8945616134283)]or u[I(K(18743),28264968611539)])end,u[I(K(16574),5819858294060)])local dB=pB:Toggle(u[I(K(16141),26595249119424)],false,function(M)D[u[I(K(15817),11986545781659)]](M)kB:Set(M and u[I(K(16554),30226754792950)]or u[I(K(15658),33832489876244)])end,u[I(K(15202),7061141723568)])local eB=pB:Toggle(u[I(K(18211),8013579787559)],false,function(M)Z[u[I(K(15750),13639084880286)]](M)kB:Set(M and u[I(K(15730),8544024436501)]or u[I(K(15464),35122093162438)])end,u[I(K(17059),10285686826347)])local yB=pB:Toggle(u[I(K(17642),23241851065485)],false,function(M)n[u[I(K(16874),17964248940890)]](M,function(M)kB:Set(M)end)end,u[I(K(15133),16773432917253)])local sB=pB:Toggle(u[I(K(17624),4496967995484)],false,function(M)n[u[I(K(15209),29266800306808)]](M)end,u[I(K(16611),2973281848017)])local VB=pB:Toggle(u[I(K(17747),10660434159304)],false,function(M)b[u[I(K(14857),11691257768584)]](M)kB:Set(M and u[I(K(16669),29769326816332)]or u[I(K(18890),12379547282697)])end,u[I(K(18062),2593165642095)])local vB=pB:Dropdown(u[I(K(18011),15956290451980)],{u[I(K(18303),25625630661945)],u[I(K(14809),368304685399)]},function(M)X[u[I(K(16549),10441384142332)]]=(M==u[I(K(18144),6390032602943)])and u[I(K(15449),19609271617366)]or u[I(K(15020),14182414824344)]end,u[I(K(16403),5194921480934)])vB:Set(X[u[I(K(18298),1422751335725)]]==u[I(K(16318),19912076052592)]and u[I(K(18399),4486230249554)]or u[I(K(14350),1946753337109)])local qB=pB:Slider(u[I(K(16974),10318973838730)],30,5000,X[u[I(K(17431),21110408498380)]],function(M)X[u[I(K(17228),10540171404888)]]=M end)local hB=m:CreateFolder(u[I(K(15764),9130305364279)],u[I(K(17951),8143506513312)])local LB=hB:Label(u[I(K(15874),21858829389701)])local SB=a:CreateConfig(u[I(K(16210),15920855890411)],u[I(K(15729),24787012704812)])SB:Register(u[I(K(15629),34082679356413)],Ku,false)SB:Register(u[I(K(16727),29682351074299)],Iu,true)SB:Register(u[I(K(17560),18729850225699)],uu,true)SB:Register(u[I(K(16892),2737051437557)],pu,60)SB:Register(u[I(K(16305),15824216177041)],ku,0)SB:Register(u[I(K(17824),9818594878392)],Cu,0)SB:Register(u[I(K(14477),19172245358015)],eu,false)SB:Register(u[I(K(19119),7668898143206)],yu,true)SB:Register(u[I(K(15134),3208438483884)],su,false)SB:Register(u[I(K(16392),13432920158430)],Vu,0)SB:Register(u[I(K(17127),18186520281641)],hu,false)SB:Register(u[I(K(17416),13283665490003)],Lu,false)SB:Register(u[I(K(15888),22439741444514)],Su,false)SB:Register(u[I(K(14401),32024253461632)],zu,25)SB:Register(u[I(K(15507),24457363904761)],ru,90)SB:Register(u[I(K(16339),7268380220017)],nu,false)for M,p in ipairs(Qu)do SB:Register(u[I(K(17597),32354976036276)]..p,Xu[p],false)end SB:Register(u[I(K(14399),6798066948283)],ju,false)SB:Register(u[I(K(17782),23059309384675)],Uu,{u[I(K(16205),12544908570019)]})SB:Register(u[I(K(17180),30497345990386)],Pu,10)SB:Register(u[I(K(16154),1365841282296)],CB,false)SB:Register(u[I(K(15102),7548635388790)],lB,false)SB:Register(u[I(K(18394),14701047952763)],dB,false)SB:Register(u[I(K(15100),24564741364061)],au,false)SB:Register(u[I(K(14469),15555772528791)],eB,false)SB:Register(u[I(K(18152),6660623800379)],yB,false)SB:Register(u[I(K(17559),10863377557381)],sB,false)SB:Register(u[I(K(17356),16622030699640)],VB,false)SB:Register(u[I(K(16588),3530570861784)],vB,u[I(K(16114),10716270438140)])SB:Register(u[I(K(17706),20881694510071)],qB,200)SB:Register(u[I(K(18015),11347649898824)],xu,false)SB:Register(u[I(K(16985),24019263870817)],cu,false)SB:Register(u[I(K(18122),29771474365518)],Du,0)SB:Register(u[I(K(16199),28551666427870)],Bu,false)SB:Register(u[I(K(19101),7374683904724)],ou,0)SB:Register(u[I(K(17177),5546045772845)],Fu,false)SB:Register(u[I(K(16763),10964312369123)],Nu,true)SB:Register(u[I(K(18021),32131630920932)],iu,false)SB:Register(u[I(K(15594),594871124522)],Hu,0)SB:Register(u[I(K(18344),12001578625961)],KB,false)SB:Register(u[I(K(17885),21689173004007)],MB,u[I(K(16265),2996904889063)])SB:Register(u[I(K(17092),6296614213352)],uB,60)local function QB()local M=z[u[I(K(16516),26205468942165)]]()M[u[I(K(15194),33932350913393)]]=Iu:Get()M[u[I(K(18235),23885042046692)]]=uu:Get()M[u[I(K(18167),19078826968424)]]=pu:Get()M[u[I(K(16368),1842597201588)]]=ku:Get()/10 M[u[I(K(17483),463870624176)]]=Cu:Get()/100 end local function XB()local M=W[u[I(K(14933),20125757196599)]]()M[u[I(K(17019),3555267677423)]]=yu:Get()M[u[I(K(16090),11087796447318)]]=su:Get()if not M[u[I(K(16187),28110345070147)]]then pcall(W[u[I(K(16962),5786571281677)]])end M[u[I(K(18092),8433425653422)]]=Vu:Get()/10 end local function zB()local M=t[u[I(K(17876),24994251201261)]]()M[u[I(K(18830),31810572317625)]]=Su:Get()M[u[I(K(18536),4814805275012)]]=Lu:Get()M[u[I(K(15787),15495641151583)]]=hu:Get()M[u[I(K(16108),32511747126854)]]=nu:Get()M[u[I(K(15441),31572194357979)]]=zu:Get()M[u[I(K(18102),5806972998944)]]=ru:Get()for p,k in ipairs(Qu)do M[u[I(K(16699),7404749593328)]][k]=Xu[k]:Get()end t[u[I(K(16182),2567395051863)]]()end local function rB()local M=x[u[I(K(18480),17741977600139)]]()local p=Uu:Get()if type(p)==u[I(K(15184),21412139159013)]then p={p}end if type(p)~=u[I(K(18063),8355040108133)]then p={}end M[u[I(K(16528),21691320553193)]]=p M[u[I(K(17186),31959826986052)]]=Pu:Get()x[u[I(K(16946),18102765863387)]](ju:Get()and true or false)tu()end local function nB()X[u[I(K(17820),30239640088066)]]=qB:Get()X[u[I(K(16336),31444415181412)]]=(vB:Get()==u[I(K(16423),23205342729323)])and u[I(K(15522),1031897383873)]or u[I(K(16372),21076047711404)]Z[u[I(K(18702),10883779274648)]](eB:Get())O[u[I(K(16369),1784613373566)]](lB:Get())D[u[I(K(15161),11196247681211)]](dB:Get())n[u[I(K(19064),14484145484977)]](sB:Get())n[u[I(K(14442),25450605403286)]](yB:Get(),function(M)kB:Set(M)end)b[u[I(K(16457),31481997292167)]](VB:Get())end local function OB()local M=U[u[I(K(17204),3579964493062)]]()M[u[I(K(18596),24470249199877)]]=cu:Get()M[u[I(K(17861),22338806632772)]]=Du:Get()/10 local p=P[u[I(K(18346),2132516341698)]]()p[u[I(K(15144),11757831793350)]]=ou:Get()/10 local k=E[u[I(K(16067),18055519781295)]]()k[u[I(K(14710),25574089481481)]]=Nu:Get()k[u[I(K(14475),11235977341152)]]=iu:Get()k[u[I(K(14818),25245514456023)]]=Hu:Get()/10 wu()end local function ZB()local M=c[u[I(K(18363),3349102955567)]]()M[u[I(K(16911),15770527447391)]]=tostring(MB:Get()or u[I(K(16265),28960774547803)])M[u[I(K(14415),7752652561460)]]=uB:Get()IB:Set(u[I(K(18760),17301730017009)]..(c[u[I(K(17999),24686077893070)]](M[u[I(K(18789),9109903647012)]])..u[I(K(18994),26335395667918)]))c[u[I(K(18001),4533476331646)]](KB:Get()and true or false)end local function WB()local M={{u[I(K(16862),33073331238993)],Ku,N},{u[I(K(15699),22918644912992)];eu;i};{u[I(K(18385),20351249861129)];xu;function(M)return setJobEnabled(u[I(K(16054),22060699013185)],M)end},{u[I(K(16531),15928372312562)];Bu,function(M)return setJobEnabled(u[I(K(16955),6323458578177)],M)end},{u[I(K(16326),18656833553375)],au;function(M)return setJobEnabled(u[I(K(15296),33489955781077)],M)end},{u[I(K(16583),19843354478640)],Fu,function(M)return setJobEnabled(u[I(K(15073),24901906586263)],M)end},{u[I(K(17521),117041430637)],ju,function(M)return setJobEnabled(u[I(K(18545),15247599220600)],M)end}}local p=false for M,K in ipairs(M)do local I=K[2]local u=K[3]if I:Get()and not p then if not u(true)then I:Set(false)end p=true elseif I:Get()then I:Set(false)u(false)else u(false)end end end local function tB()if CB:Get()then task[u[I(K(18301),7047182653859)]](function()r[u[I(K(16620),11735282526897)]](function(M)kB:Set(M)end)end)else r[u[I(K(17031),28791118162109)]]()kB:Set(u[I(K(14811),413403218305)])end end local function gB()pcall(QB)pcall(XB)pcall(zB)pcall(rB)pcall(nB)pcall(OB)pcall(ZB)pcall(WB)pcall(tB)end local JB=hB:InputRow(u[I(K(14547),17769895739557)],u[I(K(15688),2358009006228)],function(M)local p,k=SB:SaveAs(M)if p then LB:Set(u[I(K(18815),26148558888736)]..tostring(k))else LB:Set(u[I(K(17254),23398622156063)]..tostring(k))end end)local UB UB=hB:ConfigList(u[I(K(14543),29190562310705)],SB:List(),{[u[I(K(16853),1131758421022)]]=function() end,[u[I(K(14487),33669276138108)]]=function(M,K)return SB:Rename(M,K)end;[u[I(K(14742),2403107539134)]]=function(M)return SB:Delete(M)end,[u[I(K(15356),31007388922061)]]=function()return SB:Refresh()end},u[I(K(16781),24206100649999)])hB:Button(u[I(K(17094),8073711164767)],function()local M=UB:Get()if not M then LB:Set(u[I(K(15171),22140158333067)])return end local p,k=SB:LoadFrom(M)if p then gB()LB:Set(u[I(K(14706),18519390405471)]..tostring(k))else LB:Set(u[I(K(18374),13276149067852)]..tostring(k))end end,u[I(K(16445),7140601043450)])hB:Button(u[I(K(15810),2609272260990)],function()local M=UB:Get()if not M then LB:Set(u[I(K(16310),16353587051390)])return end local p,k=SB:SaveAs(M)if p then LB:Set(u[I(K(18638),22343101731144)]..tostring(k))else LB:Set(u[I(K(16884),18756694590524)]..tostring(k))end end,u[I(K(18991),34979281141568)])hB:Button(u[I(K(18328),5571816363077)],function()local M=UB:Get()if not M then LB:Set(u[I(K(16689),25766295133628)])return end local p,k=SB:Delete(M)if p then UB:SetItems(SB:List())LB:Set(u[I(K(15706),20803308964782)]..tostring(M))else LB:Set(u[I(K(17934),15121967593219)]..tostring(k))end end,u[I(K(16398),34353270553849)])hB:Button(u[I(K(15956),5030633968205)],function()UB:SetItems(SB:Refresh())LB:Set(u[I(K(15906),13577879728485)])end,u[I(K(18876),21256441843028)])local PB=hB:Button(u[I(K(16247),2904560274065)],function()local M=UB:Get()if not M then LB:Set(u[I(K(15523),29048824064429)])return end SB:SetCurrent(M)local p,k=SB:SetAutoLoad(true)if p then LB:Set(u[I(K(16107),29157275298322)]..tostring(M))else LB:Set(u[I(K(18709),11316510435627)]..tostring(k))end end,u[I(K(15796),2900265175693)])hB:Button(u[I(K(14635),31571120583386)],function()local M,p=SB:SetAutoLoad(false)if M then LB:Set(u[I(K(15864),18375504610009)])else LB:Set(u[I(K(18772),5182036185818)]..tostring(p))end end,u[I(K(16537),31619440440071)])pcall(function()SB:Load()gB()end)a:Start()local jB,TB,EB,xB=u[I(K(16265),26752020210002)],u[I(K(16265),25200415923117)],u[I(K(16265),2151844284372)],u[I(K(16265),13449026777325)]V(function()task[u[I(K(17403),30624051392360)]](function()while true do local M,p=pcall(function()local M=t[u[I(K(14864),34999682858835)]]()if M and not F then w={}for M,p in pairs(H)do if(p[u[I(K(17154),18534423249773)]]())[u[I(K(18784),31966269633610)]]then w[#w+1]=M end end if#w>0 then for M,p in ipairs(w)do local k=H[p]if k then pcall(k[u[I(K(16408),16436267695051)]],false)end end s(u[I(K(14601),22249683341553)],u[I(K(17635),33999998712752)]..(table[u[I(K(17515),13653043949995)]](w,u[I(K(17590),34339311484140)])..u[I(K(17903),28082426930729)]))end F=true end if M or F then pcall(t[u[I(K(17443),10139653481699)]])task[u[I(K(18016),10744188577558)]](.1)end if F and not t[u[I(K(18542),7775201827913)]]()then for M,p in ipairs(w)do local k=H[p]if k then pcall(k[u[I(K(19199),27620703855739)]],true)end end if#w>0 then s(u[I(K(18427),818216239866)],u[I(K(15870),15097270777580)])end w={}F=false end local p=F or t[u[I(K(15302),21637631823543)]]()if(z[u[I(K(14962),1825416808100)]]())[u[I(K(18955),22648053715556)]]and not p then z[u[I(K(16857),66574024766)]]()local M=z[u[I(K(16075),17679698673745)]]or u[I(K(16265),29798318730343)]if M~=jB then jB=M Mu:Set(M)end end if(W[u[I(K(18852),2105671976873)]]())[u[I(K(16221),29143316228613)]]and not p then W[u[I(K(19175),12778991431293)]]()local M=W[u[I(K(15345),19412770866847)]]or u[I(K(16265),14315562873876)]local p=W[u[I(K(18585),777412805332)]]and W[u[I(K(14833),15318468343738)]]()or nil if p then M=M..(u[I(K(15288),10524064785993)]..(p..u[I(K(19153),23378220438796)]))end if M~=TB then TB=M du:Set(M)end end if not p and not t[u[I(K(15949),11677298698875)]]()then local M,p=pcall(function()if(U[u[I(K(16594),26306403753907)]]())[u[I(K(16605),5466586452963)]]then U[u[I(K(15938),26740208689479)]]()elseif(P[u[I(K(15872),7385421650654)]]())[u[I(K(16977),13848470925921)]]then P[u[I(K(16948),5977703159231)]]()elseif(T[u[I(K(15899),16733703257312)]]())[u[I(K(15326),10717344212733)]]then T[u[I(K(18291),4563542020250)]]()elseif(E[u[I(K(17306),19955027036312)]]())[u[I(K(15416),16508210592782)]]then E[u[I(K(16167),26817520460175)]]()end end)if not M then s(u[I(K(15426),16166750272208)],u[I(K(18334),14687088883054)]..tostring(p))local M=(U[u[I(K(18539),19622156912482)]]())[u[I(K(18120),3652981165386)]]and U or(P[u[I(K(16200),21369188175293)]]())[u[I(K(18712),1303562355902)]]and P or(E[u[I(K(15122),2640411724187)]]())[u[I(K(17027),7921235172561)]]and E if M then M[u[I(K(15422),26244124827513)]]=u[I(K(18979),16928056458645)]..tostring(p)end task[u[I(K(17387),8859714166843)]](.5)end end if(x[u[I(K(15384),31829900260299)]]())[u[I(K(16038),30586469281605)]]then local M=(z[u[I(K(14430),8879042109517)]]())[u[I(K(16169),11240272439524)]]or(W[u[I(K(18978),795666973413)]]())[u[I(K(15517),13442584129767)]]or(U[u[I(K(17327),8731934990276)]]())[u[I(K(15243),30776527384566)]]or(P[u[I(K(18414),12336596298977)]]())[u[I(K(18169),11488314370507)]]or(T[u[I(K(16869),786003002076)]]())[u[I(K(14869),16146348554941)]]or(E[u[I(K(15840),4944732000765)]]())[u[I(K(15763),24870767123066)]]if t[u[I(K(14665),8929509515388)]]()or t[u[I(K(18219),22314109817133)]]()then x[u[I(K(15190),1934941816586)]]=u[I(K(15277),17502525865900)]elseif M or p then x[u[I(K(17331),7564742007685)]]=u[I(K(14636),33372914350440)]else x[u[I(K(17867),18527980602215)]]()end end local k=x[u[I(K(16670),22715701514915)]]or u[I(K(16265),23289097147577)]if k~=xB then xB=k Zu:Set(k)end local C=t[u[I(K(19010),6810952243399)]]or u[I(K(16265),8964944076957)]if C~=EB then EB=C qu:Set(C)end task[u[I(K(14378),14374620476491)]](.05)end)if not M then s(u[I(K(19161),18177930084897)],u[I(K(16571),8432351878829)]..tostring(p))task[u[I(K(17023),6747599542412)]](.5)end end end)end,u[I(K(17539),32389336823252)])V(function()task[u[I(K(18388),34138515635249)]](function()while true do task[u[I(K(17468),12173382560841)]](5)pcall(tu)pcall(wu)end end)end,u[I(K(15546),22302298296610)])V(function()task[u[I(K(15059),1967155054376)]](function()while true do task[u[I(K(18253),29576047389592)]](1)local M=z[u[I(K(19100),3902096870962)]]()if M[u[I(K(16485),20983703096406)]]and(M[u[I(K(19144),8523622719234)]]and(z[u[I(K(17640),18390537454311)]]()and not t[u[I(K(15162),33512505047530)]]()))then if tick()-z[u[I(K(18861),20207364065667)]]()>M[u[I(K(17942),29983007960339)]]then s(u[I(K(18724),33366471702882)],u[I(K(18803),33689677855375)]..(tostring(M[u[I(K(18645),13663781695925)]])..u[I(K(14861),26837922177442)]))pcall(z[u[I(K(14764),29754293972030)]])task[u[I(K(17603),3511242919110)]](2)if M[u[I(K(17314),11791118805733)]]then pcall(z[u[I(K(18996),30088237870453)]])end end end end end)end,u[I(K(15312),12690941914667)])V(function()if not Q then s(u[I(K(17430),32236860831046)],u[I(K(16105),25540802469098)])task[u[I(K(14915),10187973338384)]](function()local M=tonumber(e:GetAttribute(u[I(K(16047),6179572782715)]))or 0 while true do task[u[I(K(14599),9904496845832)]](1)local p=tonumber(e:GetAttribute(u[I(K(18924),31821310063555)]))or M if p>M then pcall(D[u[I(K(15275),11162960668828)]],p-M,u[I(K(15647),14945868559967)])end M=p end end)return end Q[u[I(K(18956),34872977456861)]]:Connect(function(M)pcall(function()if type(M)~=u[I(K(18367),12096070790145)]then return end if M[u[I(K(16721),16746588552428)]]~=u[I(K(17548),34245893094549)]then return end local p=tonumber(M[u[I(K(16456),306025759005)]])or 0 if p<=0 then return end local k={[u[I(K(18629),33705784474270)]]=u[I(K(14729),33717595994793)],[u[I(K(15785),2630747752850)]]=u[I(K(18758),23515663586700)];[u[I(K(17581),8954206331027)]]=u[I(K(15381),2808994335288)],[u[I(K(16990),27889147503989)]]=u[I(K(19154),2473976662272)];[u[I(K(14405),29063856908731)]]=u[I(K(17493),17872978100485)],[u[I(K(14514),5431151891394)]]=u[I(K(19149),14952311207525)],[u[I(K(14750),20851628821467)]]=u[I(K(15876),29011241953674)];[u[I(K(17310),14218923160506)]]=u[I(K(16438),31646284804896)],[u[I(K(17991),1095250084860)]]=u[I(K(18997),11384158234986)];[u[I(K(18573),9222649979277)]]=u[I(K(15670),30391042305679)];[u[I(K(15048),25072636746550)]]=u[I(K(14752),29868114078888)]}local C=tostring(M[u[I(K(14685),8792066367484)]]or u[I(K(15456),16205406157556)])D[u[I(K(15035),34741976956515)]](p,k[C]or C)end)end)s(u[I(K(15389),8111293275522)],u[I(K(18436),22147674755218)])end,u[I(K(18180),26399822143498)])V(function()if not h then s(u[I(K(18608),29100365244893)],u[I(K(17598),21201679338785)])return end h[u[I(K(15903),27707679597772)]]:Connect(function(M)pcall(function()z[u[I(K(18774),21530254364243)]](M)end)pcall(function()W[u[I(K(18648),26760610406746)]](M)end)end)end,u[I(K(15017),24788086479405)])s(u[I(K(14719),394075275631)],u[I(K(16084),21219933506866)])end)(...)
+-- // ZHX ROBURBIA v2.51
+-- Satu UI untuk semua fitur. Tiap fitur dipisah per part supaya mudah
+-- dirawat dan bisa naik versi sendiri tanpa menyentuh fitur lain.
+--
+-- Struktur file:
+--   [0]  Bootstrap  : service, config bersama, helper umum
+--   [1]  DELIVERY v6.1  (roburbia_mod_delivery)
+--   [2]  MARKET   v5.6  (roburbia_mod_market)
+--   [3]  MISC     : FPS Boost (+terrain) + Anti Lag + Anti-AFK + Cam Lock
+--   [3b] PLAYER   v1.1  (roburbia_mod_recover) + Allow Cash Food
+--   [3c] SKILLS   v1    (roburbia_mod_skills)
+--   [4]  UI       : arod, tab Delivery / Market / Player / Skills / Misc / Config
+--
+-- Catatan teknis (dari script asli, bukan tebakan):
+--   Delivery : JobShift / Note / Tasks + WorkGuide.Snapshot()
+--   Market   : MarketJob.State.Spills atribut Clean (bitmask) + Kind
+--   Player   : SimFainted / BodyFrozen / Need_* + LifeSystem.Remotes
+--   Skills   : SkillLevel_* / SkillXP_* + <Sistem>.Remotes.Request
+--   Remote tiap sistem berbeda; jangan ditukar.
+--
+-- Urutan prioritas saat jalan bersamaan:
+--   job (delivery/market) berhenti -> Take Care of Myself selesai
+--   (semua need di target) -> job lanjut lagi. Auto Skill Up ikut
+--   berhenti selama self care bekerja, lalu lanjut sendiri.
+
+-- ============================================================
+-- [0] BOOTSTRAP
+-- ============================================================
+local Players = game:GetService("Players")
+local RS = game:GetService("ReplicatedStorage")
+local TweenService = game:GetService("TweenService")
+local UIS = game:GetService("UserInputService")
+local RunService = game:GetService("RunService")
+local LP = Players.LocalPlayer
+
+local HUB_TITLE = "ZHX ROBURBIA v2.51"
+
+local function logLine(tag, msg)
+    print("[" .. tostring(tag) .. "] " .. tostring(msg))
+end
+
+local function safe(fn, label)
+    local ok, err = pcall(fn)
+    if not ok then
+        logLine("ZHX", "ERROR " .. tostring(label) .. ": " .. tostring(err))
+    end
+end
+
+-- ------------------------------------------------------------
+-- MOVEMENT KHUSUS FITUR PLAYER v1.2 (dan job baru)
+-- Selalu tween pelan + noclip, TIDAK mengikuti menu Misc
+-- (instant / tween / speed). Tujuannya supaya teleport tidak
+-- ke-rollback server saat karakter jauh dari rumah.
+-- ------------------------------------------------------------
+local Move = {}
+do
+    local DEFAULT_SPEED = 55      -- stud/detik (pelan tapi tidak lama)
+
+    local function char()
+        local c = LP.Character
+        if not c then return nil end
+        local rp = c:FindFirstChild("HumanoidRootPart")
+        local hum = c:FindFirstChildOfClass("Humanoid")
+        if not rp or not hum or hum.Health <= 0 then return nil end
+        return c, rp, hum
+    end
+
+    -- Noclip: semua part karakter tidak menabrak selama bergerak.
+    local function setNoclip(c, on)
+        for _, p in ipairs(c:GetDescendants()) do
+            if p:IsA("BasePart") then
+                if on then
+                    if p:GetAttribute("ZHX_Collide") == nil then
+                        p:SetAttribute("ZHX_Collide", p.CanCollide)
+                    end
+                    p.CanCollide = false
+                else
+                    local v = p:GetAttribute("ZHX_Collide")
+                    if v ~= nil then
+                        p.CanCollide = v
+                        p:SetAttribute("ZHX_Collide", nil)
+                    end
+                end
+            end
+        end
+    end
+
+    -- Gerak pelan ke titik. Return true kalau posisi akhir dekat tujuan.
+    function Move.slowTo(dest, speed, timeout)
+        local c, rp, hum = char()
+        if not rp then return false end
+        pcall(function() if hum.Sit then hum.Sit = false end end)
+        pcall(function() hum.PlatformStand = false end)
+        pcall(function() rp.Anchored = false end)
+
+        setNoclip(c, true)
+        local wasAnchored = false
+        local spd = math.max(20, tonumber(speed) or DEFAULT_SPEED)
+        local dist = (dest - rp.Position).Magnitude
+        local dur = math.clamp(dist / spd, 0.25, 30)
+        local limit = os.clock() + (timeout or (dur + 6))
+
+        local ok = pcall(function()
+            local tw = TweenService:Create(rp,
+                TweenInfo.new(dur, Enum.EasingStyle.Linear),
+                { CFrame = CFrame.new(dest) })
+            tw:Play()
+            while tw.PlaybackState == Enum.PlaybackState.Playing do
+                if os.clock() > limit then tw:Cancel(); break end
+                task.wait(0.05)
+            end
+        end)
+        pcall(function() rp.AssemblyLinearVelocity = Vector3.zero end)
+        setNoclip(c, false)
+        pcall(function() rp.Anchored = wasAnchored end)
+        if not ok then return false end
+        return (dest - rp.Position).Magnitude <= 12
+    end
+
+    function Move.char()
+        local c, rp, hum = char()
+        return c, rp, hum
+    end
+end
+
+local function findRemote(name, prefer)
+    local fb
+    for _, o in ipairs(RS:GetDescendants()) do
+        if o:IsA("RemoteEvent") or o:IsA("RemoteFunction") then
+            if o.Name == name then
+                if not fb then fb = o end
+                if prefer and string.find(o:GetFullName(), prefer, 1, true) then
+                    return o
+                end
+            end
+        end
+    end
+    return fb
+end
+
+local JobEvent = findRemote("JobEvent", "EconomySystem")
+local JobRequest = findRemote("JobRequest", "EconomySystem")
+local EconomyRemote = findRemote("Remote", "EconomySystem")
+-- Event ekonomi: sumber info "koin bertambah dari mana"
+-- payload contoh: {Type="Balance", Balance=133645, Delta=44, Reason="JobEarnings"}
+local EconomyEvent = nil
+do
+    local es = RS:FindFirstChild("EconomySystem")
+    local rem = es and es:FindFirstChild("Remotes")
+    EconomyEvent = rem and rem:FindFirstChild("EconomyEvent") or nil
+    if not EconomyEvent then
+        EconomyEvent = findRemote("EconomyEvent", "EconomySystem")
+    end
+end
+
+-- ------------------------------------------------------------
+-- CONFIG BERSAMA
+-- Nilai yang dipakai kedua fitur (mode gerak, kecepatan tween)
+-- disimpan di sini supaya tidak ada duplikasi kontrol di UI.
+-- ------------------------------------------------------------
+local shared = {
+    mode = "instant",      -- "instant" | "tween"
+    speed = 200,           -- tween speed (stud/detik)
+    boosted = false,       -- FPS boost sudah dijalankan (visual sudah diubah)
+    boostOn = false,       -- toggle FPS Boost aktif (scan loop ikut jalan)
+    removeTerrain = false, -- tidak dipakai lagi: terrain ikut di dalam FPS Boost
+    camLock = false,       -- kamera dikunci di langit menghadap bawah
+    antiAfk = false,       -- anti-AFK aktif
+}
+
+-- ============================================================
+-- [1] PART: AUTO DELIVERY v6.2
+-- Sumber logika: roburbia_mod_delivery.obf.luau (deobfuscated)
+--   - Rute resmi: require(ReplicatedStorage.EconomySystem.WorkGuide)
+--     -> Snapshot() = { Target, Points, Label }
+--   - Mode rute dari JobShiftNote: "depot" -> reload, "parcel" -> antar
+--   - Titik dianggap sampai kalau JobShiftTasks bertambah ATAU
+--     JobShiftEarnings bertambah (bukan cuma jarak)
+--   - Y titik: kalau Target.Y > 20 pakai itu, kalau tidak refY - 3.0
+-- ============================================================
+local Delivery = {}
+do
+    local D = {
+        enabled = false,
+        claiming = false,
+        claimDelay = 2.5,      -- jeda setelah claim shift (detik)
+        retryOn = true,        -- boleh retry saat belum terbaca sampai
+        postDelay = 0,         -- jeda setelah 'Delivered' sebelum titik baru
+        retryInterval = 0,
+        baseY = 2.5,
+        stuckOn = true,
+        stuckTimeout = 60,
+        reloadNudge = 1.0,
+    }
+
+    local guide = {
+        target = nil,
+        label = "",
+        gen = 0,
+        done = false,
+        isReload = false,
+        isDepot = false,
+        lastSeen = tick(),
+        lastProgress = tick(),
+        inShift = false,
+        lastStart = 0,
+        tasks0 = nil,     -- baseline JobShiftTasks saat titik diambil
+        earn0 = nil,      -- baseline JobShiftEarnings saat titik diambil
+        note0 = "",       -- baseline JobShiftNote (untuk titik depot)
+        attempted = false, -- sudah dicoba sekali (untuk mode retry OFF)
+        atPoint = false,  -- sudah masuk radius 3 stud titik
+    }
+    local ending = false
+    local ignoreShiftEndedUntil = 0
+    local retryCount = 0
+    local holdUntil = 0
+    local queue = {}
+    local depotPos = nil
+    local workGuide = nil
+    local BOB_Y = { 0, 0.6, 1.2, 1.8, 1.2, 0.4 }
+
+    local function status(s)
+        Delivery.status = s
+        logLine("DELIVERY", s)
+    end
+    Delivery.status = "Siap"
+
+    -- WorkGuide dimuat sekali; kalau tidak ada, delivery tidak bisa jalan.
+    local function getGuide()
+        if workGuide then return workGuide end
+        pcall(function()
+            local es = RS:FindFirstChild("EconomySystem")
+            if not es then return end
+            local wg = es:FindFirstChild("WorkGuide")
+            if not wg then return end
+            workGuide = require(wg)
+        end)
+        return workGuide
+    end
+
+    local function invokeJob(cmd, arg, hasArg)
+        if not JobRequest then return end
+        pcall(function()
+            if hasArg then
+                if JobRequest:IsA("RemoteFunction") then
+                    JobRequest:InvokeServer(cmd, arg)
+                else
+                    JobRequest:FireServer(cmd, arg)
+                end
+            else
+                if JobRequest:IsA("RemoteFunction") then
+                    JobRequest:InvokeServer(cmd)
+                else
+                    JobRequest:FireServer(cmd)
+                end
+            end
+        end)
+    end
+
+    -- Sinyal "sampai" yang dipakai script asli: bukan cuma jarak,
+    -- tapi atribut shift yang berubah (tasks / earnings).
+    local function shiftTasks()
+        local ok, v = pcall(function()
+            return tonumber(LP:GetAttribute("JobShiftTasks")) or 0
+        end)
+        return ok and v or 0
+    end
+
+    local function shiftEarnings()
+        local ok, v = pcall(function()
+            return tonumber(LP:GetAttribute("JobShiftEarnings")) or 0
+        end)
+        return ok and v or 0
+    end
+
+    -- JobShiftNote dipakai modul asli untuk mode "reload" (depot):
+    -- catatan berubah + mengandung "parcel" == titik depot selesai.
+    local function shiftNote()
+        local ok, v = pcall(function()
+            return tostring(LP:GetAttribute("JobShiftNote") or "")
+        end)
+        return ok and v or ""
+    end
+
+    -- WorkGuide.Snapshot() = rute resmi (Target + Points + Label).
+    -- Dipakai untuk: (a) tahu target berubah, (b) verifikasi titik.
+    local function snapshot()
+        local wg = getGuide()
+        if not wg or type(wg.Snapshot) ~= "function" then return nil end
+        local ok, snap = pcall(wg.Snapshot)
+        if ok and type(snap) == "table" then return snap end
+        return nil
+    end
+
+    local function popNext()
+        while #queue > 0 do
+            local e = table.remove(queue, 1)
+            -- "reload" = kembali ke depot ambil paket. Modul asli TIDAK
+            -- pernah melewati ini; justru ini salah satu target tugas.
+            guide.gen = guide.gen + 1
+            guide.target = e.target
+            guide.label = e.label
+            guide.isReload = e.isReload
+            guide.isDepot = e.isDepot or e.isReload
+            guide.done = false
+            guide.attempted = false
+            guide.atPoint = false
+            retryCount = 0
+            -- baseline untuk mendeteksi "sampai" (cara script asli)
+            guide.tasks0 = shiftTasks()
+            guide.earn0 = shiftEarnings()
+            guide.note0 = shiftNote()
+            status("> " .. e.label .. (guide.isDepot and " (depot)" or ""))
+            return true
+        end
+        guide.target = nil
+        guide.label = ""
+        guide.isReload = false
+        guide.isDepot = false
+        guide.done = false
+        return false
+    end
+
+    -- Y titik tujuan: aturan dari modul asli (KCMuVDVu)
+    local function targetY(pt, refY)
+        if pt and pt.Y > 20 then return pt.Y end
+        return (refY or 0) - 3.0
+    end
+
+    -- gerak: teleport / tween (pengganti jalan kaki di script asli)
+    local function travel(destPos)
+        local char = LP.Character
+        if not char then return false end
+        local rp = char:FindFirstChild("HumanoidRootPart")
+        local hum = char:FindFirstChildOfClass("Humanoid")
+        if not rp or not hum or hum.Health <= 0 then return false end
+        pcall(function() if hum.Sit then hum.Sit = false end end)
+
+        local saved = {}
+        for _, p in ipairs(char:GetDescendants()) do
+            if p:IsA("BasePart") then
+                saved[p] = p.CanCollide
+                p.CanCollide = false
+            end
+        end
+        local wasAnchored = rp.Anchored
+        rp.Anchored = true
+
+        local ok = pcall(function()
+            if shared.mode == "instant" then
+                rp.CFrame = CFrame.new(destPos)
+            else
+                local dist = (destPos - rp.Position).Magnitude
+                local spd = math.max(30, shared.speed)
+                local dur = math.clamp(dist / spd, 0.2, 12)
+                local tw = TweenService:Create(rp,
+                    TweenInfo.new(dur, Enum.EasingStyle.Linear),
+                    { CFrame = CFrame.new(destPos) })
+                tw:Play()
+                tw.Completed:Wait()
+            end
+        end)
+
+        task.wait()
+        pcall(function() rp.AssemblyLinearVelocity = Vector3.zero end)
+        rp.Anchored = wasAnchored
+        for p, v in pairs(saved) do
+            if p and p.Parent then p.CanCollide = v end
+        end
+        return ok
+    end
+
+    local function retryOffset(i)
+        local idx = (i % #BOB_Y) + 1
+        return Vector3.new(
+            (math.random() * 2 - 1) * 0.5,
+            BOB_Y[idx],
+            (math.random() * 2 - 1) * 0.5)
+    end
+
+    function Delivery.start()
+        if not JobRequest then
+            status("JobRequest tidak ada")
+            return
+        end
+        if tick() - guide.lastStart < 4 then return end
+        guide.lastStart = tick()
+        status("Mulai shift Delivery...")
+        D.claiming = true
+        invokeJob("TeleportToWork", "Delivery", true)
+        task.wait(1.2)
+        invokeJob("ClockIn", "Delivery", true)
+        guide.lastSeen = tick()
+        guide.lastProgress = tick()
+        guide.inShift = true
+        queue = {}
+        guide.target = nil
+        guide.done = false
+        guide.isReload = false
+        guide.isDepot = false
+        depotPos = nil
+        retryCount = 0
+        holdUntil = 0
+        ignoreShiftEndedUntil = tick() + 4
+
+        status("Claim shift... " .. tostring(D.claimDelay) .. "s")
+        task.wait(D.claimDelay)
+        D.claiming = false
+    end
+
+    function Delivery.stop()
+        if ending then return end
+        ending = true
+        status("ClockOut...")
+        invokeJob("ClockOut", nil, true)
+        task.wait(0.5)
+        guide.inShift = false
+        guide.target = nil
+        guide.done = false
+        guide.isReload = false
+        guide.isDepot = false
+        depotPos = nil
+        retryCount = 0
+        D.claiming = false
+        ending = false
+    end
+
+    -- Dipanggil dari JobEvent
+    function Delivery.onEvent(data)
+        if type(data) ~= "table" then return end
+        local t = data.Type
+
+        if t == "Guide" and data.Target then
+            local lbl = data.Label or ""
+            local low = string.lower(lbl)
+            local tgt = data.Target
+            local isReload = string.find(low, "reload", 1, true) ~= nil
+            local isDepot = false
+            if not isReload then
+                if depotPos and (tgt - depotPos).Magnitude <= 12 then
+                    isDepot = true
+                elseif string.find(low, "parcel co", 1, true) then
+                    isDepot = true
+                end
+            end
+            queue[#queue + 1] = {
+                target = tgt, label = lbl,
+                isReload = isReload, isDepot = isDepot,
+            }
+            guide.lastSeen = tick()
+            guide.lastProgress = tick()
+            if guide.target == nil and tick() >= holdUntil then
+                popNext()
+            end
+
+        elseif t == "DeliveryRoute" then
+            if data.Depot then depotPos = data.Depot end
+            guide.lastProgress = tick()
+
+        elseif t == "Delivered" then
+            guide.done = true
+            guide.lastProgress = tick()
+            holdUntil = tick() + D.postDelay
+            status("OK Terkirim (" .. tostring(data.Grade) .. ")")
+
+        elseif t == "ShiftStarted" then
+            guide.inShift = true
+            guide.lastProgress = tick()
+            if not D.claiming then status("Shift aktif") end
+
+        elseif t == "ShiftEnded" then
+            if tick() < ignoreShiftEndedUntil then return end
+            guide.inShift = false
+            guide.target = nil
+            guide.done = false
+            local s = data.Summary or {}
+            status("Shift berakhir - " .. tostring(s.JobName or "Delivery"))
+        end
+    end
+
+    -- Satu putaran kerja. Dipanggil dari loop utama hub.
+    function Delivery.step()
+        if not D.enabled or D.claiming then return false end
+        if tick() < holdUntil then return false end
+
+        if guide.done or guide.target == nil then
+            popNext()
+        end
+        if not guide.target or guide.done then return false end
+
+        -- Retry OFF: satu kali jalan saja, lalu tunggu sinyal server
+        -- (Delivered / atribut shift). Jangan teleport ulang terus-menerus.
+        if guide.attempted and not D.retryOn then
+            return false
+        end
+
+        local g = guide.gen
+        local tgt = guide.target
+        local char = LP.Character
+        local rp = char and char:FindFirstChild("HumanoidRootPart")
+        local refY = rp and rp.Position.Y or 0
+
+        local off
+        if guide.isDepot then
+            off = Vector3.new(
+                (math.random() * 2 - 1) * D.reloadNudge,
+                BOB_Y[(retryCount % #BOB_Y) + 1],
+                (math.random() * 2 - 1) * D.reloadNudge)
+        else
+            off = retryOffset(retryCount)
+        end
+
+        local pos = Vector3.new(tgt.X, targetY(tgt, refY) + D.baseY, tgt.Z) + off
+        if retryCount == 0 then
+            pos = Vector3.new(tgt.X, targetY(tgt, refY) + D.baseY, tgt.Z)
+        end
+
+        travel(pos)
+        guide.attempted = true
+
+        -- Aturan jarak dari modul asli: <= 3 stud (datar) = sudah di titik.
+        -- Ini juga yang menolong titik depot yang sering meleset sedikit.
+        local pp = char and char:FindFirstChild("HumanoidRootPart")
+        local flatD = math.huge
+        if pp then
+            flatD = Vector2.new(pp.Position.X - tgt.X, pp.Position.Z - tgt.Z).Magnitude
+        end
+        if flatD <= 3 then
+            guide.atPoint = true
+        end
+
+        -- "Sampai" menurut server: tasks/earnings berubah, ATAU rute
+        -- resmi (WorkGuide.Snapshot) mengganti target.
+        local arrived = false
+        if guide.tasks0 and shiftTasks() > guide.tasks0 then arrived = true end
+        if guide.earn0 and shiftEarnings() > guide.earn0 then arrived = true end
+        -- titik depot: catatan shift berubah dan menyebut parcel
+        if not arrived then
+            local note = shiftNote()
+            if note ~= guide.note0
+               and string.find(string.lower(note), "parcel", 1, true) then
+                arrived = true
+            end
+        end
+        if not arrived then
+            local snap = snapshot()
+            if snap and typeof(snap.Target) == "Vector3"
+               and (snap.Target - tgt).Magnitude > 3 then
+                arrived = true
+            end
+        end
+        if arrived then
+            guide.done = true
+            guide.lastProgress = tick()
+        end
+
+        -- Retry: kalau belum terdeteksi sampai, ulangi lagi setelah jeda.
+        -- retryOn OFF -> sekali coba, lalu tunggu sinyal Delivered dari server.
+        -- Termasuk titik depot: semuanya ikut retry (tidak ada pengecualian).
+        if guide.done or guide.gen ~= g or not D.enabled then
+            retryCount = 0
+            return true
+        end
+
+        if guide.atPoint then
+            -- sudah di titik tapi server belum menganggap sampai:
+            -- tunggu sebentar sebelum geser lagi.
+            task.wait(0.12)
+        end
+
+        if D.retryOn then
+            local w = math.max(0.01, D.retryInterval)
+            local t0 = tick()
+            while D.enabled and guide.gen == g and not guide.done
+                  and (tick() - t0) < w do
+                task.wait(0.02)
+            end
+            retryCount = retryCount + 1
+        end
+        return true
+    end
+
+    function Delivery.isRunning()
+        return guide.inShift and D.enabled
+    end
+
+    function Delivery.lastProgress()
+        return guide.lastProgress
+    end
+
+    function Delivery.cfg() return D end
+end
+
+-- ============================================================
+-- [3] MISC: FPS BOOST v2
+--   Tahap (berurutan, tiap tahap satu jenis beban):
+--     1) efek & cahaya : particle, beam, trail, decal, lampu,
+--                        Sky / Atmosphere / Clouds, efek post-processing
+--     2) material      : semua part jadi Plastic, tekstur dibuang,
+--                        SurfaceAppearance dihapus, MeshPart tanpa tekstur
+--     3) dekorasi      : part tanpa tabrakan disembunyikan
+--     4) terrain       : dekorasi terrain & langit dibersihkan
+--     5) aksesori karakter
+--   Setelah itu SCAN LOOP ringan jalan terus selama toggle ON, supaya
+--   objek yang baru muncul / muncul lagi setelah re-render ikut kena.
+--   Tidak pernah menolak: dinyalakan ulang kapan saja selalu jalan.
+--   Part yang bisa ditabrak (lantai/jalan/dinding) TIDAK disembunyikan
+--   agar karakter tetap jalan dan raycast market/delivery tidak rusak.
+-- ============================================================
+local Boost = {}
+-- AntiLag dideklarasikan setelah Boost, tapi Boost.stop() perlu memanggilnya.
+-- Forward declaration supaya referensinya valid (bukan nil).
+local AntiLag
+do
+    local BOOST_CHUNK = 200
+    local SCAN_EVERY = 1.5         -- detik antar scan
+    local SCAN_BUDGET = 2500       -- maks objek baru diproses per scan
+    local running = false
+    local loopThread = nil
+    local known = setmetatable({}, { __mode = "k" })   -- sudah diproses
+
+    local function inCharacter(o)
+        for _, plr in ipairs(Players:GetPlayers()) do
+            local c = plr.Character
+            if c and o:IsDescendantOf(c) then return true end
+        end
+        return false
+    end
+
+    local EFFECT_CLASSES = {
+        ParticleEmitter = true, Smoke = true, Fire = true, Sparkles = true,
+        Beam = true, Trail = true, PointLight = true, SpotLight = true,
+        SurfaceLight = true, Decal = true, Texture = true,
+        Sky = true, Atmosphere = true, Clouds = true,
+        BlurEffect = true, BloomEffect = true, SunRaysEffect = true,
+        DepthOfFieldEffect = true, ColorCorrectionEffect = true,
+        Highlight = true, SelectionBox = true, SelectionSphere = true,
+    }
+
+    local function killFx(o)
+        local cls = o.ClassName
+        if not EFFECT_CLASSES[cls] then return end
+        if cls == "Decal" or cls == "Texture" then
+            pcall(function() o.Transparency = 1 end)
+        elseif cls == "SelectionBox" or cls == "SelectionSphere" then
+            pcall(function() o.Visible = false end)
+        elseif cls == "Sky" then
+            pcall(function()
+                o.SkyboxBk = "rbxasset://textures/sky/sky512_bk.tex"
+                o.SkyboxDn = "rbxasset://textures/sky/sky512_dn.tex"
+                o.SkyboxFt = "rbxasset://textures/sky/sky512_ft.tex"
+                o.SkyboxLf = "rbxasset://textures/sky/sky512_lf.tex"
+                o.SkyboxRt = "rbxasset://textures/sky/sky512_rt.tex"
+                o.SkyboxUp = "rbxasset://textures/sky/sky512_up.tex"
+                o.StarCount = 0
+                o.SunAngularSize = 0
+                o.MoonAngularSize = 0
+                o.CelestialBodiesShown = false
+            end)
+        elseif cls == "Atmosphere" then
+            pcall(function() o.Density = 0; o.Haze = 0 end)
+        elseif cls == "Clouds" then
+            pcall(function() o.Enabled = false; o.Cover = 0; o.Density = 0 end)
+        else
+            pcall(function() o.Enabled = false end)
+        end
+    end
+
+    local function flatten(o, keepLook)
+        if o:IsA("BasePart") then
+            pcall(function()
+                o.Material = Enum.Material.Plastic
+                o.Reflectance = 0
+                o.CastShadow = false
+            end)
+            if o:IsA("MeshPart") and not keepLook then
+                pcall(function() o.TextureID = "" end)
+            end
+            pcall(function()
+                local sa = o:FindFirstChildOfClass("SurfaceAppearance")
+                if sa then sa:Destroy() end
+            end)
+        elseif o.ClassName == "SpecialMesh" then
+            pcall(function() o.TextureId = "" end)
+        end
+    end
+
+    -- Nama model/objek yang dipakai job & skill. Objek ini TIDAK boleh
+    -- dihilangkan/di-transparankan, karena dipakai raycast/interaksi.
+    local KEEP_WORDS = {
+        "easel", "fridge", "refrigerator", "stove", "range", "oven", "counter",
+        "sink", "toilet", "shower", "bed", "sofa", "chair", "stool", "seat",
+        "computer", "bookcase", "bookshelf", "piano", "guitar", "drum", "violin",
+        "easel", "gym", "yogamat", "pans", "slots", "orders", "beds", "wraps",
+        "till", "florist", "diner", "market", "spill", "cart", "mop", "bucket",
+        "fish", "fishing", "water", "pier", "bakery", "clerk", "register",
+        "parcel", "depot", "door", "stairs", "ladder", "floor", "wall",
+    }
+
+    local function isKept(o)
+        local name = string.lower(tostring(o.Name))
+        for _, w in ipairs(KEEP_WORDS) do
+            if string.find(name, w, 1, true) then return true end
+        end
+        -- part di dalam model penting juga ikut disimpan
+        local p = o.Parent
+        local depth = 0
+        while p and depth < 4 do
+            local pn = string.lower(tostring(p.Name))
+            for _, w in ipairs(KEEP_WORDS) do
+                if string.find(pn, w, 1, true) then return true end
+            end
+            p = p.Parent
+            depth = depth + 1
+        end
+        return false
+    end
+
+    -- Sembunyikan HANYA secara visual (invisible), tidak dihapus dan
+    -- tidak mematikan CanCollide, supaya job/skill tetap bisa memakai
+    -- objeknya.
+    local function vanish(o)
+        if not o:IsA("BasePart") then return end
+        if inCharacter(o) then return end
+        if o.CanCollide then return end          -- pijakan tetap terlihat
+        if isKept(o) then return end             -- objek penting tetap terlihat
+        pcall(function()
+            if o.Transparency < 1 then o.Transparency = 1 end
+            o.CastShadow = false
+        end)
+    end
+
+    -- satu objek: tahap efek + material (sekali saja)
+    local function boostOne(o)
+        if known[o] then return false end
+        known[o] = true
+        local keep = o:IsA("BasePart") and isKept(o) or false
+        killFx(o)
+        flatten(o, keep)
+        vanish(o)
+        return true
+    end
+
+    local function boostLighting()
+        local L = game:GetService("Lighting")
+        pcall(function()
+            L.GlobalShadows = false
+            L.ShadowSoftness = 0
+            L.Brightness = 1
+            L.EnvironmentDiffuseScale = 0
+            L.EnvironmentSpecularScale = 0
+            L.Ambient = Color3.fromRGB(120, 120, 120)
+            L.OutdoorAmbient = Color3.fromRGB(170, 170, 170)
+            L.FogEnd = 100000
+        end)
+    end
+
+    -- Terrain: dekorasi & efek air dimatikan (bukan Part).
+    -- Voxel TIDAK dihapus permanen: fitur fishing butuh air, dan ClearRegion
+    -- tidak bisa dikembalikan. Jadi cukup dekorasi/ombak yang dimatikan.
+    local function stripTerrain()
+        local ok, terr = pcall(function()
+            return workspace:FindFirstChildOfClass("Terrain")
+        end)
+        if not ok or not terr then return end
+        pcall(function()
+            terr.Decoration = false
+            terr.WaterWaveSize = 0
+            terr.WaterWaveSpeed = 0
+            terr.WaterReflectance = 0
+        end)
+    end
+
+    local function stripAccessories()
+        for _, plr in ipairs(Players:GetPlayers()) do
+            local char = plr.Character
+            if char then
+                local hum = char:FindFirstChildOfClass("Humanoid")
+                if hum then pcall(function() hum:RemoveAccessories() end) end
+                for _, c in ipairs(char:GetChildren()) do
+                    if c:IsA("Accessory") or c:IsA("Hat") then
+                        pcall(function() c:Destroy() end)
+                    end
+                end
+            end
+        end
+    end
+
+    -- Satu kali saja: boost dijalankan saat toggle ON, lalu selesai.
+    -- Tidak ada scan loop / listener yang berjalan terus - itu yang
+    -- membuat game freeze dan job (delivery/market) ikut berhenti.
+    local function startLoop() end
+    local function stopLoop() end
+
+    function Boost.run(onStatus)
+        local function say(s) if onStatus then pcall(onStatus, s) end end
+        shared.boostOn = true
+        startLoop()
+
+        if running then
+            say("BOOST: sudah aktif, scan loop tetap jalan")
+            return
+        end
+        -- permintaan: JANGAN menolak saat dipanggil ulang. Kalau sudah
+        -- pernah di-boost, tetap jalankan tahap penuh (objek baru ikut).
+        running = true
+
+        say("BOOST 1/5: efek & cahaya")
+        known = setmetatable({}, { __mode = "k" })
+        boostLighting()
+        local all = {}
+        pcall(function() all = workspace:GetDescendants() end)
+        pcall(function()
+            local L = game:GetService("Lighting")
+            for _, d in ipairs(L:GetDescendants()) do all[#all + 1] = d end
+        end)
+        local total = #all
+        task.wait()
+
+        for i = 1, total do
+            boostOne(all[i])
+            if i % BOOST_CHUNK == 0 then
+                say(string.format("BOOST 1/5 %d / %d", i, total))
+                task.wait()
+            end
+        end
+
+        say("BOOST 2/5: menyamakan material")
+        for i = 1, total do
+            flatten(all[i])
+            if i % BOOST_CHUNK == 0 then
+                say(string.format("BOOST 2/5 %d / %d", i, total))
+                task.wait()
+            end
+        end
+
+        say("BOOST 3/5: terrain & langit")
+        pcall(stripTerrain)
+
+        say("BOOST 4/5: aksesori karakter")
+        pcall(stripAccessories)
+
+        shared.boosted = true
+        running = false
+        say("BOOST 5/5: selesai - scan loop aktif")
+    end
+
+    function Boost.stop()
+        shared.boostOn = false
+        stopLoop()
+        -- Anti Lag (kalau masih ON) ambil alih blok tekstur/mesh sendiri
+        if shared.antiLag and AntiLag and AntiLag.onBoostStopped then
+            pcall(AntiLag.onBoostStopped)
+        end
+    end
+end
+
+-- ============================================================
+-- ANTI-AFK
+-- Sumber: roburbia_mod_core.obf.luau (deobfuscated)
+--   Idled -> pulse VirtualUser (klik kanan di kamera) + keepalive
+--   berkala, supaya Roblox tidak menendang karena idle 20 menit.
+-- ============================================================
+local AntiAFK = {}
+do
+    local enabled = false
+    local conn = nil
+    local lastPulse = 0
+    local gen = 0
+
+    local function pulse()
+        if not enabled then return end
+        local now = os.clock()
+        if now - lastPulse < 1.5 then return end
+        lastPulse = now
+        pcall(function()
+            local vu = game:GetService("VirtualUser")
+            local cam = workspace.CurrentCamera
+            local cf = (cam and cam.CFrame) or CFrame.new()
+            vu:CaptureController()
+            vu:ClickButton2(Vector2.new())
+            task.spawn(function()
+                pcall(function()
+                    vu:Button2Down(Vector2.new(0, 0), cf)
+                    task.wait(0.05)
+                    vu:Button2Up(Vector2.new(0, 0), cf)
+                end)
+            end)
+        end)
+    end
+
+    function AntiAFK.setOn(on)
+        enabled = on and true or false
+        shared.antiAfk = enabled
+        if conn then pcall(function() conn:Disconnect() end); conn = nil end
+        if not enabled then return end
+        conn = LP.Idled:Connect(function() pulse() end)
+        pulse()
+        gen = gen + 1
+        local myGen = gen
+        task.spawn(function()
+            while enabled and myGen == gen do
+                task.wait(60)
+                if enabled and myGen == gen then pulse() end
+            end
+        end)
+    end
+
+end
+
+-- ============================================================
+-- CAM LOCK: kamera dikunci di satu titik (langit, menghadap bawah)
+-- seperti freecam, tapi tidak ikut gerakan avatar.
+-- ============================================================
+local CamLock = {}
+do
+    local active = false
+    local saved = nil          -- { camType, cf, subject, target }
+
+    -- titik kunci ditentukan SEKALI saat cam lock dinyalakan,
+    -- lalu tidak pernah berubah walau avatar berjalan/teleport.
+    local lockedCF = nil
+
+    local function apply()
+        local cam = workspace.CurrentCamera
+        if not cam or not lockedCF then return end
+        pcall(function()
+            cam.CameraType = Enum.CameraType.Scriptable
+            cam.CFrame = lockedCF
+        end)
+    end
+
+    local function saveCam()
+        if saved then return end
+        local cam = workspace.CurrentCamera
+        if not cam then return end
+        local ok, st = pcall(function()
+            return { camType = cam.CameraType, cf = cam.CFrame,
+                     subject = cam.CameraSubject }
+        end)
+        if ok then saved = st end
+    end
+
+    local function makeLockedCF()
+        local ch = LP.Character
+        local root = ch and ch:FindFirstChild("HumanoidRootPart")
+        local base = root and root.Position or Vector3.new(0, 0, 0)
+        -- di langit, menghadap lurus ke bawah ke titik awal
+        local pos = Vector3.new(base.X, base.Y + 80, base.Z)
+        return CFrame.lookAt(pos, Vector3.new(base.X, base.Y, base.Z))
+    end
+
+    local conn = nil
+    function CamLock.setOn(on)
+        if on == active then return end
+        active = on
+        shared.camLock = on
+        if on then
+            saveCam()
+            lockedCF = makeLockedCF()
+            apply()
+            -- kunci tiap frame: kamera tetap di titik walau avatar bergerak
+            if not conn then
+                conn = RunService.RenderStepped:Connect(function()
+                    if active then apply() end
+                end)
+            end
+        else
+            if conn then
+                pcall(function() conn:Disconnect() end)
+                conn = nil
+            end
+            if saved then
+                local cam = workspace.CurrentCamera
+                if cam then
+                    pcall(function()
+                        cam.CameraType = saved.camType
+                        cam.CFrame = saved.cf
+                        cam.CameraSubject = saved.subject
+                    end)
+                end
+                saved = nil
+            end
+            lockedCF = nil
+        end
+    end
+
+    function CamLock.isOn() return active end
+end
+-- ============================================================
+-- [3g] ANTI LAG
+--   Berdasarkan hasil scan lapangan (laporlag.txt):
+--     TEX  4357 unik / 94.960 instance   <-- beban terbesar
+--     MESH 11.584 unik / 37.823 instance
+--     SOUND 144 unik / 1.040 instance
+--     ANIM  28 unik / 240 instance
+--   Yang membunuh FPS adalah TEKSTUR + MESH (WallPaint saja
+--   ~43.000 instance, SurfaceAppearance ribuan), bukan animasi.
+--   Karena itu tekstur/mesh diblok dulu; animasi opsional.
+--
+--   Cara kerja:
+--     - SWEEP awal bertahap (tidak freeze) saat toggle dinyalakan
+--     - DescendantAdded: objek baru LANGSUNG diproses, jadi saat
+--       teleport delivery / pindah area, asset baru ikut diblok
+--     - LOOP PENJAGA tiap beberapa detik sebagai jaring pengaman
+--     - OFF: semua nilai asli dikembalikan
+--
+--   Yang TIDAK disentuh: CanCollide, atribut job, remote, Humanoid,
+--   Animator:LoadAnimation, objek job penting (KEEP_WORDS), dan
+--   part yang bisa ditabrak (lantai/jalan/dinding).
+-- ============================================================
+AntiLag = {}
+do
+    local AL = {
+        on = false,
+        tex = true,
+        mesh = true,
+        sound = true,
+        anim = false,       -- default OFF (lihat catatan di UI)
+    }
+
+    -- tabel simpanan pakai weak-key: objek yang di-stream keluar tidak
+    -- menahan memori saat Anti Lag menyala lama.
+    local saved = {
+        decal = setmetatable({}, { __mode = "k" }),
+        surface = setmetatable({}, { __mode = "k" }),
+        meshPart = setmetatable({}, { __mode = "k" }),
+        specialMesh = setmetatable({}, { __mode = "k" }),
+        sound = setmetatable({}, { __mode = "k" }),
+    }
+    local connAdded = nil
+    local guardThread = nil
+    local handled = setmetatable({}, { __mode = "k" })
+    -- daftar objek yang sudah diblok, untuk re-apply berkala (cursor).
+    -- weak value: objek yang di-stream keluar tidak menahan memori.
+    local touched = setmetatable({}, { __mode = "v" })
+    local tcount = 0
+    local cursor = 0
+    local stats = { tex = 0, mesh = 0, sound = 0, anim = 0 }
+
+    local function log(s)
+        if AntiLag.onStatus then pcall(AntiLag.onStatus, s) end
+    end
+
+    local function inCharacter(o)
+        local ch = LP.Character
+        if not ch then return false end
+        local ok, res = pcall(function() return o:IsDescendantOf(ch) end)
+        return ok and res
+    end
+
+    -- Nama objek yang dipakai job & skill: jangan dihilangkan.
+    local KEEP_WORDS = {
+        "easel", "fridge", "refrigerator", "stove", "range", "oven", "counter",
+        "sink", "toilet", "shower", "bed", "sofa", "chair", "stool", "seat",
+        "computer", "bookcase", "bookshelf", "piano", "guitar", "drum", "violin",
+        "gym", "yogamat", "pans", "slots", "orders", "beds", "wraps",
+        "till", "florist", "diner", "market", "spill", "cart", "mop", "bucket",
+        "fish", "fishing", "water", "pier", "bakery", "clerk", "register",
+        "parcel", "depot", "door", "stairs", "ladder", "floor", "wall",
+    }
+
+    local function isKept(o)
+        local function hit(inst)
+            if not inst then return false end
+            local n = inst.Name
+            if n == nil then return false end
+            n = string.lower(tostring(n))
+            for _, w in ipairs(KEEP_WORDS) do
+                if string.find(n, w, 1, true) then return true end
+            end
+            return false
+        end
+        if hit(o) then return true end
+        local p, depth = o.Parent, 0
+        while p and depth < 3 do
+            if hit(p) then return true end
+            p, depth = p.Parent, depth + 1
+        end
+        return false
+    end
+
+    -- ---------- TEXTURE ----------
+    local function killTexture(o)
+        local cls = o.ClassName
+        if cls == "Decal" or cls == "Texture" then
+            if handled[o] then return end
+            handled[o] = true
+            local ok, tr = pcall(function() return o.Transparency end)
+            saved.decal[o] = ok and tr or 0
+            pcall(function() o.Transparency = 1 end)
+            stats.tex = stats.tex + 1
+        elseif cls == "SurfaceAppearance" then
+            -- tidak punya Transparency: kosongkan map-nya (simpan asli)
+            if handled[o] then return end
+            handled[o] = true
+            local rec = {}
+            for _, p in ipairs({ "ColorMap", "NormalMap", "RoughnessMap",
+                                 "MetalnessMap", "EmissiveMaskContent" }) do
+                local ok, v = pcall(function() return o[p] end)
+                if ok then rec[p] = v end
+            end
+            saved.surface[o] = rec
+            pcall(function()
+                o.ColorMap = ""
+                o.NormalMap = ""
+                o.RoughnessMap = ""
+                o.MetalnessMap = ""
+            end)
+            stats.tex = stats.tex + 1
+        end
+    end
+
+    -- ---------- MESH ----------
+    local function killMesh(o)
+        if o:IsA("MeshPart") then
+            if inCharacter(o) then return end
+            if handled[o] then return end
+            if o.CanCollide then return end       -- lantai/jalan tetap terlihat
+            if isKept(o) then return end          -- objek job tetap terlihat
+            handled[o] = true
+            local rec = {}
+            local ok1, tr = pcall(function() return o.Transparency end)
+            rec.tr = ok1 and tr or 0
+            local ok2, tx = pcall(function() return o.TextureID end)
+            rec.tex = ok2 and tx or ""
+            local ok3, sh = pcall(function() return o.CastShadow end)
+            rec.shadow = ok3 and sh or true
+            saved.meshPart[o] = rec
+            pcall(function()
+                o.TextureID = ""
+                o.Transparency = 1
+                o.CastShadow = false
+            end)
+            -- buang SurfaceAppearance anaknya juga (map berat)
+            local sa = o:FindFirstChildOfClass("SurfaceAppearance")
+            if sa then pcall(killTexture, sa) end
+            stats.mesh = stats.mesh + 1
+        elseif o.ClassName == "SpecialMesh" then
+            if isKept(o) then return end
+            if handled[o] then return end
+            local parent = o.Parent
+            if parent and parent:IsA("BasePart") and parent.CanCollide then return end
+            handled[o] = true
+            local ok, sc = pcall(function() return o.Scale end)
+            saved.specialMesh[o] = (ok and sc) or Vector3.new(1, 1, 1)
+            pcall(function() o.Scale = Vector3.new(0.001, 0.001, 0.001) end)
+            stats.mesh = stats.mesh + 1
+        end
+    end
+
+    -- ---------- SOUND ----------
+    -- Dimasukkan ke SoundGroup volume 0 (lihat muteOne). SoundId TIDAK
+    -- dihapus: game sering mengisi ulang SoundId pada instance yang sama,
+    -- jadi menghapusnya tidak berpengaruh dan justru merusak restore.
+    local muteOne   -- forward declaration (didefinisikan di bagian AUDIO)
+
+    local function killSound(o)
+        if not o:IsA("Sound") then return end
+        if handled[o] then return end
+        handled[o] = true
+        local okV, vol = pcall(function() return o.Volume end)
+        saved.sound[o] = { vol = (okV and vol) or 1 }
+        muteOne(o)
+        stats.sound = stats.sound + 1
+    end
+
+    -- ---------- ANIM ----------
+    -- Dua lapis:
+    --   1) script "Animate" karakter dimatikan (idle/walk/run berhenti)
+    --   2) SEMUA Animator (karakter, NPC, objek game) dipasangi
+    --      AnimationPlayed -> track langsung di-Stop(0). Ini menangkap
+    --      animasi custom game: ambil shift, lempar paket, dll.
+    -- LoadAnimation tidak disentuh: job/skills tetap bisa minta animasi,
+    -- hasilnya cuma tidak bergerak.
+    local savedAnimScripts = {}
+    local animWatch = setmetatable({}, { __mode = "k" })   -- Animator -> koneksi
+    local animConnPlr = nil
+
+    local function stopTracks(anim)
+        local ok, tracks = pcall(function() return anim:GetPlayingAnimationTracks() end)
+        if not ok or not tracks then return end
+        for _, tr in ipairs(tracks) do
+            pcall(function() tr:Stop(0) end)
+            stats.anim = stats.anim + 1
+        end
+    end
+
+    local function trackAll(anim)
+        pcall(stopTracks, anim)
+        if animWatch[anim] then return end
+        local ok, c = pcall(function()
+            return anim.AnimationPlayed:Connect(function(track)
+                if AL.on and AL.anim then pcall(function() track:Stop(0) end) end
+            end)
+        end)
+        if ok then animWatch[anim] = c end
+    end
+
+    local function unwatchAll()
+        for _, c in pairs(animWatch) do pcall(function() c:Disconnect() end) end
+        animWatch = setmetatable({}, { __mode = "k" })
+    end
+
+    -- sapu Animator di satu instance + seluruh turunannya
+    local function sweepAnimators(root)
+        if not root then return end
+        if root:IsA("Animator") then trackAll(root) end
+        local ok, list = pcall(function() return root:GetDescendants() end)
+        if not ok or not list then return end
+        for _, d in ipairs(list) do
+            if d:IsA("Animator") then trackAll(d) end
+        end
+    end
+
+    local function animOn()
+        for _, plr in ipairs(Players:GetPlayers()) do
+            local ch = plr.Character
+            if ch then
+                for _, sc in ipairs(ch:GetChildren()) do
+                    if sc:IsA("BaseScript") and sc.Name == "Animate" and sc.Enabled then
+                        savedAnimScripts[sc] = true
+                        pcall(function() sc.Enabled = false end)
+                    end
+                end
+                sweepAnimators(ch)
+            end
+        end
+        -- Animator di workspace (NPC / objek game) TIDAK disapu di sini:
+        -- workspace:GetDescendants() = 90.000+ objek. Animator baru di
+        -- workspace otomatis tertangkap lewat antrian DescendantAdded.
+        if not animConnPlr then
+            animConnPlr = Players.PlayerAdded:Connect(function(plr)
+                plr.CharacterAdded:Connect(function(ch)
+                    if not (AL.on and AL.anim) then return end
+                    task.wait(0.4)
+                    if not (AL.on and AL.anim) then return end
+                    for _, sc in ipairs(ch:GetChildren()) do
+                        if sc:IsA("BaseScript") and sc.Name == "Animate" then
+                            savedAnimScripts[sc] = true
+                            pcall(function() sc.Enabled = false end)
+                        end
+                    end
+                    sweepAnimators(ch)
+                end)
+            end)
+        end
+    end
+
+    local function animOff()
+        for sc in pairs(savedAnimScripts) do
+            pcall(function() if sc and sc.Parent then sc.Enabled = true end end)
+        end
+        savedAnimScripts = {}
+        unwatchAll()
+        if animConnPlr then
+            pcall(function() animConnPlr:Disconnect() end)
+            animConnPlr = nil
+        end
+    end
+
+    -- ---------- AUDIO ----------
+    -- SoundId="" saja TIDAK cukup: game mengisi ulang SoundId pada instance
+    -- sound yang dipakai ulang, jadi suara tombol/koin/kirim paket kembali.
+    -- Solusi tahan: semua Sound dimasukkan ke SoundGroup yang volume-nya 0.
+    -- Hasilnya tidak ada audio sama sekali, tanpa menyentuh SoundId, dan
+    -- objek yang dipakai ulang tetap diam.
+    local muteGroup = nil
+    local savedGroups = setmetatable({}, { __mode = "k" })
+
+    local function ensureMuteGroup()
+        if muteGroup and muteGroup.Parent then return muteGroup end
+        local ss = game:GetService("SoundService")
+        local g = ss:FindFirstChild("ZHX_Mute")
+        if not g then
+            g = Instance.new("SoundGroup")
+            g.Name = "ZHX_Mute"
+            pcall(function() g.Volume = 0 end)
+            g.Parent = ss
+        end
+        pcall(function() g.Volume = 0 end)
+        muteGroup = g
+        return g
+    end
+
+    muteOne = function(o)
+        if not o:IsA("Sound") then return end
+        local g = ensureMuteGroup()
+        if not g then return end
+        if savedGroups[o] == nil then
+            local ok, cur = pcall(function() return o.SoundGroup end)
+            savedGroups[o] = ok and cur or false
+        end
+        pcall(function()
+            if o.SoundGroup ~= g then o.SoundGroup = g end
+            if o.Playing then o.Playing = false end
+            if o.Volume > 0 then o.Volume = 0 end
+        end)
+    end
+
+    local function unmuteAll()
+        for o, prev in pairs(savedGroups) do
+            pcall(function()
+                if o and o.Parent then
+                    o.SoundGroup = (prev ~= false and prev) or nil
+                end
+            end)
+        end
+        savedGroups = setmetatable({}, { __mode = "k" })
+        if muteGroup then
+            pcall(function() muteGroup:Destroy() end)
+            muteGroup = nil
+        end
+        -- juga kembalikan volume sound yang tadi dipaksa 0
+        for o, rec in pairs(saved.sound) do
+            pcall(function()
+                if o and o.Parent then o.Volume = rec.vol end
+            end)
+        end
+    end
+
+    -- watchdog audio: TANPA GetDescendants. Hanya menyentuh Sound yang
+    -- sudah tercatat di savedGroups (weak key, jadi tidak menahan memori).
+    local audioThread = nil
+    local function startAudioWatch()
+        if audioThread then return end
+        audioThread = task.spawn(function()
+            while AL.on and AL.sound do
+                task.wait(0.8)
+                if not (AL.on and AL.sound) then break end
+                pcall(function()
+                    for o in pairs(savedGroups) do
+                        if o and o.Parent and o.Playing then muteOne(o) end
+                    end
+                end)
+            end
+            audioThread = nil
+        end)
+    end
+
+
+    -- skipVisual: dipakai HANYA saat sapuan awal ketika FPS Boost sudah
+    -- menyapu seluruh map. Tanpa ini, anti lag mengulang 94.000 objek yang
+    -- sudah dibersihkan Boost - itu yang membuat dua fitur ini saling
+    -- menambah beban saat dinyalakan bersama.
+    -- Objek BARU tetap diproses penuh: Boost cuma sekali jalan, jadi
+    -- objek yang muncul belakangan justru Anti Lag yang menanganinya.
+    local function process(o, skipVisual)
+        local was = handled[o]
+        if AL.tex and not skipVisual then killTexture(o) end
+        if AL.mesh and not skipVisual then killMesh(o) end
+        if AL.sound then killSound(o) end
+        if AL.anim and o:IsA("Animator") then trackAll(o) end
+        if not was and handled[o] then
+            tcount = tcount + 1
+            touched[tcount] = o
+        end
+    end
+
+    -- ---------- SWEEP bertahap ----------
+    local function sweep(list, onStatus, tag, skipVisual)
+        local total = #list
+        for i = 1, total do
+            pcall(process, list[i], skipVisual)
+            if i % 400 == 0 then
+                if onStatus then
+                    pcall(onStatus, string.format("Anti Lag %s: %d / %d", tag or "",
+                        i, total))
+                end
+                task.wait()
+            end
+        end
+    end
+
+    local function allTargets()
+        local out = {}
+        local ok, ws = pcall(function() return workspace:GetDescendants() end)
+        if ok and ws then
+            for i = 1, #ws do out[#out + 1] = ws[i] end
+        end
+        pcall(function()
+            local ss = game:GetService("SoundService"):GetDescendants()
+            for i = 1, #ss do out[#out + 1] = ss[i] end
+        end)
+        pcall(function()
+            local pg = LP.PlayerGui:GetDescendants()
+            for i = 1, #pg do out[#pg + 1] = pg[i] end
+        end)
+        pcall(function()
+            local L = game:GetService("Lighting"):GetDescendants()
+            for i = 1, #L do out[#L + 1] = L[i] end
+        end)
+        return out
+    end
+
+    -- ---------- LOOP PENJAGA ----------
+    -- Tidak memakai workspace:GetDescendants() berulang: pola itu yang
+    -- dulu membekukan game. Cukup re-apply properti ke objek yang sudah
+    -- tercatat (rotating cursor), plus DescendantAdded untuk objek baru.
+    local function reapply(o)
+        local cls = o.ClassName
+        if cls == "Decal" or cls == "Texture" then
+            pcall(function() if o.Transparency < 1 then o.Transparency = 1 end end)
+        elseif cls == "SurfaceAppearance" then
+            pcall(function()
+                if o.ColorMap ~= "" then o.ColorMap = "" end
+                if o.NormalMap ~= "" then o.NormalMap = "" end
+                if o.RoughnessMap ~= "" then o.RoughnessMap = "" end
+                if o.MetalnessMap ~= "" then o.MetalnessMap = "" end
+            end)
+        elseif cls == "MeshPart" then
+            pcall(function()
+                if o.TextureID ~= "" then o.TextureID = "" end
+                if o.Transparency < 1 then o.Transparency = 1 end
+            end)
+        elseif cls == "SpecialMesh" then
+            pcall(function()
+                local s = o.Scale
+                if s.X > 0.01 then o.Scale = Vector3.new(0.001, 0.001, 0.001) end
+            end)
+        elseif o:IsA("Sound") then
+            -- jangan sentuh SoundId: cukup pastikan tetap di mute group
+            pcall(muteOne, o)
+        elseif cls == "Animator" and AL.anim then
+            trackAll(o)
+        end
+    end
+
+    -- ---------- ANTRIAN objek baru ----------
+    -- Satu antrian + satu worker. Tidak membuat thread per objek: saat
+    -- delivery teleport, ribuan objek muncul sekaligus dan task.defer per
+    -- objek justru menambah beban.
+    local queue = {}
+    local qhead, qtail = 1, 0
+    local worker = nil
+
+    local function enqueue(o)
+        qtail = qtail + 1
+        queue[qtail] = o
+    end
+
+    local function drain()
+        while AL.on do
+            if qhead > qtail then
+                task.wait(0.15)
+            else
+                local stop = qhead + 200
+                if stop > qtail then stop = qtail end
+                for i = qhead, stop do
+                    local o = queue[i]
+                    if o then pcall(process, o) end
+                    queue[i] = nil
+                end
+                qhead = stop + 1
+                if qhead > qtail then qhead, qtail = 1, 0 end
+                task.wait()
+            end
+        end
+        queue, qhead, qtail = {}, 1, 0
+        worker = nil
+    end
+
+    local function startWatch(onStatus)
+        if not connAdded then
+            -- handler hanya masuk antrian: tanpa pcall/process di dalam event
+            connAdded = game.DescendantAdded:Connect(function(o)
+                if AL.on then enqueue(o) end
+            end)
+        end
+        if not worker then worker = task.spawn(drain) end
+        if guardThread then return end
+        -- Laju dijaga SENGAJA rendah: ~150 properti per detik. Kalau dibuat
+        -- agresif (ribuan per detik), fitur ini jadi lebih berat daripada
+        -- tidak dipakai. Objek yang benar-benar baru sudah ditangani
+        -- DescendantAdded; loop ini hanya jaring pengaman.
+        guardThread = task.spawn(function()
+            local lastReport = 0
+            while AL.on do
+                task.wait(0.8)
+                if not AL.on then break end
+                local n = tcount
+                if n > 0 then
+                    local stop = cursor + 120
+                    if stop > n then stop = n end
+                    for i = cursor + 1, stop do
+                        local o = touched[i]
+                        if o and o.Parent then pcall(reapply, o) end
+                    end
+                    cursor = (stop >= n) and 0 or stop
+                end
+                local t = os.clock()
+                if onStatus and (t - lastReport) >= 3 then
+                    lastReport = t
+                    pcall(onStatus, string.format(
+                        "Anti Lag ON · tex %d · mesh %d · sound %d",
+                        stats.tex, stats.mesh, stats.sound))
+                end
+            end
+            guardThread = nil
+        end)
+    end
+
+    local function stopWatch()
+        if connAdded then
+            pcall(function() connAdded:Disconnect() end)
+            connAdded = nil
+        end
+    end
+
+    -- ---------- RESTORE ----------
+    -- keepVisual = true saat FPS Boost masih ON: visual JANGAN dikembalikan,
+    -- karena kalau dikembalikan berarti FPS Boost ikut dibatalkan.
+    local function restoreAll(keepVisual)
+        if not keepVisual then
+            for o, tr in pairs(saved.decal) do
+                pcall(function()
+                    if o and o.Parent then o.Transparency = tr end
+                end)
+            end
+
+            for o, rec in pairs(saved.surface) do
+                pcall(function()
+                    if o and o.Parent then
+                        for p, v in pairs(rec) do
+                            pcall(function() o[p] = v end)
+                        end
+                    end
+                end)
+            end
+
+            for o, rec in pairs(saved.meshPart) do
+                pcall(function()
+                    if o and o.Parent then
+                        o.TextureID = rec.tex
+                        o.Transparency = rec.tr
+                        o.CastShadow = rec.shadow
+                    end
+                end)
+            end
+
+            for o, sc in pairs(saved.specialMesh) do
+                pcall(function()
+                    if o and o.Parent then o.Scale = sc end
+                end)
+            end
+        end
+        saved.decal = setmetatable({}, { __mode = "k" })
+        saved.surface = setmetatable({}, { __mode = "k" })
+        saved.meshPart = setmetatable({}, { __mode = "k" })
+        saved.specialMesh = setmetatable({}, { __mode = "k" })
+
+        -- audio selalu dikembalikan: FPS Boost tidak menyentuh sound
+        pcall(unmuteAll)
+        saved.sound = setmetatable({}, { __mode = "k" })
+
+        handled = setmetatable({}, { __mode = "k" })
+        touched = setmetatable({}, { __mode = "v" })
+        tcount, cursor = 0, 0
+        stats.tex, stats.mesh, stats.sound, stats.anim = 0, 0, 0, 0
+    end
+
+    -- ---------- PUBLIC ----------
+    function AntiLag.setOn(on, onStatus)
+        on = on and true or false
+        if on == AL.on then return end
+        AL.on = on
+        shared.antiLag = on
+        if on then
+            log("Anti Lag ON: memblok asset...")
+            if AL.anim then pcall(animOn) end
+            if AL.sound then pcall(startAudioWatch) end
+            task.spawn(function()
+                -- Boost sudah menyapu visual seluruh map: lewati tekstur/mesh
+                -- di sapuan awal supaya tidak mengerjakan 94.000 objek dua kali.
+                local skipVisual = shared.boostOn == true
+                sweep(allTargets(), onStatus, "scan", skipVisual)
+                startWatch(onStatus)
+                if onStatus then
+                    pcall(onStatus, string.format(
+                        "Anti Lag ON · tex %d · mesh %d · sound %d%s",
+                        stats.tex, stats.mesh, stats.sound,
+                        skipVisual and " (visual: FPS Boost)" or ""))
+                end
+            end)
+        else
+            stopWatch()
+            pcall(animOff)
+            local keepVisual = shared.boostOn == true
+            restoreAll(keepVisual)
+            log(keepVisual and "Anti Lag OFF (visual tetap: FPS Boost ON)"
+                or "Anti Lag OFF: visual dikembalikan")
+            if onStatus then pcall(onStatus, "Anti Lag OFF") end
+        end
+    end
+
+    function AntiLag.cfg() return AL end
+    function AntiLag.stats() return stats end
+    function AntiLag.isOn() return AL.on end
+
+    -- Dipanggil FPS Boost saat dimatikan: kalau Anti Lag masih ON, dia
+    -- sekarang harus mengambil alih blok tekstur/mesh sendiri.
+    function AntiLag.onBoostStopped()
+        if not AL.on then return end
+        task.spawn(function()
+            sweep(allTargets(), nil, "ambil alih", false)
+        end)
+    end
+
+    function AntiLag.setAnim(on)
+        on = on and true or false
+        if on == AL.anim then return end
+        AL.anim = on
+        if not AL.on then return end
+        if on then
+            task.spawn(function() pcall(animOn) end)
+        else
+            pcall(animOff)
+        end
+    end
+end
+
+
+
+
+-- ============================================================
+-- [2] PART: AUTO MARKET v5.7
+-- Sumber logika: roburbia_mod_market.obf.luau (deobfuscated)
+--   - Spill: ReplicatedStorage.MarketJob.State.Spills
+--     atribut X, Z, Count, Clean (bitmask), Kind, Urgent
+--   - mask scrub = komplemen dari Clean (tidak ditebak)
+--   - Squirt hanya bila MarketConfig.Kinds[kind].Sticky
+--   - Remote: ReplicatedStorage.MarketJob.Remote
+--   - Y selalu raycast ke lantai (tidak pernah ke langit)
+-- ============================================================
+local Market = {}
+do
+    local M = {
+        enabled = false,
+        claimDelay = 2.5,      -- jeda setelah claim shift (detik)
+        delayPerSpot = 0,
+        settle = 0.12,
+        squirtWait = 0.3,
+        baseY = 3.0,
+        flyWait = false,
+        flyHeight = 120,
+        autoCart = true,
+        stickyKinds = {
+            ["Tomato sauce"] = true,
+            ["Cleanup call"] = true,
+        },
+    }
+    local state = {
+        shifted = false,
+        claiming = false,
+        taskDone = 0,
+        skip = {},
+        spillCleaned = 0,
+        cartDocked = 0,
+        sky = false,
+        parkBack = nil,
+    }
+    local FLOOR_Y = 349.2
+    local mcfg = nil
+
+    local function status(s)
+        Market.status = s
+        logLine("MARKET", s)
+    end
+    Market.status = "Siap"
+
+    local function myPos()
+        local r = LP.Character and LP.Character:FindFirstChild("HumanoidRootPart")
+        if not r then return Vector3.new(0, 0, 0) end
+        return r.Position
+    end
+
+    -- raycast lantai: Y tidak pernah ditebak
+    local rcParams = RaycastParams.new()
+    pcall(function() rcParams.FilterType = Enum.RaycastFilterType.Exclude end)
+    pcall(function()
+        if rcParams.FilterType ~= Enum.RaycastFilterType.Exclude then
+            rcParams.FilterType = Enum.RaycastFilterType.Blacklist
+        end
+    end)
+    rcParams.IgnoreWater = true
+
+    local function groundAt(x, z, fromY)
+        local ch = LP.Character
+        pcall(function()
+            rcParams.FilterDescendantsInstances = ch and { ch } or {}
+        end)
+        local top = (type(fromY) == "number") and fromY or 0
+        local ok, res = pcall(function()
+            return workspace:Raycast(Vector3.new(x, top, z), Vector3.new(0, -120, 0), rcParams)
+        end)
+        if ok and res then return res.Position.Y end
+        return nil
+    end
+
+    local function snapY(dest, refY)
+        local startAt = dest.Y
+        if type(refY) == "number" then startAt = math.min(dest.Y, refY) end
+        local gy = groundAt(dest.X, dest.Z, startAt + 6)
+        if gy then return Vector3.new(dest.X, gy + M.baseY, dest.Z) end
+        if type(refY) == "number" then return Vector3.new(dest.X, refY, dest.Z) end
+        return dest
+    end
+
+    local function goTo(dest)
+        local char = LP.Character
+        if not char then return false end
+        local rp = char:FindFirstChild("HumanoidRootPart")
+        local hum = char:FindFirstChildOfClass("Humanoid")
+        if not rp or not hum or hum.Health <= 0 then return false end
+        pcall(function() if hum.Sit then hum.Sit = false end end)
+
+        dest = snapY(dest, rp.Position.Y)
+        if shared.mode == "tween" then
+            local d = (dest - rp.Position).Magnitude
+            local t = math.clamp(d / math.max(20, shared.speed), 0.05, 2.5)
+            local tw = TweenService:Create(rp, TweenInfo.new(t, Enum.EasingStyle.Linear),
+                { CFrame = CFrame.new(dest) })
+            pcall(function() tw:Play() end)
+            pcall(function() tw.Completed:Wait() end)
+            return true
+        end
+        pcall(function() rp.CFrame = CFrame.new(dest) end)
+        return true
+    end
+
+    local function waitLanded(maxT)
+        local char = LP.Character
+        local hum = char and char:FindFirstChildOfClass("Humanoid")
+        local t0 = tick()
+        while tick() - t0 < (maxT or 0.6) do
+            if hum and hum.FloorMaterial ~= Enum.Material.Air then break end
+            task.wait(0.02)
+        end
+        task.wait(M.settle)
+    end
+
+    -- Fly Wait
+    local function anchorChar(on)
+        local ch = LP.Character
+        local rp = ch and ch:FindFirstChild("HumanoidRootPart")
+        if not rp then return end
+        pcall(function() rp.Anchored = on end)
+        local hum = ch:FindFirstChildOfClass("Humanoid")
+        if hum then pcall(function() hum.PlatformStand = on end) end
+    end
+
+    local function parkInSky()
+        local ch = LP.Character
+        local rp = ch and ch:FindFirstChild("HumanoidRootPart")
+        if not rp or state.sky then return false end
+        state.parkBack = rp.Position
+        local dest = Vector3.new(rp.Position.X, FLOOR_Y + M.flyHeight, rp.Position.Z)
+        if shared.mode == "tween" then
+            local tw = TweenService:Create(rp, TweenInfo.new(0.6, Enum.EasingStyle.Linear),
+                { CFrame = CFrame.new(dest) })
+            pcall(function() tw:Play() end)
+            pcall(function() tw.Completed:Wait() end)
+        else
+            pcall(function() rp.CFrame = CFrame.new(dest) end)
+        end
+        anchorChar(true)
+        state.sky = true
+        return true
+    end
+
+    local function leaveSky()
+        if not state.sky then return end
+        local ch = LP.Character
+        local rp = ch and ch:FindFirstChild("HumanoidRootPart")
+        if rp and state.parkBack then
+            pcall(function() rp.CFrame = CFrame.new(snapY(state.parkBack, nil)) end)
+        end
+        anchorChar(false)
+        state.sky = false
+        state.parkBack = nil
+    end
+
+    safe(function()
+        LP.CharacterAdded:Connect(function() state.sky = false end)
+    end, "market respawn")
+
+    local MarketRemote = findRemote("Remote", "MarketJob")
+    local ActiveRemote = findRemote("Active", "EconomySystem")
+
+    local function serverNow()
+        local ok, t = pcall(function() return workspace:GetServerTimeNow() end)
+        if ok and type(t) == "number" then return t end
+        return os.clock()
+    end
+
+    local function fActive()
+        if ActiveRemote then pcall(function() ActiveRemote:FireServer() end) end
+    end
+    local function fSquirt(pos)
+        if MarketRemote then
+            pcall(function() MarketRemote:FireServer("Squirt", serverNow(), pos) end)
+        end
+    end
+    local function fToolMop(bucketCF)
+        if MarketRemote then
+            pcall(function() MarketRemote:FireServer("Tool", "Mop", serverNow(), bucketCF) end)
+        end
+    end
+    local function fToolCarry()
+        if MarketRemote then
+            pcall(function() MarketRemote:FireServer("Tool", "Carry", serverNow(), nil) end)
+        end
+    end
+    local function fScrub(id, mask)
+        if MarketRemote then
+            pcall(function() MarketRemote:FireServer("Scrub", id, mask) end)
+        end
+    end
+    local function fGrab(model)
+        if MarketRemote then
+            pcall(function() MarketRemote:FireServer("Grab", model) end)
+        end
+    end
+    local function fDock()
+        if MarketRemote then pcall(function() MarketRemote:FireServer("Dock") end) end
+    end
+    local function fRelease()
+        if MarketRemote then pcall(function() MarketRemote:FireServer("Release") end) end
+    end
+
+    local function marketConfig()
+        if mcfg ~= nil then return mcfg or nil end
+        local ok, mod = pcall(function()
+            local mj = RS:FindFirstChild("MarketJob")
+            if not mj then return nil end
+            local mc = mj:FindFirstChild("MarketConfig")
+            if not mc then return nil end
+            local okR, m = pcall(require, mc)
+            if okR and type(m) == "table" then return m end
+            return nil
+        end)
+        if ok and type(mod) == "table" then mcfg = mod; return mod end
+        mcfg = false
+        return nil
+    end
+
+    local function toWorld(x, z)
+        local m = marketConfig()
+        if m and type(m.World) == "function" then
+            local y = (type(m.FloorY) == "number") and m.FloorY or 0
+            local ok, v = pcall(m.World, x, z, y)
+            if ok and typeof(v) == "Vector3" then
+                return Vector3.new(v.X, FLOOR_Y, v.Z)
+            end
+        end
+        return Vector3.new(x, FLOOR_Y, z)
+    end
+
+    local function toLocal(vec)
+        local m = marketConfig()
+        if m and type(m.Local) == "function" then
+            local ok, v = pcall(m.Local, vec)
+            if ok and typeof(v) == "Vector3" then return v end
+        end
+        return vec
+    end
+
+    local function attrNum(inst, name, def)
+        local ok, v = pcall(function() return inst:GetAttribute(name) end)
+        if ok and type(v) == "number" then return v end
+        return def
+    end
+
+    local function spillFolder()
+        local ok, f = pcall(function()
+            local mj = RS:FindFirstChild("MarketJob")
+            local st = mj and mj:FindFirstChild("State")
+            return st and st:FindFirstChild("Spills")
+        end)
+        if ok then return f end
+        return nil
+    end
+
+    local function visualSpillPos(idNum)
+        if not idNum then return nil end
+        local props = workspace:FindFirstChild("MarketJobProps")
+        local folder = props and props:FindFirstChild("Spills")
+        if not folder then return nil end
+        local want = "spill_" .. tostring(idNum)
+        for _, m in ipairs(folder:GetChildren()) do
+            if string.lower(m.Name) == want then
+                local pud = m:FindFirstChild("Puddle")
+                if pud and pud:IsA("BasePart") then return pud.Position end
+                local ok, piv = pcall(function() return m:GetPivot().Position end)
+                if ok then return piv end
+            end
+        end
+        return nil
+    end
+
+    local function listSpills()
+        local folder = spillFolder()
+        if not folder then return {} end
+        local me = myPos()
+        local meLoc = toLocal(me)
+        local out = {}
+        for _, m in ipairs(folder:GetChildren()) do
+            local x = attrNum(m, "X", nil)
+            local z = attrNum(m, "Z", nil)
+            if x and z then
+                local count = math.clamp(math.floor(attrNum(m, "Count", 6)), 1, 20)
+                local clean = math.floor(attrNum(m, "Clean", 0))
+                local fullMask = math.floor(2 ^ count) - 1
+                local untilT = state.skip[m]
+                if clean < fullMask and (not untilT or tick() > untilT) then
+                    if untilT then state.skip[m] = nil end
+                    local p = toWorld(x, z)
+                    local idNum = tonumber(m.Name)
+                    if not idNum then
+                        local okN, num = pcall(function()
+                            return string.match(m.Name, "(%d+)")
+                        end)
+                        if okN and num then idNum = tonumber(num) end
+                    end
+                    local mcNow = marketConfig()
+                    local mcOk = mcNow and type(mcNow.World) == "function"
+                    if not mcOk then
+                        local vp = visualSpillPos(idNum)
+                        if vp then p = vp end
+                    end
+                    local kind = "Water"
+                    pcall(function()
+                        local k = m:GetAttribute("Kind")
+                        if k then kind = tostring(k) end
+                    end)
+                    local urgent = false
+                    pcall(function() urgent = m:GetAttribute("Urgent") ~= nil end)
+                    local dLocal = Vector2.new(meLoc.X - x, meLoc.Z - z).Magnitude
+                    local dWorld = Vector2.new(me.X - p.X, me.Z - p.Z).Magnitude
+                    local dUse = dWorld
+                    if mcOk and dLocal > 0 and dLocal < 200 then dUse = dLocal end
+                    out[#out + 1] = {
+                        model = m, pos = p, d = dUse, id = idNum,
+                        count = count, clean = clean, fullMask = fullMask,
+                        kind = kind, urgent = urgent,
+                    }
+                end
+            end
+        end
+        table.sort(out, function(a, b)
+            if a.urgent ~= b.urgent then return a.urgent end
+            return a.d < b.d
+        end)
+        return out
+    end
+
+    local function marketRoot()
+        local w = workspace:FindFirstChild("World")
+        local dt = w and w:FindFirstChild("Downtown")
+        local a = dt and dt:FindFirstChild("BlockA")
+        return a and a:FindFirstChild("MainStreetMarket")
+    end
+
+    local function cartDockPos()
+        local mk = marketRoot()
+        local lot = mk and mk:FindFirstChild("ParkingLot")
+        local corral = lot and lot:FindFirstChild("CartCorral")
+        local dock = corral and corral:FindFirstChild("CartDock")
+        if dock and dock:IsA("BasePart") then return dock.Position end
+        if corral then
+            local ok, piv = pcall(function() return corral:GetPivot().Position end)
+            if ok then return piv end
+        end
+        return nil
+    end
+
+    local function cartPool()
+        local mk = marketRoot()
+        if not mk then return {} end
+        local pool = {}
+        local lot = mk:FindFirstChild("ParkingLot")
+        if lot then
+            for _, c in ipairs(lot:GetChildren()) do
+                local ok, st = pcall(function() return c:GetAttribute("CartState") end)
+                if ok and st ~= nil then pool[#pool + 1] = c end
+            end
+        end
+        if #pool == 0 then
+            for _, c in ipairs(mk:GetDescendants()) do
+                local ok, st = pcall(function() return c:GetAttribute("CartState") end)
+                if ok and st ~= nil then pool[#pool + 1] = c end
+            end
+        end
+        return pool
+    end
+
+    local function strayCarts()
+        local me = myPos()
+        local out = {}
+        for _, o in ipairs(cartPool()) do
+            if o and o.Parent then
+                local okS, st = pcall(function() return o:GetAttribute("CartState") end)
+                local okP, pusher = pcall(function() return o:GetAttribute("CartPusher") end)
+                if okS and st == "Stray" and not pusher then
+                    local ok, piv = pcall(function() return o:GetPivot().Position end)
+                    if ok then
+                        local untilT = state.skip[o]
+                        if not untilT or tick() > untilT then
+                            if untilT then state.skip[o] = nil end
+                            out[#out + 1] = {
+                                model = o, pos = piv,
+                                d = Vector2.new(me.X - piv.X, me.Z - piv.Z).Magnitude,
+                            }
+                        end
+                    end
+                end
+            end
+        end
+        table.sort(out, function(a, b) return a.d < b.d end)
+        return out
+    end
+
+    local function findHeldCart()
+        for _, o in ipairs(cartPool()) do
+            if o and o.Parent then
+                local okS, st = pcall(function() return o:GetAttribute("CartState") end)
+                local okP, pusher = pcall(function() return o:GetAttribute("CartPusher") end)
+                if okS and st == "Train" and okP and pusher == LP.UserId then
+                    return o
+                end
+            end
+        end
+        return nil
+    end
+
+    local function toolState()
+        local ch = LP.Character
+        if not ch then return nil, nil end
+        local ok, t = pcall(function() return ch:GetAttribute("MarketTool") end)
+        local okB, b = pcall(function() return ch:GetAttribute("MarketBucket") end)
+        return (ok and t) or nil, (okB and b) or nil
+    end
+
+    local function ensureMop()
+        local ch = LP.Character
+        if not ch then return false end
+        local t, bucket = toolState()
+        if t == "Mop" then return true end
+        local okAt, at = pcall(function() return ch:GetAttribute("MarketToolAt") end)
+        if okAt and type(at) == "number" then
+            local w = 0.82 - (serverNow() - at)
+            if w > 0 and w < 2 then task.wait(w) end
+        end
+        local root = ch:FindFirstChild("HumanoidRootPart")
+        local cf = bucket
+        if typeof(cf) ~= "CFrame" then
+            local base = root and root.Position or Vector3.new(0, 0, 0)
+            cf = CFrame.new(base + Vector3.new(1, -2.5, 0))
+            pcall(function() ch:SetAttribute("MarketBucket", cf) end)
+        end
+        local now = serverNow()
+        pcall(function() ch:SetAttribute("MarketToolAt", now) end)
+        pcall(function() ch:SetAttribute("MarketTool", "Mop") end)
+        fToolMop(cf)
+        task.wait(0.18)
+        return select(1, toolState()) == "Mop"
+    end
+
+    local function ensureCarry()
+        local ch = LP.Character
+        if not ch then return false end
+        for attempt = 1, 2 do
+            local t, bucket = toolState()
+            if t == "Carry" and bucket == nil then return true end
+            local okAt, at = pcall(function() return ch:GetAttribute("MarketToolAt") end)
+            if okAt and type(at) == "number" then
+                local w = 0.85 - (serverNow() - at)
+                if w > 0 and w < 2 then task.wait(w) end
+            end
+            if attempt == 2 and typeof(bucket) == "CFrame" then
+                local bp = bucket.Position
+                local me = myPos()
+                if Vector2.new(me.X - bp.X, me.Z - bp.Z).Magnitude > 3.5 then
+                    goTo(bp)
+                    waitLanded(0.4)
+                end
+            end
+            local now = serverNow()
+            pcall(function() ch:SetAttribute("MarketBucket", nil) end)
+            pcall(function() ch:SetAttribute("MarketToolAt", now) end)
+            pcall(function() ch:SetAttribute("MarketTool", "Carry") end)
+            fToolCarry()
+            task.wait(0.38)
+            if select(1, toolState()) == "Carry" then return true end
+            task.wait(0.85)
+        end
+        return select(1, toolState()) == "Carry"
+    end
+
+    local function maskFromClean(clean, count)
+        local mask = 0
+        for bit = 1, count do
+            if math.floor(clean / (2 ^ (bit - 1))) % 2 == 0 then
+                mask = mask + (2 ^ (bit - 1))
+            end
+        end
+        return mask
+    end
+
+    local function isSticky(kind)
+        local m = marketConfig()
+        if m and type(m.Kinds) == "table" then
+            local k = m.Kinds[kind]
+            if type(k) == "table" and k.Sticky ~= nil then
+                return k.Sticky == true
+            end
+        end
+        return M.stickyKinds[kind] == true
+    end
+
+    local function doSpill(sp)
+        if not sp.id then return false end
+        goTo(sp.pos)
+        waitLanded()
+
+        if not ensureMop() then
+            status("gagal pasang mop")
+            return false
+        end
+        if isSticky(sp.kind) then
+            fSquirt(sp.pos)
+            task.wait(M.squirtWait)
+        end
+
+        local earnBefore = 0
+        pcall(function() earnBefore = tonumber(LP:GetAttribute("JobShiftEarnings")) or 0 end)
+
+        local pass = 1
+        while pass <= 5 and M.enabled do
+            if not sp.model.Parent then break end
+            local cleanNow = math.floor(attrNum(sp.model, "Clean", 0))
+            if cleanNow >= sp.fullMask then break end
+            local mask = maskFromClean(cleanNow, sp.count)
+            if mask <= 0 then break end
+            fScrub(sp.id, mask)
+            status("pel " .. tostring(sp.id) .. " mask " .. tostring(mask) ..
+                " (" .. pass .. ")")
+            task.wait(0.45)
+            pass = pass + 1
+        end
+
+        local cleanEnd = sp.fullMask
+        if sp.model.Parent then
+            cleanEnd = math.floor(attrNum(sp.model, "Clean", 0))
+        end
+        local earnAfter = 0
+        pcall(function() earnAfter = tonumber(LP:GetAttribute("JobShiftEarnings")) or 0 end)
+
+        ensureCarry()
+
+        if cleanEnd >= sp.fullMask or earnAfter > earnBefore then
+            state.spillCleaned = state.spillCleaned + 1
+            status("OK pel " .. tostring(sp.id) .. " " .. cleanEnd .. "/" .. sp.fullMask)
+            return true
+        end
+        status("pel " .. tostring(sp.id) .. " gagal")
+        return false
+    end
+
+    local function dockHeldCart()
+        if not findHeldCart() then return true end
+        local dock = cartDockPos()
+        if not dock then
+            status("cart: dock tidak ada")
+            fRelease()
+            return false
+        end
+        local earnBefore = 0
+        pcall(function() earnBefore = tonumber(LP:GetAttribute("JobShiftEarnings")) or 0 end)
+
+        goTo(dock)
+        waitLanded()
+        fDock()
+        task.wait(0.6)
+
+        local earnAfter = 0
+        pcall(function() earnAfter = tonumber(LP:GetAttribute("JobShiftEarnings")) or 0 end)
+        if (not findHeldCart()) or earnAfter > earnBefore then
+            state.cartDocked = state.cartDocked + 1
+            status("cart OK")
+            return true
+        end
+        fRelease()
+        task.wait(0.35)
+        status("cart gagal(dock)")
+        return false
+    end
+
+    local function doCart(cart)
+        if not MarketRemote then return false end
+        if not ensureCarry() then
+            status("cart: gagal siapkan Carry")
+            return false
+        end
+        goTo(cart.pos)
+        waitLanded()
+        pcall(function()
+            cart.model:SetAttribute("CartPusher", LP.UserId)
+            cart.model:SetAttribute("CartIndex", 1)
+            cart.model:SetAttribute("CartState", "Train")
+        end)
+        local ch = LP.Character
+        if ch then pcall(function() ch:SetAttribute("MarketTool", "Cart") end) end
+        fGrab(cart.model)
+        task.wait(0.45)
+        if not findHeldCart() then
+            status("cart: Grab ditolak")
+            return false
+        end
+        return dockHeldCart()
+    end
+
+    local function hudWater()
+        local pgui = LP:FindFirstChild("PlayerGui")
+        if not pgui then return nil end
+        local hud = pgui:FindFirstChild("MarketJobHUD")
+        local dock = hud and hud:FindFirstChild("Dock")
+        if not dock then return nil end
+        for _, o in ipairs(dock:GetDescendants()) do
+            if o:IsA("TextLabel") then
+                local pct = string.match(tostring(o.Text or ""), "^(%d+)%%$")
+                if pct then return tonumber(pct) end
+            end
+        end
+        return nil
+    end
+    Market.waterPct = hudWater
+
+    local function cycleOnce()
+        if not M.enabled or not state.shifted then return false end
+        if state.claiming then return false end
+
+        if findHeldCart() then
+            dockHeldCart()
+            task.wait(0.1)
+            return true
+        end
+
+        local spills = listSpills()
+        local bestSpill = spills[1]
+        local bestDist = bestSpill and bestSpill.d or math.huge
+        local urgent = bestSpill and bestSpill.urgent or false
+
+        local cart = nil
+        if M.autoCart then
+            local carts = strayCarts()
+            cart = carts[1]
+            if cart then
+                if not bestSpill then
+                    -- pakai cart
+                elseif cart.d + 10 < bestDist then
+                    -- pakai cart
+                elseif urgent then
+                    cart = nil
+                else
+                    cart = nil
+                end
+            end
+        end
+
+        if cart then
+            leaveSky()
+            local okC = doCart(cart)
+            if not okC and cart.model.Parent then
+                state.skip[cart.model] = tick() + 3
+            end
+            if M.delayPerSpot > 0 then task.wait(M.delayPerSpot) end
+            return true
+        end
+
+        if bestSpill then
+            leaveSky()
+            local done = doSpill(bestSpill)
+            if not done and bestSpill.model.Parent then
+                state.skip[bestSpill.model] = tick() + 4
+            end
+            if M.delayPerSpot > 0 then task.wait(M.delayPerSpot) end
+            return true
+        end
+
+        if M.flyWait then
+            if not state.sky then
+                parkInSky()
+                status("menunggu di langit")
+            end
+        else
+            leaveSky()
+            status("menunggu spill")
+        end
+        task.wait(0.4)
+        return false
+    end
+
+    local function invokeJob(cmd, arg, hasArg)
+        if not JobRequest then return end
+        pcall(function()
+            if hasArg then
+                if JobRequest:IsA("RemoteFunction") then
+                    JobRequest:InvokeServer(cmd, arg)
+                else
+                    JobRequest:FireServer(cmd, arg)
+                end
+            else
+                if JobRequest:IsA("RemoteFunction") then
+                    JobRequest:InvokeServer(cmd)
+                else
+                    JobRequest:FireServer(cmd)
+                end
+            end
+        end)
+    end
+
+    function Market.start()
+        if not JobRequest then
+            status("JobRequest tidak ada")
+            return
+        end
+        status("Mulai shift Market...")
+        state.claiming = true
+        invokeJob("TeleportToWork", "Market", true)
+        task.wait(0.7)
+        invokeJob("ClockIn", "Market", true)
+        task.wait(0.4)
+        fActive()
+
+        status("Claim shift... " .. tostring(M.claimDelay) .. "s")
+        task.wait(M.claimDelay)
+        state.claiming = false
+        state.shifted = true
+        state.taskDone = 0
+    end
+
+    function Market.stop()
+        status("ClockOut...")
+        leaveSky()
+        state.claiming = false
+        invokeJob("ClockOut", nil, true)
+        state.shifted = false
+    end
+
+    function Market.onEvent(data)
+        if type(data) ~= "table" then return end
+        local t = data.Type
+        if t == "ShiftStarted" then
+            state.shifted = true
+            if not state.claiming then status("Shift aktif") end
+        elseif t == "ShiftEnded" then
+            state.shifted = false
+            leaveSky()
+            status("Shift berakhir")
+        elseif t == "Task" then
+            state.taskDone = state.taskDone + 1
+        elseif t == "Notice" then
+            status("BONUS: " .. tostring(data.Text or ""))
+        end
+    end
+
+    function Market.step()
+        return cycleOnce()
+    end
+
+    function Market.cfg() return M end
+    function Market.leaveSky() leaveSky() end
+end
+
+-- ============================================================
+-- [3b] PLAYER v1.2
+-- Sumber logika: roburbia_mod_recover.obf.luau (deobfuscated)
+--   Auto Recover    : bangun kalau pingsan (SimFainted) / thaw kalau beku
+--   Anti-Faint      : tidur dulu kalau Need_Energy rendah
+--   Take Care of Me : need dirawat SATU PER SATU sampai target need level,
+--                     baru lanjut need berikutnya. Sesi dianggap selesai
+--                     kalau semua need yang di-toggle sudah di target.
+--   Allow Cash Food : Hunger boleh dibelikan di bakery (default OFF)
+--
+-- Menghormati fitur job: selama Player bekerja, Auto Delivery / Auto Market
+-- dihentikan sementara, lalu dilanjutkan setelah sesi self care selesai.
+-- ============================================================
+local Player = {}
+do
+    local P = {
+        enabled = false,          -- player module aktif (kalau salah satu on)
+        recoverOn = false,        -- Auto Recover
+        antiFaintOn = false,      -- Anti-Faint
+        selfCareOn = false,       -- Take Care of Myself
+        allowCashFood = false,    -- boleh beli makanan bakery saat Hunger
+        lowPct = 25,              -- Low need threshold (%)
+        targetPct = 90,           -- Target need level (%)
+        needs = {                 -- need yang dirawat (self care)
+            Hunger = false, Energy = false, Hygiene = false,
+            Bladder = false, Fun = false, Comfort = false,
+        },
+    }
+
+    local st = {
+        pendingWake = false,
+        pendingUnfreeze = false,
+        lastWakeFire = 0,
+        lastUnfreezeFire = 0,
+        working = false,          -- sedang menjalankan logic player
+        selfBusy = false,         -- sesi take care of myself sedang jalan
+        skipUntil = {},           -- need yang gagal ditangani: jeda 120s
+    }
+
+    -- need yang sedang di-cooldown (gagal ditangani) tidak dihitung
+    local function skipped(need)
+        local t = st.skipUntil[need]
+        if not t then return false end
+        if os.clock() < t then return true end
+        st.skipUntil[need] = nil
+        return false
+    end
+    local NEEDS_ALL = { "Bladder", "Energy", "Hunger", "Hygiene", "Comfort", "Fun" }
+
+    local function status(s)
+        Player.status = s
+        logLine("PLAYER", s)
+        if Player.onStatus then pcall(Player.onStatus, s) end
+    end
+    Player.status = "Siap"
+
+    local function ch()
+        return LP.Character
+    end
+
+    local function root()
+        local c = ch()
+        return c and c:FindFirstChild("HumanoidRootPart")
+    end
+
+    local function humanoid()
+        local c = ch()
+        return c and c:FindFirstChildOfClass("Humanoid")
+    end
+
+    local function attr(name, def)
+        local ok, v = pcall(function() return LP:GetAttribute(name) end)
+        if ok and v ~= nil then return v end
+        return def
+    end
+
+    -- Nilai need dari atribut pemain.
+    -- PENTING: kalau atribut BELUM ADA (baru join / belum ter-sync),
+    -- kembalikan 100 - BUKAN 0. Dengan 0, semua need terlihat "0%",
+    -- self care langsung jalan tanpa alasan, gagal, lalu berhenti dan
+    -- menampilkan "selesai". Itu salah satu penyebab bug yang dilaporkan.
+    local function needVal(need)
+        local ok, v = pcall(function() return LP:GetAttribute("Need_" .. need) end)
+        if not ok or v == nil then return 100 end
+        return tonumber(v) or 100
+    end
+
+    ------------------------------------------------------------
+    -- Remotes LifeSystem
+    ------------------------------------------------------------
+    local function lifeRemotes()
+        local ls = RS:FindFirstChild("LifeSystem")
+        if not ls then return nil end
+        return ls:FindFirstChild("Remotes")
+    end
+
+    local function lifeRemote(name)
+        local rem = lifeRemotes()
+        if not rem then return nil end
+        return rem:FindFirstChild(name)
+    end
+
+    ------------------------------------------------------------
+    -- isFainted / isFrozen  (dari modul asli)
+    ------------------------------------------------------------
+    function Player.isFainted()
+        local c = ch()
+        if attr("SimFainted", false) == true then return true end
+        if c and c:GetAttribute("FaintActive") == true then return true end
+        return false
+    end
+
+    function Player.isFrozen()
+        return attr("BodyFrozen", false) == true
+    end
+
+    function Player.isBlocked()
+        return Player.isFainted() or Player.isFrozen()
+    end
+
+    ------------------------------------------------------------
+    -- AUTO RECOVER  (step: wake / unfreeze)
+    ------------------------------------------------------------
+    local function wakeStep()
+        local c = ch()
+        local faint = Player.isFainted()
+        if faint then
+            local phase = ""
+            if c then phase = tostring(c:GetAttribute("FaintPhase") or "") end
+            if phase == "Waking" then
+                st.pendingWake = true
+            elseif os.clock() - st.lastWakeFire >= 1.2 then
+                local simSelf = lifeRemote("SimSelfCommand")
+                if simSelf then
+                    st.lastWakeFire = os.clock()
+                    st.pendingWake = true
+                    pcall(function() simSelf:FireServer("WakeUp") end)
+                end
+            end
+        elseif st.pendingWake then
+            st.pendingWake = false
+            status("Bangun dari pingsan")
+        end
+
+        local frozen = Player.isFrozen()
+        if frozen then
+            local thawing = c ~= nil and c:GetAttribute("ColdThawAt") ~= nil
+            if thawing then
+                st.pendingUnfreeze = true
+            elseif os.clock() - st.lastUnfreezeFire >= 1.2 then
+                local bt = RS:FindFirstChild("BodyTemp")
+                local req = bt and bt:FindFirstChild("Request")
+                if req then
+                    st.lastUnfreezeFire = os.clock()
+                    st.pendingUnfreeze = true
+                    pcall(function() req:FireServer("Unfreeze") end)
+                end
+            end
+        elseif st.pendingUnfreeze then
+            st.pendingUnfreeze = false
+            status("Thaw dari beku")
+        end
+    end
+
+    ------------------------------------------------------------
+    -- Helper: lot sendiri
+    ------------------------------------------------------------
+    local function ownedLot()
+        local builds = workspace:FindFirstChild("PlayerBuilds")
+        if not builds then return nil end
+        return builds:FindFirstChild("Player_" .. tostring(LP.UserId))
+    end
+
+    local function cancelActions()
+        local clear = lifeRemote("ClearQueue")
+        local cancel = lifeRemote("CancelAction")
+        if clear then pcall(function() clear:FireServer() end) end
+        if cancel then pcall(function() cancel:FireServer() end) end
+    end
+
+    local function goHome()
+        local ls = RS:FindFirstChild("LifeSystem")
+        if not ls then return false end
+        local ret = ls:FindFirstChild("ReturnToClaimedLot")
+        if not ret then
+            local rem = ls:FindFirstChild("Remotes")
+            ret = rem and rem:FindFirstChild("ReturnToClaimedLot")
+        end
+        if not ret then return false end
+        pcall(function()
+            if ret:IsA("RemoteFunction") then
+                ret:InvokeServer()
+            else
+                ret:FireServer()
+            end
+        end)
+        local deadline = os.clock() + 8
+        while os.clock() < deadline do
+            if ownedLot() then return true end
+            task.wait(0.4)
+        end
+        return ownedLot() ~= nil
+    end
+
+    ------------------------------------------------------------
+    -- Cari spot need di lot sendiri
+    ------------------------------------------------------------
+    local function findLotSpots(need, fromPos)
+        local out = {}
+        local lot = ownedLot()
+        if lot then
+            local build = RS:FindFirstChild("BuildSystem")
+            local catalog = build and build:FindFirstChild("Catalog")
+            local ok, items = false, nil
+            if catalog then
+                ok, items = pcall(require, catalog)
+            end
+            if ok and type(items) == "table" and type(items.Items) == "table" then
+                for _, m in ipairs(lot:GetDescendants()) do
+                    if m:IsA("Model") then
+                        local itemId = m:GetAttribute("ItemId")
+                        local buildId = m:GetAttribute("BuildId")
+                        if itemId and buildId then
+                            local it = items.Items[tostring(itemId)]
+                            if type(it) == "table" and type(it.SimInteractions) == "table" then
+                                local bestId, bestScore = nil, 0
+                                for _, ix in ipairs(it.SimInteractions) do
+                                    if type(ix) == "table" and ix.Id then
+                                        local cont = type(ix.ContinuousNeeds) == "table"
+                                            and tonumber(ix.ContinuousNeeds[need]) or 0
+                                        local direct = type(ix.Needs) == "table"
+                                            and tonumber(ix.Needs[need]) or 0
+                                        local sc = cont > 0 and (cont * 10) or direct
+                                        if sc > bestScore then
+                                            bestScore = sc
+                                            bestId = tostring(ix.Id)
+                                        end
+                                    end
+                                end
+                                if bestId then
+                                    local part = m:FindFirstChild("InteractionAnchor", true)
+                                        or m.PrimaryPart
+                                        or m:FindFirstChildWhichIsA("BasePart")
+                                    if part then
+                                        local d = fromPos
+                                            and (part.Position - fromPos).Magnitude or 0
+                                        out[#out + 1] = {
+                                            model = m, buildId = tostring(buildId),
+                                            ixId = bestId, part = part,
+                                            pos = part.Position, dist = d,
+                                            score = bestScore - d * 0.001,
+                                        }
+                                    end
+                                end
+                            end
+                        end
+                    end
+                end
+            end
+        end
+        table.sort(out, function(a, b) return a.score > b.score end)
+        return out
+    end
+
+    ------------------------------------------------------------
+    -- Cari fasilitas PUBLIK di kota (bukan lot sendiri).
+    -- Diambil dari findPublicNeedSpots di roburbia_mod_recover asli:
+    --   Comfort -> PublicSeat (bench/booth), ix "Sit"
+    --   Fun     -> PublicSeat/PublicBuild (sandplay, ice rink, dll)
+    --   Bladder -> PublicBuild item "PublicRestroom", ix "UseRestroom"
+    --   Energy  -> PublicSeat item "BS_Daybed", ix "LoungerNap"
+    -- Tanpa ini, lot kosong = tidak ada spot = self care langsung
+    -- "selesai" padahal need masih rendah. Itu bug yang dilaporkan.
+    ------------------------------------------------------------
+    local function publicSpots(need, fromPos)
+        local out = {}
+        local ok, seats = pcall(function()
+            return game:GetService("CollectionService"):GetTagged("PublicSeat")
+        end)
+        if not ok then seats = {} end
+        local ok2, builds = pcall(function()
+            return game:GetService("CollectionService"):GetTagged("PublicBuild")
+        end)
+        if not ok2 then builds = {} end
+
+        local function itemIdOf(inst)
+            local v = inst:GetAttribute("ItemId")
+            if v == nil and inst.Parent then v = inst.Parent:GetAttribute("ItemId") end
+            return v ~= nil and tostring(v) or ""
+        end
+        local function addSpot(inst, ixId, score, radii)
+            local bid = inst:GetAttribute("BuildId")
+                or (inst.Parent and inst.Parent:GetAttribute("BuildId"))
+            local part = inst:IsA("BasePart") and inst
+                or inst:FindFirstChildWhichIsA("BasePart")
+            if not bid or not part then return end
+            local d = fromPos and (part.Position - fromPos).Magnitude or 0
+            out[#out + 1] = {
+                model = inst, buildId = tostring(bid), ixId = ixId,
+                part = part, pos = part.Position, dist = d,
+                radii = radii, public = true,
+                score = score - d * 0.02,
+            }
+        end
+
+        if need == "Comfort" then
+            for _, s in ipairs(seats) do
+                local id = itemIdOf(s)
+                if id ~= "SimPuddle" then
+                    local bonus = (id == "DT_ParkBench" or id == "DT_BoothSide"
+                        or id == "PK_Bench") and 20 or 0
+                    addSpot(s, "Sit", 50 + bonus)
+                end
+            end
+        elseif need == "Fun" then
+            local seen = {}
+            local function scan(list)
+                for _, s in ipairs(list) do
+                    local id = itemIdOf(s)
+                    local ixId, sc = nil, 50
+                    if id == "PK_SandPlay" then ixId, sc = "BuildCastle", 80
+                    elseif id == "SN_IceRink" then ixId, sc = "IceSkate", 70
+                    elseif id == "PK_Rider" then ixId, sc = "Sit", 60
+                    elseif id == "PK_Swing" then ixId, sc = "Sit", 55
+                    elseif id == "PK_Seesaw" then ixId, sc = "Sit", 50
+                    end
+                    if ixId then
+                        local bid = s:GetAttribute("BuildId")
+                            or (s.Parent and s.Parent:GetAttribute("BuildId"))
+                        local key = bid and tostring(bid) or nil
+                        if not key or not seen[key] then
+                            if key then seen[key] = true end
+                            addSpot(s, ixId, sc)
+                        end
+                    end
+                end
+            end
+            scan(seats)
+            scan(builds)
+        elseif need == "Bladder" then
+            for _, b in ipairs(builds) do
+                if itemIdOf(b) == "PublicRestroom" then
+                    addSpot(b, "UseRestroom", 90, { 11, 13, 15 })
+                end
+            end
+        elseif need == "Energy" then
+            for _, s in ipairs(seats) do
+                if itemIdOf(s) == "BS_Daybed" then
+                    addSpot(s, "LoungerNap", 80)
+                end
+            end
+        end
+
+        table.sort(out, function(a, b) return a.score > b.score end)
+        return out
+    end
+
+    -- gabungan: lot sendiri dulu, lalu fasilitas publik
+    local function findSpots(need, fromPos)
+        local out = findLotSpots(need, fromPos)
+        for _, s in ipairs(publicSpots(need, fromPos)) do
+            out[#out + 1] = s
+        end
+        table.sort(out, function(a, b) return a.score > b.score end)
+        return out
+    end
+
+    ------------------------------------------------------------
+    -- Pakai satu spot sampai need MENCAPAI target (bukan ditinggal).
+    -- Kalau aksi berhenti tanpa progres, minta ulang (maks 2x).
+    ------------------------------------------------------------
+    -- Cari titik berdiri yang sah di sekitar fixture (di lantai, tidak
+    -- tertutup) - diambil dari fungsi BdVfqacdP di modul recover asli.
+    -- Tanpa ini, karakter berdiri di dalam kursi/meja dan aksi makan
+    -- tidak pernah benar-benar "sit & eat".
+    local function standAround(model, pos, radii)
+        local char = ch()
+        local params = RaycastParams.new()
+        params.FilterType = Enum.RaycastFilterType.Exclude
+        params.FilterDescendantsInstances = { char, model }
+        local center = Vector3.new(pos.X, pos.Y + 2.5, pos.Z)
+        for _, r in ipairs(radii or { 4.5, 6.5, 8.5 }) do
+            for a = 0, 315, 45 do
+                local rad = math.rad(a)
+                local test = center + Vector3.new(math.cos(rad) * r, 0, math.sin(rad) * r)
+                local blocked = workspace:Raycast(test, center - test, params)
+                local ground = workspace:Raycast(test + Vector3.new(0, 4, 0),
+                    Vector3.new(0, -14, 0), params)
+                if not blocked and ground then
+                    return Vector3.new(test.X, ground.Position.Y + 3, test.Z)
+                end
+            end
+        end
+        return nil
+    end
+
+    local function useSpot(need, spot, targetPct)
+        local rp = root()
+        if not rp or not humanoid() then return false end
+        local queue = lifeRemote("QueueInteraction")
+        if not queue then return false end
+
+        local target = math.min(99.5, targetPct)
+        cancelActions()
+        task.wait(0.25)
+
+        -- berdiri di titik sah di sekitar fixture (bukan menembus kursi)
+        local stand = standAround(spot.model, spot.pos, spot.radii)
+            or (spot.pos + Vector3.new(3, 3, 3))
+        Move.slowTo(stand, 55)
+        task.wait(0.25)
+        pcall(function()
+            queue:FireServer({ BuildId = spot.buildId, InteractionId = spot.ixId })
+        end)
+
+        local started = os.clock()
+        local deadline = started + 120
+        local lastVal = needVal(need)
+        local lastRise = os.clock()
+        local refires = 0
+        local acted = false
+        while P.selfCareOn and P.enabled and os.clock() < deadline do
+            if Player.isBlocked() then break end
+            local now = needVal(need)
+            if now >= target then break end
+
+            -- Aksi dianggap berjalan kalau SimActionPhase bukan Walking
+            -- atau karakter sudah duduk. Kalau tidak, kirim ulang.
+            local phase = tostring(attr("SimActionPhase", "") or "")
+            local c = ch()
+            local hum = c and c:FindFirstChildOfClass("Humanoid")
+            local sitting = hum and (hum.Sit or hum.SeatPart ~= nil)
+            local walking = phase == "" or string.find(phase, "Walking", 1, true) ~= nil
+            if (not walking) or sitting then acted = true end
+
+            if now > lastVal + 0.05 then
+                lastVal = now
+                lastRise = os.clock()
+                acted = true
+            elseif os.clock() - started > 3 and not acted and refires < 3 then
+                -- aksi tidak pernah mulai (karakter tidak duduk / tidak
+                -- sampai): reposisi lalu kirim ulang interaksi
+                refires = refires + 1
+                local again = standAround(spot.model, spot.pos, spot.radii) or stand
+                Move.slowTo(again, 60)
+                task.wait(0.25)
+                pcall(function()
+                    queue:FireServer({ BuildId = spot.buildId, InteractionId = spot.ixId })
+                end)
+                started = os.clock()
+                refires = refires
+            elseif os.clock() - lastRise > 8 and refires < 3 then
+                refires = refires + 1
+                pcall(function()
+                    queue:FireServer({ BuildId = spot.buildId, InteractionId = spot.ixId })
+                end)
+                lastRise = os.clock()
+            elseif os.clock() - lastRise > 25 then
+                break
+            end
+            task.wait(0.4)
+        end
+
+        cancelActions()
+        task.wait(0.3)
+        return needVal(need) >= target
+    end
+
+    -- Isi makanan yang sedang dipegang / siap di lot
+    ------------------------------------------------------------
+    local function heldFood()
+        local id = LP:GetAttribute("CookingHeldFoodId")
+        if id ~= nil and tostring(id) ~= "" then return tostring(id) end
+        local c = ch()
+        for _, rt in ipairs({ workspace:FindFirstChild("CookingRuntime"), c }) do
+            if rt then
+                for _, d in ipairs(rt:GetDescendants()) do
+                    local fid = d:GetAttribute("CookingFoodId")
+                    if fid and d:GetAttribute("CookingKind") == "Meal"
+                       and d:GetAttribute("RecipeStage") == "Ready" then
+                        local owner = d:GetAttribute("CookingOwnerUserId")
+                        if owner == nil or owner == LP.UserId then
+                            return tostring(fid)
+                        end
+                    end
+                end
+            end
+        end
+        return nil
+    end
+
+    ------------------------------------------------------------
+    -- Bakery (Allow Cash Food)
+    -- Sumber: roburbia_mod_recover.obf.luau (versi baru)
+    --   Urutannya HARUS begini, kalau tidak makanannya tidak dimakan
+    --   (muncul "tap to eat" dan Hunger tidak naik):
+    --     1) sampai di depan kasir bakery
+    --     2) duduk di kursi umum terdekat dengan QueueInteraction
+    --        {BuildId=<kursi>, InteractionId="Sit"}
+    --     3) tunggu sampai SimActionPhase bukan Walking
+    --     4) clear antrean
+    --     5) Order("BakeryCakeSlice") lalu ("BakeryCroissant")
+    --     6) tunggu makanan di tangan (CookingHeldFoodId / CookingRuntime)
+    --     7) EatStanding -> tunggu Hunger naik & CookingBusy selesai
+    ------------------------------------------------------------
+    ------------------------------------------------------------
+    -- Makan dari kulkas rumah (sumber: roburbia_mod_recover, versi lama
+    -- yang terobfuskasi sederhana - bagian ini paling lengkap di sana)
+    --   siklus: cari kulkas di lot -> OpenRecipes -> pilih resep dengan
+    --   Hunger terbesar -> ChooseRecipe -> minigame masak (Auto) ->
+    --   tunggu makanan siap di tangan -> Eat
+    -- Ini yang dipakai saat Hunger rendah DAN tidak ada makanan siap,
+    -- baik Allow Cash Food ON maupun OFF (bakery hanya cadangan).
+    ------------------------------------------------------------
+    local function recipesHunger()
+        local map = {}
+        local cs = RS:FindFirstChild("CookingSystem")
+        local node = cs and cs:FindFirstChild("Recipes")
+        if not node then return map end
+        local ok, mod = pcall(require, node)
+        if ok and type(mod) == "table" then
+            for _, r in ipairs(mod) do
+                if type(r) == "table" and r.Id then
+                    map[tostring(r.Id)] = tonumber(r.Hunger) or 30
+                end
+            end
+        end
+        return map
+    end
+
+    local function findFridges(lot)
+        local out = {}
+        if not lot then return out end
+        for _, m in ipairs(lot:GetDescendants()) do
+            if m:IsA("Model") and m:GetAttribute("BuildId") then
+                local lower = string.lower(m.Name)
+                local func = m:GetAttribute("FunctionalRefrigerator") == true
+                if func or string.find(lower, "fridge", 1, true) then
+                    out[#out + 1] = {
+                        model = m,
+                        id = tostring(m:GetAttribute("BuildId")),
+                        func = func,
+                    }
+                end
+            end
+        end
+        table.sort(out, function(a, b)
+            return (a.func == true) and (b.func ~= true)
+        end)
+        return out
+    end
+
+    -- buka menu resep kulkas, pilih yang Hunger-nya paling besar
+    local function pickRecipe(req, fridgeId, hungerMap)
+        local cs = RS:FindFirstChild("CookingSystem")
+        local menu = cs and cs:FindFirstChild("RecipeMenu")
+        local best, done = nil, false
+        local conn = req.OnClientEvent:Connect(function(data)
+            if type(data) == "table" and data.Event == "Recipes"
+               and type(data.Options) == "table" then
+                local top = -1
+                for _, opt in ipairs(data.Options) do
+                    if type(opt) == "table" and opt.Available == true and opt.Id then
+                        local id = tostring(opt.Id)
+                        local h = hungerMap[id] or 30
+                        if h > top then top = h; best = id end
+                    end
+                end
+                done = true
+            end
+        end)
+        pcall(function()
+            req:FireServer({ Action = "OpenRecipes", FridgeId = fridgeId })
+        end)
+        local dl = os.clock() + 2.5
+        while not done and os.clock() < dl do task.wait(0.1) end
+        pcall(function() conn:Disconnect() end)
+        pcall(function()
+            if menu then require(menu).Close() end
+        end)
+        return best
+    end
+
+    -- masak sampai makanan siap, lalu makan. true kalau Hunger naik.
+    local function eatFromFridge(lot, targetPct)
+        local cs = RS:FindFirstChild("CookingSystem")
+        local req = cs and cs:FindFirstChild("Request")
+        local mg = cs and cs:FindFirstChild("Minigame")
+        if not req then return false end
+
+        local target = math.min(99.5, targetPct)
+        local hungerMap = recipesHunger()
+        local fridges = findFridges(lot)
+        if #fridges == 0 then return false end
+
+        local before = needVal("Hunger")
+
+        for _, fr in ipairs(fridges) do
+            if needVal("Hunger") >= target then return true end
+            if Player.isBlocked() then return false end
+
+            local part = fr.model:FindFirstChildWhichIsA("BasePart")
+                or fr.model.PrimaryPart
+            if part then
+                Move.slowTo(part.Position + Vector3.new(0, 3, 3), 55)
+            end
+
+            local recipe = pickRecipe(req, fr.id, hungerMap)
+            if recipe then
+                status("Self care: masak di kulkas (" .. tostring(recipe) .. ")")
+                pcall(function()
+                    req:FireServer({ Action = "ChooseRecipe", RecipeId = recipe, FridgeId = fr.id })
+                end)
+
+                local food = nil
+                local cookingSeen = false
+                local cookStart = nil
+                local dl = os.clock() + 45
+                local lastAuto = 0
+                while P.selfCareOn and P.enabled and os.clock() < dl do
+                    if Player.isBlocked() then break end
+                    local busy = LP:GetAttribute("CookingBusy") == true
+                    if busy then cookingSeen = true end
+
+                    local kitchen = ch() and ch():GetAttribute("KitchenAct")
+                    if kitchen and kitchen ~= "Fridge" and mg
+                       and os.clock() - lastAuto >= 1.0 then
+                        lastAuto = os.clock()
+                        pcall(function() mg:FireServer("Auto") end)
+                    end
+
+                    if not busy then
+                        local scanNow = cookingSeen or (os.clock() - lastAuto >= 2.5)
+                        food = heldFood()
+                        if food then break end
+                        if cookingSeen then
+                            cookStart = cookStart or os.clock()
+                            if os.clock() - cookStart >= 2.5 then break end
+                        end
+                    end
+                    task.wait(0.3)
+                end
+
+                if food then
+                    status("Self care: makan hasil masak")
+                    pcall(function()
+                        req:FireServer({ Action = "Eat", FoodId = food })
+                    end)
+                    local eatDl = os.clock() + 35
+                    local rising = false
+                    while P.selfCareOn and P.enabled and os.clock() < eatDl do
+                        if Player.isBlocked() then break end
+                        local now = needVal("Hunger")
+                        if now >= target then break end
+                        if now > before + 5 then rising = true end
+                        local busy = LP:GetAttribute("CookingBusy") == true
+                        local phase = tostring(attr("SimActionPhase", "") or "")
+                        if rising and not busy and phase == "" then break end
+                        task.wait(0.4)
+                    end
+                    if needVal("Hunger") >= target then return true end
+                    if needVal("Hunger") > before + 1 then return true end
+                end
+            end
+        end
+        return needVal("Hunger") >= target
+    end
+
+    local function bakerySeat(clerkPos)
+        local best, bestD = nil, math.huge
+        local ok, seats = pcall(function()
+            return game:GetService("CollectionService"):GetTagged("PublicSeat")
+        end)
+        if not ok or type(seats) ~= "table" then return nil end
+        for _, s in ipairs(seats) do
+            local part = s:IsA("BasePart") and s or s:FindFirstChildWhichIsA("BasePart")
+            local bid = s:GetAttribute("BuildId")
+                or (s.Parent and s.Parent:GetAttribute("BuildId"))
+            if part and bid then
+                local d = (part.Position - clerkPos).Magnitude
+                if d < bestD then bestD = d; best = { bid = tostring(bid), pos = part.Position } end
+            end
+        end
+        return best
+    end
+
+    local function sitForEating(clerkPos)
+        local seat = bakerySeat(clerkPos)
+        if not seat then return false end
+        local queue = lifeRemote("QueueInteraction")
+        if not queue then return false end
+        pcall(function() LP:RequestStreamAroundAsync(seat.pos) end)
+
+        -- gerak pelan (tween noclip) ke kursi, bukan teleport
+        Move.slowTo(seat.pos + Vector3.new(0, 2.5, 0), 55)
+
+        cancelActions()
+        task.wait(0.2)
+        pcall(function()
+            queue:FireServer({ BuildId = seat.bid, InteractionId = "Sit" })
+        end)
+
+        local dl = os.clock() + 20
+        while P.selfCareOn and os.clock() < dl do
+            if Player.isBlocked() then break end
+            local phase = tostring(attr("SimActionPhase", "") or "")
+            if phase ~= "" and phase ~= "Walking" then
+                cancelActions()
+                task.wait(0.25)
+                return true
+            end
+            local c = ch()
+            local hum = c and c:FindFirstChildOfClass("Humanoid")
+            if hum and hum.Sit then return true end
+            task.wait(0.3)
+        end
+        return false
+    end
+
+    local function bakeryEat(targetPct)
+        local bc = RS:FindFirstChild("BakeryCounter")
+        local remotes = bc and bc:FindFirstChild("Remotes")
+        local order = remotes and remotes:FindFirstChild("Order")
+        local cs = RS:FindFirstChild("CookingSystem")
+        local req = cs and cs:FindFirstChild("Request")
+        if not order or not req then return false end
+
+        local target = math.min(99.5, targetPct)
+
+        -- kalau makanan sudah di tangan (dari kulkas / sisa), makan dulu
+        local held = heldFood()
+
+        if not held then
+            local npcs = workspace:FindFirstChild("ShopNPCs")
+            local clerk = npcs and npcs:FindFirstChild("BakeryClerk_Register")
+            local okPos, clerkPos = pcall(function() return clerk:GetPivot().Position end)
+            if not okPos or type(clerkPos) ~= "Vector3" then
+                clerkPos = Vector3.new(1224, 350, 3043)
+            end
+
+            local rp = root()
+            local near = rp and (rp.Position - clerkPos).Magnitude <= 20
+
+            if not near then
+                status("Self care: menuju toko roti")
+                pcall(function() LP:RequestStreamAroundAsync(clerkPos) end)
+                Move.slowTo(clerkPos + Vector3.new(0, 3, 6), 55)
+            end
+
+            -- WAJIB duduk dulu: di sinilah minigame makan bakery muncul
+            status("Self care: duduk di kursi bakery")
+            sitForEating(clerkPos)
+
+            for _, key in ipairs({ "BakeryCakeSlice", "BakeryCroissant" }) do
+                if needVal("Hunger") >= target then return true end
+                local ok, res = pcall(function() return order:InvokeServer("Order", key) end)
+                local accepted = ok and res ~= false
+                    and not (type(res) == "table" and res.Ok == false)
+                if accepted then
+                    local dl = os.clock() + 22
+                    while P.selfCareOn and os.clock() < dl do
+                        held = heldFood()
+                        if held then break end
+                        task.wait(0.35)
+                    end
+                end
+                if held then break end
+            end
+
+            if not held then
+                pcall(function() order:InvokeServer("Cancel") end)
+                return needVal("Hunger") >= target
+            end
+        end
+
+        local function eatWith(action, foodId)
+            local before = needVal("Hunger")
+            pcall(function()
+                req:FireServer({ Action = action, FoodId = foodId })
+            end)
+            local mg = cs and cs:FindFirstChild("Minigame")
+            local until_ = os.clock() + 30
+            local rising = false
+            while P.selfCareOn and P.enabled and os.clock() < until_ do
+                if Player.isBlocked() then break end
+                local now = needVal("Hunger")
+                if now >= target then break end
+                if now > before + 5 then rising = true end
+                -- minigame makan (kalau ada) diselesaikan otomatis
+                if mg and not rising then
+                    pcall(function() mg:FireServer("Auto") end)
+                end
+                local busy = LP:GetAttribute("CookingBusy") == true
+                local phase = tostring(attr("SimActionPhase", "") or "")
+                if rising and not busy and phase == "" then break end
+                -- berhenti lebih awal kalau makanan sudah tidak di tangan
+                if not rising and heldFood() == nil and os.clock() > until_ - 24 then
+                    break
+                end
+                task.wait(0.4)
+            end
+            return needVal("Hunger") >= target, needVal("Hunger") - before
+        end
+
+        status("Self care: makan di bakery (berdiri)")
+        local done = eatWith("EatStanding", held)
+
+        -- kalau belum naik: coba duduk lalu pakai aksi Eat (makan duduk)
+        if not done then
+            local again = heldFood() or held
+            if again then
+                status("Self care: coba makan sambil duduk")
+                local npcs = workspace:FindFirstChild("ShopNPCs")
+                local clerk = npcs and npcs:FindFirstChild("BakeryClerk_Register")
+                local okPos, clerkPos = pcall(function() return clerk:GetPivot().Position end)
+                if not okPos or type(clerkPos) ~= "Vector3" then
+                    clerkPos = rp.Position
+                end
+                sitForEating(clerkPos)
+                done = eatWith("Eat", again)
+            end
+        end
+        return done
+    end
+
+    ------------------------------------------------------------
+    -- Rawat SATU need sampai target. true kalau tercapai.
+    ------------------------------------------------------------
+    local function careNeed(need)
+        local target = math.min(99.5, P.targetPct)
+        local tries, used = 0, 0
+        -- Nilai awal dicatat: dipakai untuk memutuskan berhasil/tidak
+        local startVal = needVal(need)
+        while P.selfCareOn and P.enabled and tries < 4 do
+            if needVal(need) >= target then return true end
+            if Player.isBlocked() then return false end
+            tries = tries + 1
+
+            local rp = root()
+            if not rp then return false end
+
+            -- Hunger punya urutan sendiri (sama seperti script asli):
+            --   1) makanan siap di tangan / CookingRuntime
+            --   2) kulkas rumah: masak lalu makan
+            --   3) tempat makan di lot (kursi/meja)
+            --   4) bakery (hanya kalau Allow Cash Food ON)
+            if need == "Hunger" then
+                if heldFood() then
+                    status("Self care: makan makanan yang ada")
+                    local cs = RS:FindFirstChild("CookingSystem")
+                    local req = cs and cs:FindFirstChild("Request")
+                    if req then
+                        pcall(function()
+                            req:FireServer({ Action = "Eat", FoodId = heldFood() })
+                        end)
+                        local dl = os.clock() + 30
+                        while P.selfCareOn and os.clock() < dl do
+                            if needVal("Hunger") >= target then return true end
+                            task.wait(0.4)
+                        end
+                    end
+                end
+
+                if needVal("Hunger") >= target then return true end
+
+                if not ownedLot() then
+                    goHome()
+                    rp = root()
+                end
+                local lot = ownedLot()
+                if lot and eatFromFridge(lot, target) then return true end
+
+                if needVal("Hunger") >= target then return true end
+
+                local spots = findSpots(need, rp and rp.Position or Vector3.zero)
+                if #spots > 0 then
+                    used = used % #spots + 1
+                    status(string.format("Self care: makan (%d%%) -> %d%%",
+                        math.floor(needVal("Hunger")), math.floor(target)))
+                    useSpot(need, spots[used], target)
+                end
+
+                if needVal("Hunger") >= target then return true end
+
+                if P.allowCashFood then
+                    status("Self care: Hunger - beli di bakery")
+                    if bakeryEat(target) then return true end
+                end
+
+                if needVal("Hunger") < target then
+                    if not P.allowCashFood then
+                        status("Self care: Hunger - stok makanan kosong (Allow Cash Food OFF)")
+                    else
+                        status("Self care: Hunger - belum bisa ditangani")
+                    end
+                    return false
+                end
+                return true
+            end
+
+            -- Cari tempat: lot sendiri + fasilitas publik di kota.
+            -- Kalau tidak ada lot sama sekali (belum punya rumah), tetap
+            -- bisa memakai fasilitas publik - itu yang dulu hilang.
+            local fromPos = rp.Position
+            local spots = findSpots(need, fromPos)
+            if #spots == 0 and not ownedLot() then
+                goHome()
+                rp = root()
+                spots = findSpots(need, rp and rp.Position or fromPos)
+            end
+
+            if #spots > 0 then
+                used = used % #spots + 1
+                local spot = spots[used]
+                status(string.format("Self care: %s (%d%%) -> %d%%%s",
+                    need, math.floor(needVal(need)), math.floor(target),
+                    spot.public and " [publik]" or ""))
+                useSpot(need, spot, target)
+            else
+                status("Self care: " .. need
+                    .. " - tidak ada tempat (lot kosong & fasilitas publik tidak ditemukan)")
+                return false
+            end
+
+            if needVal(need) >= target then return true end
+            -- naik melewati low threshold = sudah tidak butuh, anggap selesai
+            if needVal(need) > P.lowPct and needVal(need) > startVal then
+                return true
+            end
+            task.wait(0.3)
+        end
+        return needVal(need) >= target
+            or (needVal(need) > P.lowPct and needVal(need) > startVal)
+    end
+
+    ------------------------------------------------------------
+    -- Sesi Take Care of Myself
+    --   satu need dihabiskan sampai target -> need berikutnya.
+    --   Selesai kalau semua need yang di-toggle sudah di atas lowPct
+    --   dan yang dikerjakan sudah mencapai target.
+    ------------------------------------------------------------
+    local function selfCareSession()
+        P.working = true
+        st.selfBusy = true
+        local target = math.min(99.5, P.targetPct)
+        local guard = os.clock() + 900
+
+        -- Aturan (sesuai permintaan):
+        --   - tiap giliran cek ulang: hanya need yang MASIH di bawah lowPct
+        --   - need yang sudah naik di atas lowPct tidak dikerjakan lagi
+        --     pada sesi ini (tidak ada penanda "done" permanen)
+        --   - sesi baru dianggap selesai kalau TIDAK ADA need ter-toggle
+        --     yang masih di bawah lowPct, ATAU semua yang tersisa gagal
+        --     ditangani (tidak ada tempat / diblok / cooldown)
+        --   Sengaja TIDAK memakai pesan "selesai" kalau masih ada need
+        --   rendah yang belum tertangani - itu yang membuat fitur tampak
+        --   diam padahal masih butuh kerja.
+        local handled = {}          -- need yang sudah dikerjakan sesi ini
+
+        while P.selfCareOn and P.enabled and os.clock() < guard do
+            if Player.isBlocked() then
+                status("Self care: menunggu pulih (pingsan/beku)")
+                task.wait(1)
+            else
+                -- pilih need terendah yang masih benar-benar butuh
+                local pick, pickVal = nil, math.huge
+                for _, n in ipairs(NEEDS_ALL) do
+                    if P.needs[n] and not skipped(n) and not handled[n] then
+                        local v = needVal(n)
+                        if v <= P.lowPct and v < target and v < pickVal then
+                            pick, pickVal = n, v
+                        end
+                    end
+                end
+
+                if not pick then break end
+
+                status(string.format("Self care: %s (%d%%)",
+                    pick, math.floor(needVal(pick))))
+
+                local before = needVal(pick)
+                local ok = careNeed(pick)
+                local after = needVal(pick)
+
+                -- Tandai sudah dikerjakan pada sesi ini apa pun hasilnya.
+                handled[pick] = true
+
+                if ok or after >= target then
+                    status(string.format("Self care: %s selesai (%d%%)",
+                        pick, math.floor(after)))
+                elseif after > before + 0.5 then
+                    -- naik tapi belum melewati lowPct: jangan ulang di sesi
+                    -- ini, dan beri jeda singkat supaya sesi berikutnya tidak
+                    -- langsung mengejar need yang sama tanpa henti.
+                    if after <= P.lowPct then
+                        st.skipUntil[pick] = os.clock() + 20
+                    end
+                    status(string.format("Self care: %s naik ke %d%%",
+                        pick, math.floor(after)))
+                else
+                    -- benar-benar tidak ada progres
+                    st.skipUntil[pick] = os.clock() + 60
+                    status(string.format(
+                        "Self care: %s gagal (%d%%), coba need lain",
+                        pick, math.floor(after)))
+                end
+            end
+        end
+
+        st.selfBusy = false
+        P.working = false
+
+        -- pesan akhir harus jujur: kalau masih ada need rendah yang belum
+        -- tertangani, jangan bilang "selesai".
+        local left = {}
+        for _, n in ipairs(NEEDS_ALL) do
+            if P.needs[n] and needVal(n) <= P.lowPct then
+                left[#left + 1] = n
+            end
+        end
+        if #left == 0 then
+            status("Self care selesai (semua need aman)")
+        else
+            status("Self care berhenti, belum tertangani: "
+                .. table.concat(left, ", "))
+        end
+    end
+
+    ------------------------------------------------------------
+    -- Anti faint: kalau energy rendah, tidur di lot
+    ------------------------------------------------------------
+    local function needsRest()
+        if not P.antiFaintOn then return false end
+        if Player.isBlocked() then return false end
+        if skipped("Energy") then return false end
+        return needVal("Energy") <= P.lowPct
+    end
+
+    local function restIfNeeded()
+        if not needsRest() then return false end
+        local rp = root()
+        if not rp then return false end
+        local spots = findSpots("Energy", rp.Position)
+        if #spots == 0 and not ownedLot() then
+            goHome()
+            rp = root()
+            spots = findSpots("Energy", rp and rp.Position or Vector3.zero)
+        end
+        if #spots == 0 then
+            st.skipUntil["Energy"] = os.clock() + 120
+            return false
+        end
+
+        local spot = spots[1]
+        local queue = lifeRemote("QueueInteraction")
+        if not queue then return false end
+
+        status("Anti-Faint: tidur (" .. math.floor(needVal("Energy")) .. "%)")
+        P.working = true
+        cancelActions()
+        task.wait(0.3)
+        Move.slowTo(spot.pos + Vector3.new(0, 3.0, 3), 55)
+        task.wait(0.25)
+        pcall(function()
+            queue:FireServer({ BuildId = spot.buildId, InteractionId = spot.ixId })
+        end)
+
+        local deadline = os.clock() + 90
+        while P.antiFaintOn and os.clock() < deadline do
+            if Player.isBlocked() then break end
+            local c = ch()
+            if c and c:GetAttribute("SleepActive") == true then break end
+            if needVal("Energy") > P.lowPct + 5 then break end
+            task.wait(0.5)
+        end
+        P.working = false
+        return true
+    end
+
+    ------------------------------------------------------------
+    -- Apakah Player perlu mengerjakan sesuatu sekarang?
+    -- Dipakai loop utama untuk MENAHAN job lebih dulu.
+    ------------------------------------------------------------
+    function Player.needsAttention()
+        if not P.enabled then return false end
+        if st.selfBusy then return true end
+        if P.recoverOn and Player.isBlocked() then return true end
+        if P.antiFaintOn and needsRest() then return true end
+        if P.selfCareOn then
+            for _, need in ipairs(NEEDS_ALL) do
+                if P.needs[need] and needVal(need) <= P.lowPct
+                   and not skipped(need) then
+                    return true
+                end
+            end
+        end
+        return false
+    end
+
+    ------------------------------------------------------------
+    -- Jalankan pekerjaan Player (blocking). Job sudah ditahan.
+    ------------------------------------------------------------
+    function Player.step()
+        if not P.enabled then return false end
+        local did = false
+
+        -- Auto Recover: bangun / thaw (polling cepat)
+        if P.recoverOn then
+            wakeStep()
+            did = true
+        end
+
+        -- Anti-Faint: tidur bila energy rendah
+        if P.antiFaintOn and needsRest() then
+            restIfNeeded()
+            did = true
+        end
+
+        -- Take Care of Myself: satu sesi, need satu per satu
+        if P.selfCareOn and not Player.isBlocked() then
+            local anyLow = false
+            for _, need in ipairs(NEEDS_ALL) do
+                if P.needs[need] and needVal(need) <= P.lowPct
+                   and not skipped(need) then
+                    anyLow = true
+                    break
+                end
+            end
+            if anyLow then
+                selfCareSession()
+                did = true
+            end
+        end
+
+        return did
+    end
+
+    function Player.isWorking() return P.working end
+    function Player.cfg() return P end
+
+    Player.toggle = function()
+        P.enabled = P.recoverOn or P.antiFaintOn or P.selfCareOn
+        if not P.selfCareOn then st.selfBusy = false end
+    end
+end
+
+-- ============================================================
+-- [3d] JOB BARU: COOK v1 / FISHING v1 / PAINTING v1
+--      Semua logika diambil dari modul Justiplay terbaru
+--      (roburbia_mod_diner / fishing), hanya bagian
+--      gerak manual diganti Move.slowTo (tween noclip) atau
+--      teleport cepat sesuai setting Misc.
+--
+--   Aturan bersama:
+--     - satu job aktif pada satu waktu (lock silang di UI)
+--     - memakai JobRequest "TeleportToWork"/"ClockIn"/"ClockOut"
+--     - menghormati Take Care of Myself (job ditahan saat self care)
+-- ============================================================
+local JobsCfg = {
+    delay = 0,          -- jeda antar tugas (detik), default 0
+    flyWait = false,    -- tunggu di langit saat tidak ada tugas
+}
+
+-- helper umum untuk semua job baru
+local JobLib = {}
+do
+    local function ch()
+        local c = LP.Character
+        if not c then return nil end
+        return c, c:FindFirstChild("HumanoidRootPart"), c:FindFirstChildOfClass("Humanoid")
+    end
+
+    function JobLib.parts()
+        local c, rp, hum = ch()
+        return c, rp, hum
+    end
+
+    function JobLib.attr(name, def)
+        local ok, v = pcall(function() return LP:GetAttribute(name) end)
+        if ok and v ~= nil then return v end
+        return def
+    end
+
+    function JobLib.num(v, def)
+        local n = tonumber(v)
+        if n == nil then return def end
+        return n
+    end
+
+    function JobLib.remote(path, name)
+        local node = RS
+        for _, seg in ipairs(path) do
+            node = node and node:FindFirstChild(seg)
+            if not node then return nil end
+        end
+        return node:FindFirstChild(name)
+    end
+
+    function JobLib.require(path)
+        local node = RS
+        for _, seg in ipairs(path) do
+            node = node and node:FindFirstChild(seg)
+            if not node then return nil end
+        end
+        local ok, mod = pcall(require, node)
+        if ok and type(mod) == "table" then return mod end
+        return nil
+    end
+
+    -- job request lewat RemoteFunction (bisa balik {Ok=..., Message=...})
+    function JobLib.invoke(cmd, arg, hasArg)
+        if not JobRequest then return { Ok = false, Message = "JobRequest tidak ada" } end
+        local ok, res = pcall(function()
+            if JobRequest:IsA("RemoteFunction") then
+                if hasArg == false then return JobRequest:InvokeServer(cmd) end
+                return JobRequest:InvokeServer(cmd, arg)
+            else
+                if hasArg == false then JobRequest:FireServer(cmd)
+                else JobRequest:FireServer(cmd, arg) end
+                return nil
+            end
+        end)
+        if not ok then return { Ok = false, Message = tostring(res) } end
+        if type(res) == "table" then return res end
+        return { Ok = true }
+    end
+
+    -- lepas dari duduk / kursi sebelum teleport kerja
+    function JobLib.unsit()
+        local c, rp, hum = ch()
+        if not hum then return end
+        local sitting = hum.Sit or hum.SeatPart ~= nil
+            or (c and c:GetAttribute("BikeRiding") == true)
+        if not sitting then return end
+        pcall(function() hum.Sit = false end)
+        pcall(function() hum.Jump = true end)
+        pcall(function() hum:ChangeState(Enum.HumanoidStateType.GettingUp) end)
+        task.wait(0.25)
+    end
+
+    local function skipTutorial(jobId)
+        if JobLib.attr("JobTutorial", nil) ~= jobId then return end
+        local tut = RS:FindFirstChild("JobTutorial")
+        local rem = tut and tut:FindFirstChild("Remote")
+        if rem then
+            pcall(function() rem:FireServer("Skip", jobId) end)
+            task.wait(0.25)
+        end
+    end
+    JobLib.skipTutorial = skipTutorial
+
+    -- Clock in yang benar (urutan diambil dari modul core asli):
+    --   1) sudah shift job ini? -> selesai
+    --   2) ada shift lain -> ClockOut, tunggu JobShift nil
+    --   3) TeleportToWork(jobId) -> cek hasil .Ok / .Target
+    --   4) tunggu karakter benar-benar dekat Target (maks 45 stud)
+    --   5) ClockIn(jobId) -> tunggu JobShift == jobId
+    --   6) skip tutorial kalau ada
+    function JobLib.ensureShift(jobId, isActive)
+        local function active() return (isActive == nil) or isActive() end
+        if not active() then return false, "cancelled" end
+
+        if JobLib.attr("JobShift", nil) == jobId then
+            skipTutorial(jobId)
+            return true
+        end
+
+        local cur = JobLib.attr("JobShift", nil)
+        if cur ~= nil and cur ~= "" then
+            JobLib.invoke("ClockOut", nil, false)
+            local dl = os.clock() + 4
+            while active() and os.clock() < dl do
+                local now = JobLib.attr("JobShift", nil)
+                if now == nil or now == "" then break end
+                task.wait(0.1)
+            end
+            if not active() then return false, "cancelled" end
+        end
+
+        JobLib.unsit()
+        task.wait(0.2)
+        if not active() then return false, "cancelled" end
+
+        -- Teleport ke tempat kerja JOB INI (bukan "Market")
+        local res = JobLib.invoke("TeleportToWork", jobId)
+        if res.Ok == false then
+            -- pesan bisa berisi cooldown "12 s"
+            local secs = tonumber(string.match(tostring(res.Message or ""), "(%d+)%s*s"))
+            if secs and secs > 0 and secs <= 30 then
+                local until_ = os.clock() + secs + 0.6
+                while active() and os.clock() < until_ do task.wait(0.2) end
+                if not active() then return false, "cancelled" end
+                JobLib.unsit()
+                res = JobLib.invoke("TeleportToWork", jobId)
+            end
+        end
+        if res.Ok == false then
+            return false, tostring(res.Message or ("Gagal teleport ke " .. jobId))
+        end
+
+        -- pastikan karakter benar-benar sampai di tempat kerja
+        if typeof(res.Target) == "Vector3" then
+            local okNear = false
+            local dl = os.clock() + 3
+            while active() and os.clock() < dl do
+                local c, rp = ch()
+                if rp and (rp.Position - res.Target).Magnitude <= 45 then
+                    okNear = true
+                    break
+                end
+                task.wait(0.1)
+            end
+            if not okNear then
+                -- teleport manual sebagai cadangan
+                local c, rp = ch()
+                if rp then
+                    pcall(function() rp.CFrame = CFrame.new(res.Target + Vector3.new(0, 3, 0)) end)
+                    task.wait(0.6)
+                end
+            end
+        end
+
+        task.wait(0.35)
+        if not active() then return false, "cancelled" end
+
+        if JobLib.attr("JobShift", nil) ~= jobId then
+            local inRes = JobLib.invoke("ClockIn", jobId)
+            local dl = os.clock() + 5
+            while active() and os.clock() < dl do
+                if JobLib.attr("JobShift", nil) == jobId then break end
+                task.wait(0.1)
+            end
+            if JobLib.attr("JobShift", nil) ~= jobId then
+                return false, tostring(inRes.Message or ("Tidak bisa ClockIn " .. jobId))
+            end
+        end
+
+        skipTutorial(jobId)
+        return true
+    end
+
+    -- Ambil Frame kerja job dengan VALIDASI.
+    -- Kalau Frame() error atau menghasilkan CFrame kosong (0,0,0),
+    -- jangan dipakai: kalau dipakai, semua koordinat jadi origin dan
+    -- karakter "terpental" jauh. Return nil = jangan bergerak.
+    function JobLib.frameOf(conf)
+        if not conf or type(conf.Frame) ~= "function" then return nil end
+        local ok, cf = pcall(function() return conf.Frame() end)
+        if not ok or typeof(cf) ~= "CFrame" then return nil end
+        if cf.Position.Magnitude < 1 then return nil end
+        return cf
+    end
+
+    -- Gerak aman: tidak akan melompat ke titik yang terlalu jauh dari
+    -- posisi sekarang tanpa alasan (mencegah teleport acak).
+    function JobLib.safeGo(pos, maxJump)
+        local c, rp = ch()
+        if not rp or typeof(pos) ~= "Vector3" then return false end
+        local d = (pos - rp.Position).Magnitude
+        if maxJump and d > maxJump then
+            return false
+        end
+        return JobLib.go(pos)
+    end
+
+    -- Clock out (dipakai saat toggle dimatikan)
+    function JobLib.clockOut(ownJob)
+        local cur = JobLib.attr("JobShift", nil)
+        if cur == nil or cur == "" then return end
+        if ownJob and cur ~= ownJob then return end
+        JobLib.unsit()
+        JobLib.invoke("ClockOut", nil, false)
+        local dl = os.clock() + 4
+        while os.clock() < dl do
+            local now = JobLib.attr("JobShift", nil)
+            if now == nil or now == "" then break end
+            task.wait(0.1)
+        end
+    end
+
+    -- gerak ke titik: ikut setting Misc (instant/tween) untuk job baru
+    -- Gerak ke titik kerja. Titik = posisi berdiri (persis seperti
+    -- script asli memakai MoveTo(stand)), bukan digeser.
+    --   instant -> tween sangat cepat + noclip (aman dari rollback)
+    --   tween   -> tween sesuai "Tween speed" di Misc
+    function JobLib.go(pos, _unusedReach)
+        local c, rp, hum = ch()
+        if not rp then return false end
+        pcall(function() LP:RequestStreamAroundAsync(pos) end)
+        task.wait(0.05)
+
+        local dest = pos + Vector3.new(0, 3, 0)
+        local dist = (dest - rp.Position).Magnitude
+        if dist < 1.5 then return true end
+
+        if shared.mode == "instant" then
+            Move.slowTo(dest, 900, 3)          -- cepat tapi tetap noclip
+        else
+            Move.slowTo(dest, math.max(60, shared.speed or 200))
+        end
+        task.wait(0.08)
+        return true
+    end
+
+    -- posisi model (GetPivot) yang aman
+    function JobLib.pivot(inst)
+        if not inst then return nil end
+        local ok, cf = pcall(function() return inst:GetPivot() end)
+        if ok and typeof(cf) == "CFrame" then return cf.Position end
+        return nil
+    end
+
+    -- Fly Wait: simpan posisi, angkat karakter, kunci.
+    -- Dipanggil berkali-kali tidak menaikkan lagi (sudah di langit).
+    function JobLib.park(sky, key)
+        local c, rp = ch()
+        if not rp then return end
+        if sky[key] then
+            pcall(function() rp.Anchored = true end)
+            return
+        end
+        sky[key] = rp.Position
+        pcall(function() rp.CFrame = CFrame.new(rp.Position + Vector3.new(0, 120, 0)) end)
+        pcall(function() rp.Anchored = true end)
+    end
+
+    function JobLib.unpark(sky, key)
+        local back = sky[key]
+        if not back then
+            local c, rp = ch()
+            if rp then pcall(function() rp.Anchored = false end) end
+            return
+        end
+        local c, rp = ch()
+        if not rp then sky[key] = nil; return end
+        pcall(function() rp.Anchored = false end)
+        pcall(function() rp.CFrame = CFrame.new(back) end)
+        pcall(function() rp.AssemblyLinearVelocity = Vector3.zero end)
+        sky[key] = nil
+    end
+end
+
+-- ============================================================
+-- AUTO FLORIST v1
+--   Sumber: roburbia_mod_diner.obf.luau
+-- AUTO COOK v1 (Diner)
+--   Sumber: roburbia_mod_diner.obf.luau
+--   ReplicatedStorage.DinerJob: Remote, DinerConfig, State
+--     State.Orders -> atribut State(Seated/Cooking/Tip)/Seat/Dish/Got
+--     State.Slots  -> atribut Kind / PlacedAt / FlipAt
+--   Karakter: atribut DinerHold ("Raw|x|n" atau "Tray|a,b,c|")
+--   Aksi: Greet,id | Give,id | Take,idx,time | Flip,idx,time |
+--     Place,idx | Scrape,idx | Drop,nil | Grab,kind
+-- ============================================================
+local Cook = {}
+do
+    local C = {
+        enabled = false,
+        delay = 0,
+        flyWait = false,
+    }
+    local st = { working = false, sky = {}, cooldown = {}, cfgCache = nil, stateNode = nil }
+
+    local function status(s)
+        Cook.status = s
+        logLine("COOK", s)
+        if Cook.onStatus then pcall(Cook.onStatus, s) end
+    end
+    Cook.status = "Siap"
+
+    local function cd(key, sec) st.cooldown[key] = os.clock() + (sec or 0.4) end
+    local function ready(key) return os.clock() >= (st.cooldown[key] or 0) end
+
+    local function cfgMod()
+        if st.cfgCache then return st.cfgCache end
+        st.cfgCache = JobLib.require({ "DinerJob", "DinerConfig" })
+        return st.cfgCache
+    end
+
+    local function remote()
+        return JobLib.remote({ "DinerJob" }, "Remote")
+    end
+
+    local function stateRoot()
+        if st.stateNode and st.stateNode.Parent then return st.stateNode end
+        local job = RS:FindFirstChild("DinerJob")
+        st.stateNode = job and job:FindFirstChild("State") or nil
+        return st.stateNode
+    end
+
+    local function childrenOf(name)
+        local root = stateRoot()
+        local node = root and root:FindFirstChild(name)
+        if not node then return {} end
+        return node:GetChildren()
+    end
+
+    local function act(name, ...)
+        local rem = remote()
+        if not rem then return false end
+        local args = table.pack(...)
+        return (pcall(function() rem:FireServer(table.unpack(args, 1, args.n)) end))
+    end
+
+    -- status masak satu slot
+    local function slotPhase(conf, kind, placedAt, flipAt, now)
+        local item = conf.Items and conf.Items[kind]
+        if not item then return nil end
+        local readyAt, stage
+        if item.Side1 and not flipAt then
+            readyAt = placedAt + item.Side1; stage = "Side1"
+        elseif item.Side1 then
+            readyAt = flipAt + item.Side2; stage = "Side2"
+        else
+            readyAt = placedAt + (item.Cook or 0); stage = "Cook"
+        end
+        local over = now - readyAt
+        local phase = "Cooking"
+        if over >= 0 then
+            if over <= conf.Perfect then phase = "Perfect"
+            elseif over <= conf.Window then phase = "Good"
+            elseif over <= conf.Window + conf.Scorch then phase = "Late"
+            else phase = item.Auto and "Perfect" or "Burnt" end
+        end
+        return { stage = stage, over = over, phase = phase, auto = item.Auto == true }
+    end
+
+    -- parse isi tangan
+    local function parseHold(conf, holdStr)
+        if type(holdStr) ~= "string" or holdStr == "" then
+            return nil, nil, 0, {}, {}
+        end
+        local kind, rest, extra = string.match(holdStr, "^(%w+)|([^|]*)|?(.*)$")
+        if kind == "Raw" and conf.Items and conf.Items[rest] then
+            return "Raw", rest, JobLib.num(extra, 1), {}, {}
+        elseif kind == "Tray" then
+            local list, map = {}, {}
+            for item in string.gmatch(rest or "", "[^,]+") do
+                if conf.Items and conf.Items[item] then
+                    list[#list + 1] = item
+                    map[item] = (map[item] or 0) + 1
+                end
+            end
+            return "Tray", nil, #list, list, map
+        end
+        return nil, nil, 0, {}, {}
+    end
+
+    -- Kirim satu aksi dike + tunggu konfirmasi (checkFn).
+    -- Diambil dari lfrAeiuyIqr di modul diner asli: kalau server menolak
+    -- "TooFar", reposisi lalu coba sekali lagi.
+    local function FG_on() return C.enabled end
+
+    local function dinerAct(name, checkFn, ...)
+        local rem = remote()
+        if not rem then return false end
+        local args = table.pack(...)
+        for attempt = 1, 2 do
+            local ok = pcall(function()
+                rem:FireServer(table.unpack(args, 1, args.n))
+            end)
+            if not ok then return false end
+            local dl = os.clock() + 0.9
+            while FG_on() and os.clock() < dl do
+                if checkFn and checkFn() then return true end
+                task.wait(0.05)
+            end
+            if checkFn and checkFn() then return true end
+            if attempt == 1 then
+                -- kemungkinan TooFar: maju sedikit lalu ulangi
+                task.wait(0.25)
+            end
+        end
+        return false
+    end
+
+    -- berdiri di dekat posisi dunia (dipakai semua aksi diner)
+    local function dinerGo(pos)
+        if not pos then return end
+        JobLib.safeGo(pos, 400)
+    end
+
+    function Cook.step()
+        if not C.enabled then return false end
+        local c, rp, hum = JobLib.parts()
+        if not rp or not hum or hum.Health <= 0 then task.wait(0.5); return true end
+        if Player.needsAttention() then
+            status("Ditahan: Take Care of Myself"); task.wait(0.5); return true
+        end
+
+        local conf = cfgMod()
+        if not conf or not remote() then
+            status("DinerJob belum siap (config/Remote kosong)"); task.wait(1); return true
+        end
+        if not stateRoot() then
+            status("State DinerJob belum ada, tunggu..."); task.wait(1); return true
+        end
+        local shifted, why = JobLib.ensureShift("Diner", function() return C.enabled end)
+        if not shifted then
+            status("Clock in Diner gagal: " .. tostring(why)); task.wait(2); return true
+        end
+
+        local frame = JobLib.frameOf(conf)
+        if not frame then
+            status("Frame kerja Diner belum terbaca, ulangi")
+            st.working = false
+            task.wait(1)
+            return true
+        end
+
+        st.working = true
+        local now = workspace:GetServerTimeNow()
+        local holdStr = c:GetAttribute("DinerHold")
+        local hKind, hItem, hCount, hList, hMap = parseHold(conf, holdStr)
+
+        local function world(x, z)
+            return frame * Vector3.new(x, (conf.FloorY or 0), z)
+        end
+        local function slotPos(cfg)
+            return world(cfg.X, math.min(cfg.Z - 1.45, 10.35))
+        end
+        local function servePos2(seat)
+            local s = conf.Stools and conf.Stools[seat]
+            if not s then return nil end
+            return world(s.X, (conf.Counter and conf.Counter.CookZ or 0) + 1.2)
+        end
+        local function binPos(kind)
+            local b = conf.Bins and conf.Bins[kind]
+            if not b then return world(conf.Pans.X, conf.Pans.Z - 1.2) end
+            return world(b.X, math.min(b.Z - 1.9, 10.35))
+        end
+
+        -- ---------- baca state ----------
+        local seated, cooking, tips = {}, {}, {}
+        local needed = {}
+        for _, o in ipairs(childrenOf("Orders")) do
+            local id = tonumber(o.Name)
+            local state = o:GetAttribute("State")
+            local seat = o:GetAttribute("Seat")
+            local dish = o:GetAttribute("Dish")
+            if id and seat and conf.Stools and conf.Stools[seat] then
+                if state == "Seated" then
+                    seated[#seated + 1] = { id = id, inst = o, seat = seat,
+                        seatedAt = o:GetAttribute("SeatedAt") or 0 }
+                elseif state == "Tip" then
+                    tips[#tips + 1] = { id = id, inst = o, seat = seat }
+                elseif state == "Cooking" and dish and conf.Dishes and conf.Dishes[dish] then
+                    local d = conf.Dishes[dish]
+                    local need, total = {}, 0
+                    for _, item in ipairs(d.Items or {}) do
+                        need[item] = (need[item] or 0) + 1
+                        total = total + 1
+                    end
+                    for gotItem in string.gmatch(o:GetAttribute("Got") or "", "[^,]+") do
+                        if (need[gotItem] or 0) > 0 then
+                            need[gotItem] = need[gotItem] - 1
+                            total = total - 1
+                        end
+                    end
+                    for item, n in pairs(need) do
+                        if n > 0 then needed[item] = (needed[item] or 0) + n end
+                    end
+                    cooking[#cooking + 1] = {
+                        id = id, inst = o, seat = seat, dish = dish,
+                        need = need, total = total,
+                        deadline = (o:GetAttribute("SeatedAt") or now)
+                            + (o:GetAttribute("Patience") or 120),
+                    }
+                end
+            end
+        end
+        table.sort(seated, function(a, b) return a.seatedAt < b.seatedAt end)
+        table.sort(cooking, function(a, b) return a.deadline < b.deadline end)
+
+        local freeSlots = { Griddle = {}, Fryer = {}, Urn = {}, Iron = {}, Mixer = {} }
+        local slotUsed = {}
+        local flipTarget, takeTarget, sideTarget, scrapTarget = nil, nil, nil, nil
+        local slotsNode = stateRoot() and stateRoot():FindFirstChild("Slots")
+        for idx, slotCfg in ipairs(conf.Slots or {}) do
+            local inst = slotsNode and slotsNode:FindFirstChild(tostring(idx))
+            local kind = inst and inst:GetAttribute("Kind")
+            local placed = inst and inst:GetAttribute("PlacedAt")
+            local flipAt = inst and inst:GetAttribute("FlipAt")
+            if inst and kind and placed then
+                slotUsed[kind] = (slotUsed[kind] or 0) + 1
+                local ph = slotPhase(conf, kind, placed, flipAt, now)
+                if ph then
+                    if ph.phase == "Burnt" and not ph.auto then
+                        scrapTarget = scrapTarget or { idx = idx, cfg = slotCfg, inst = inst }
+                    elseif ph.stage == "Side1" then
+                        if ph.over >= 0.04 then
+                            if not flipTarget or ph.over > flipTarget.over then
+                                flipTarget = { idx = idx, cfg = slotCfg, inst = inst, over = ph.over }
+                            end
+                        elseif ph.over >= -0.85 then
+                            if not sideTarget or ph.over > sideTarget.over then
+                                sideTarget = { cfg = slotCfg, stage = "Side1", over = ph.over }
+                            end
+                        end
+                    else
+                        if ph.over >= 0.04 then
+                            if not takeTarget or ph.over > takeTarget.over then
+                                takeTarget = { idx = idx, cfg = slotCfg, inst = inst,
+                                               over = ph.over, auto = ph.auto }
+                            end
+                        elseif ph.over >= -0.85 then
+                            if not sideTarget or ph.over > sideTarget.over then
+                                sideTarget = { cfg = slotCfg, stage = ph.stage, over = ph.over }
+                            end
+                        end
+                    end
+                end
+            elseif freeSlots[slotCfg.Kind] then
+                freeSlots[slotCfg.Kind][#freeSlots[slotCfg.Kind] + 1] = idx
+            end
+        end
+
+        local remain = {}
+        for item, n in pairs(needed) do
+            remain[item] = n - (slotUsed[item] or 0)
+                - (hKind == "Tray" and (hMap[item] or 0) or 0)
+        end
+
+        local trayMax = conf.TrayMax or 3
+        local trayHasRoom = (hKind ~= "Tray") or (hCount < trayMax)
+        local did = false
+
+        -- ---------- urutan aksi (persis urutan asli) ----------
+
+        -- 1) FLIP sisi kedua
+        if flipTarget then
+            dinerGo(slotPos(flipTarget.cfg))
+            local inst = flipTarget.inst
+            if dinerAct("Flip", function()
+                    return not inst.Parent or inst:GetAttribute("FlipAt") ~= nil
+                        or inst:GetAttribute("Kind") == nil
+                end, "Flip", flipTarget.idx, workspace:GetServerTimeNow()) then
+                did = true
+                status("Balik masakan slot " .. flipTarget.idx)
+            end
+        -- 2) TAKE kalau slot lewat matang & tangan bisa menampung
+        elseif takeTarget and trayHasRoom then
+            dinerGo(slotPos(takeTarget.cfg))
+            local inst = takeTarget.inst
+            local holdBefore = holdStr
+            if dinerAct("Take", function()
+                    return inst:GetAttribute("Kind") == nil
+                        or c:GetAttribute("DinerHold") ~= holdBefore
+                end, "Take", takeTarget.idx, workspace:GetServerTimeNow()) then
+                did = true
+                status("Angkat masakan slot " .. takeTarget.idx)
+            end
+        -- 3) PLACE bahan mentah ke slot kosong
+        elseif hKind == "Raw" then
+            local itemCfg = conf.Items and conf.Items[hItem]
+            local stations = {}
+            if itemCfg then
+                if itemCfg.Station then stations[#stations + 1] = itemCfg.Station end
+                if type(itemCfg.Also) == "table" then
+                    for k in pairs(itemCfg.Also) do stations[#stations + 1] = k end
+                end
+            end
+            for _, kindName in ipairs(stations) do
+                local list = freeSlots[kindName]
+                if list and #list > 0 then
+                    local idx = list[1]
+                    local slotCfg = conf.Slots and conf.Slots[idx]
+                    if slotCfg then
+                        dinerGo(slotPos(slotCfg))
+                        local inst = slotsNode and slotsNode:FindFirstChild(tostring(idx))
+                        local holdBefore = holdStr
+                        if dinerAct("Place", function()
+                                return (inst and inst:GetAttribute("Kind") ~= nil)
+                                    or c:GetAttribute("DinerHold") ~= holdBefore
+                            end, "Place", idx) then
+                            did = true
+                            status("Taruh " .. tostring(hItem) .. " ke " .. kindName)
+                        end
+                    end
+                    break
+                end
+            end
+            if not did then
+                dinerGo(world(conf.Pans.X, conf.Pans.Z - 1.2))
+                local holdBefore = holdStr
+                if dinerAct("Drop", function()
+                        return c:GetAttribute("DinerHold") ~= holdBefore
+                    end, "Drop", nil) then
+                    did = true
+                end
+            end
+        -- 4) SCRAPE buang gosong
+        elseif scrapTarget then
+            dinerGo(slotPos(scrapTarget.cfg))
+            local inst = scrapTarget.inst
+            if dinerAct("Scrape", function()
+                    return inst:GetAttribute("Kind") == nil
+                end, "Scrape", scrapTarget.idx) then
+                did = true
+                status("Buang gosong slot " .. scrapTarget.idx)
+            end
+        -- 5) SERVE tray ke tamu
+        elseif hKind == "Tray" then
+            local target = nil
+            for _, ord in ipairs(cooking) do
+                local hits = 0
+                for item, have in pairs(hMap) do
+                    local want = ord.need[item] or 0
+                    if want > 0 then hits = hits + math.min(have, want) end
+                end
+                if hits > 0 then
+                    if not target or ord.deadline < target.deadline - 2 then
+                        target = ord
+                    end
+                end
+            end
+            if target then
+                dinerGo(servePos2(target.seat))
+                local inst = target.inst
+                local gotBefore = inst:GetAttribute("Got") or ""
+                if dinerAct("Give", function()
+                        return not inst.Parent
+                            or inst:GetAttribute("State") ~= "Cooking"
+                            or (inst:GetAttribute("Got") or "") ~= gotBefore
+                    end, "Give", target.id) then
+                    did = true
+                    status("Antar pesanan #" .. target.id)
+                end
+            elseif #seated > 0 then
+                local ord = seated[1]
+                dinerGo(servePos2(ord.seat))
+                local inst = ord.inst
+                if dinerAct("Give", function()
+                        return not inst.Parent or inst:GetAttribute("State") ~= "Seated"
+                    end, "Give", ord.id) then
+                    did = true
+                    status("Sambut tamu #" .. ord.id)
+                end
+            else
+                dinerGo(conf.Scrap and world(conf.Scrap.X, conf.Scrap.Z - 1.5)
+                    or world(conf.Pans.X, conf.Pans.Z - 1.2))
+                local holdBefore = holdStr
+                if dinerAct("Drop", function()
+                        return c:GetAttribute("DinerHold") ~= holdBefore
+                    end, "Drop", nil) then
+                    did = true
+                end
+            end
+        -- 6) GREET tamu yang baru duduk (wajib walau belum masak)
+        elseif #seated > 0 then
+            local ord = seated[1]
+            dinerGo(servePos2(ord.seat))
+            local inst = ord.inst
+            if dinerAct("Give", function()
+                    return not inst.Parent or inst:GetAttribute("State") ~= "Seated"
+                end, "Give", ord.id) then
+                did = true
+                status("Sambut tamu #" .. ord.id)
+            end
+        -- 7) ambil tip
+        elseif #tips > 0 then
+            local t = tips[1]
+            dinerGo(servePos2(t.seat))
+            local inst = t.inst
+            local balBefore = JobLib.num(LP:GetAttribute("EconomyBalance"), 0)
+            if dinerAct("Give", function()
+                    return not inst.Parent
+                        or inst:GetAttribute("State") ~= "Tip"
+                        or JobLib.num(LP:GetAttribute("EconomyBalance"), 0) > balBefore
+                end, "Give", t.id) then
+                did = true
+                status("Ambil tip #" .. t.id)
+            end
+        -- 8) ambil bahan mentah
+        elseif hKind == nil then
+            local wantItem = nil
+            for item, n in pairs(needed) do
+                if n > 0 and (remain[item] or 0) > 0 then
+                    local ic = conf.Items and conf.Items[item]
+                    wantItem = (ic and ic.From) or item
+                    break
+                end
+            end
+            if wantItem then
+                dinerGo(binPos(wantItem))
+                local holdBefore = holdStr
+                if dinerAct("Grab", function()
+                        return c:GetAttribute("DinerHold") ~= holdBefore
+                    end, "Grab", wantItem) then
+                    did = true
+                    status("Ambil " .. tostring(wantItem))
+                end
+            end
+        end
+
+        -- 9) tetap ada slot yang perlu diawasi: tunggu sebentar di dapur
+        if not did and (flipTarget or sideTarget or takeTarget) then
+            local watch = sideTarget and sideTarget.cfg or (takeTarget and takeTarget.cfg)
+            if watch then dinerGo(slotPos(watch)) end
+        end
+
+        if not did then
+            if C.flyWait then
+                JobLib.park(st.sky, "cook")
+                status("Fly Wait: menunggu pesanan")
+                task.wait(0.5)
+            else
+                JobLib.unpark(st.sky, "cook")
+                status(string.format("Menunggu tamu (%d duduk, %d masak, %d tip)",
+                    #seated, #cooking, #tips))
+                task.wait(0.4)
+            end
+        else
+            JobLib.unpark(st.sky, "cook")
+        end
+
+        st.working = false
+        if C.delay > 0 then task.wait(C.delay) end
+        return true
+    end
+
+    function Cook.setEnabled(on)
+        C.enabled = on and true or false
+        if not C.enabled then
+            st.working = false
+            JobLib.unpark(st.sky, "cook")
+            JobLib.clockOut("Diner")
+            status("Auto Cook OFF")
+        else
+            status("Auto Cook ON")
+        end
+    end
+    function Cook.cfg() return C end
+    function Cook.isWorking() return st.working end
+    function Cook.unparkSky() JobLib.unpark(st.sky, "cook") end
+end
+
+-- ============================================================
+-- AUTO FISHING v1
+--   Sumber: roburbia_mod_fishing.obf.luau
+--   ReplicatedStorage.FishingSystem.Event
+--     Start(spot, false) | Cast(power) | Hook | Stop
+--   FishingSpots folder: BasePart dengan tag "FishingSpot"
+--   Fight reel: PlayerGui.FishingHUD.Fight.Water.Bar & Fish,
+--     kontrol lewat require(FishingSystem.UI).Holding(bool)
+-- ============================================================
+local Fishing = {}
+do
+    local FG = {
+        enabled = false,
+        delay = 0,
+    }
+    local st = { working = false, spot = nil, conn = nil, ui = nil }
+
+    local function status(s)
+        Fishing.status = s
+        logLine("FISHING", s)
+        if Fishing.onStatus then pcall(Fishing.onStatus, s) end
+    end
+    Fishing.status = "Siap"
+
+    local function ev()
+        return JobLib.remote({ "FishingSystem" }, "Event")
+    end
+
+    local function uiMod()
+        if st.ui then return st.ui end
+        st.ui = JobLib.require({ "FishingSystem", "UI" })
+        return st.ui
+    end
+
+    local function stopReel()
+        if st.conn then pcall(function() st.conn:Disconnect() end); st.conn = nil end
+    end
+
+    local function spotsFolder()
+        return workspace:FindFirstChild("FishingSpots")
+    end
+
+    -- spot bebas: bukan milik orang lain, tidak ada pemain lain di dekatnya
+    local function freeSpot(part, hrp)
+        local owner = part:GetAttribute("OwnerUserId")
+        if type(owner) == "number" and owner ~= 0 and owner ~= LP.UserId then return false end
+        for _, other in ipairs(Players:GetPlayers()) do
+            if other ~= LP then
+                local oc = other.Character
+                local orp = oc and oc:FindFirstChild("HumanoidRootPart")
+                if orp and (orp.Position - part.Position).Magnitude < 5 then return false end
+            end
+        end
+        return true
+    end
+
+    local function findSpot()
+        local folder = spotsFolder()
+        local c, rp = JobLib.parts()
+        if not folder or not rp then return nil end
+        local cs = game:GetService("CollectionService")
+        local best, bestD = nil, math.huge
+        for _, s in ipairs(folder:GetChildren()) do
+            if s:IsA("BasePart") and cs:HasTag(s, "FishingSpot") and freeSpot(s, rp) then
+                local d = (s.Position - rp.Position).Magnitude
+                if d < bestD then bestD = d; best = s end
+            end
+        end
+        return best
+    end
+
+    -- kontrol reel: pegang tombol kalau ikan di atas bar
+    local function startReel()
+        local gui = LP.PlayerGui:FindFirstChild("FishingHUD")
+        local fight = gui and gui:FindFirstChild("Fight")
+        local water = fight and fight:FindFirstChild("Water")
+        local bar = water and water:FindFirstChild("Bar")
+        local fish = water and water:FindFirstChild("Fish")
+        if not bar or not fish then return false end
+        local ui = uiMod()
+        if not (ui and type(ui.Holding) == "function") then
+            status("Kontrol reel (FishingSystem.UI) tidak tersedia")
+            return false
+        end
+        local holding, lastY, lastT = false, nil, nil
+        stopReel()
+        st.conn = RunService.RenderStepped:Connect(function()
+            if not FG.enabled then stopReel(); return end
+            if not bar.Parent or not fish.Parent then stopReel(); return end
+            local now = os.clock()
+            local barY = bar.Position.Y.Offset + bar.Size.Y.Offset / 2
+            local diff = barY - fish.Position.Y.Offset
+            local vel = 0
+            if lastY and lastT then
+                vel = math.clamp((diff - lastY) / math.max(now - lastT, 0.01), -500, 500)
+            end
+            lastY, lastT = diff, now
+            local want = (diff + vel * 0.15) > 0
+            if want ~= holding then
+                holding = want
+                pcall(function()
+                    if ui and type(ui.Holding) == "function" then ui.Holding(holding) end
+                end)
+            end
+        end)
+        return true
+    end
+
+    function Fishing.step()
+        if not FG.enabled then return false end
+        local c, rp, hum = JobLib.parts()
+        if not rp or not hum or hum.Health <= 0 then task.wait(0.5); return true end
+        if Player.needsAttention() then
+            status("Ditahan: Take Care of Myself")
+            task.wait(0.5); return true
+        end
+
+        local remoteEv = ev()
+        if not remoteEv then
+            status("FishingSystem belum siap"); task.wait(1); return true
+        end
+        local shifted, why = JobLib.ensureShift("Fisher", function() return FG.enabled end)
+        if not shifted then
+            status("Clock in Fisher gagal: " .. tostring(why)); task.wait(2); return true
+        end
+
+        st.working = true
+
+        -- 1) Sesi mancing sebelumnya masih aktif -> Stop dulu
+        if LP:GetAttribute("FishingActive") == true then
+            status("Menutup sesi mancing sebelumnya")
+            pcall(function() remoteEv:FireServer("Stop") end)
+            local dl = os.clock() + 3
+            while FG.enabled and os.clock() < dl do
+                if LP:GetAttribute("FishingActive") ~= true then break end
+                task.wait(0.2)
+            end
+        end
+
+        -- 2) Kalau FishState sudah ada nilainya, berarti masih ada aktivitas
+        --    (script asli memakai ini sebagai penanda, bukan menunggu "Idle")
+        local cNow = JobLib.parts()
+        if cNow and cNow:GetAttribute("FishState") ~= nil then
+            pcall(function() remoteEv:FireServer("Stop") end)
+            local dl = os.clock() + 3
+            while FG.enabled and os.clock() < dl do
+                local cc = JobLib.parts()
+                if not cc or cc:GetAttribute("FishState") == nil then break end
+                task.wait(0.2)
+            end
+        end
+
+        -- 3) Cari titik mancing
+        status("Mencari titik mancing")
+        local spot = (st.spot and st.spot.Parent) and st.spot or findSpot()
+        if not spot then
+            status("Titik mancing belum terlihat, pindah ke area pier")
+            JobLib.invoke("TeleportToWork", "Fisher")
+            task.wait(1.5)
+            spot = findSpot()
+        end
+        if not spot then
+            status("Tidak ada titik mancing bebas")
+            st.working = false
+            task.wait(3)
+            return true
+        end
+        st.spot = spot
+
+        -- 4) Dekati titik
+        JobLib.safeGo(spot.Position, 1200)
+        local nearDl = os.clock() + 6
+        while FG.enabled and os.clock() < nearDl do
+            local c2, rp2 = JobLib.parts()
+            if rp2 and (rp2.Position - spot.Position).Magnitude <= 8 then break end
+            task.wait(0.15)
+        end
+
+        -- 5) Start di titik itu (FishState baru muncul SETELAH ini)
+        local beforeTasks = JobLib.attr("JobShiftTasks", 0)
+        pcall(function() remoteEv:FireServer("Start", spot, false) end)
+
+        local startDl = os.clock() + 10
+        while FG.enabled and os.clock() < startDl do
+            if LP:GetAttribute("FishingActive") == true then break end
+            task.wait(0.15)
+        end
+        if LP:GetAttribute("FishingActive") ~= true then
+            status("Server belum menerima Start")
+            st.working = false
+            task.wait(1.5)
+            return true
+        end
+
+        -- 6) Event disambung SEBELUM cast supaya Bite tidak terlewat
+        local hooked, caught, fightAt, lost = false, false, nil, false
+        local conn = remoteEv.OnClientEvent:Connect(function(name, first)
+            if typeof(name) ~= "string" then return end
+            if name == "Bite" and not hooked then
+                hooked = true
+                pcall(function() remoteEv:FireServer("Hook") end)
+            elseif name == "Fight" then
+                fightAt = os.clock()
+            elseif name == "Caught" then
+                caught = true
+            elseif name == "Lost" then
+                lost = true
+            end
+        end)
+
+        status("Cast")
+        pcall(function() remoteEv:FireServer("Cast", 0.08) end)
+
+        local waitDl = os.clock() + 45
+        local reelStarted = false
+        while FG.enabled and os.clock() < waitDl do
+            if JobLib.attr("JobShiftTasks", 0) > beforeTasks then break end
+            if lost then break end
+            if fightAt and not reelStarted and not caught then
+                reelStarted = startReel()
+                if not reelStarted and os.clock() - fightAt > 4 then break end
+            end
+            task.wait(0.1)
+        end
+        pcall(function() conn:Disconnect() end)
+        stopReel()
+
+        local ok = JobLib.attr("JobShiftTasks", 0) > beforeTasks
+        status(ok and "Dapat ikan" or "Tidak dapat ikan")
+        pcall(function() remoteEv:FireServer("Stop") end)
+        local stopDl = os.clock() + 2
+        while FG.enabled and os.clock() < stopDl do
+            if LP:GetAttribute("FishingActive") ~= true then break end
+            task.wait(0.2)
+        end
+
+        st.working = false
+        if FG.delay > 0 then task.wait(FG.delay) end
+        return true
+    end
+
+    function Fishing.setEnabled(on)
+        FG.enabled = on and true or false
+        if not FG.enabled then
+            stopReel()
+            st.working = false
+            local remoteEv = ev()
+            if remoteEv then pcall(function() remoteEv:FireServer("Stop") end) end
+            JobLib.clockOut("Fisher")
+            status("Auto Fishing OFF")
+        else
+            status("Auto Fishing ON")
+        end
+    end
+    function Fishing.cfg() return FG end
+    function Fishing.isWorking() return st.working end
+end
+
+-- ============================================================
+-- FAST REEL
+--   Saat minigame reel muncul (FishingHUD.Fight), posisi "Fish"
+--   dipaksa menempel di tengah "Bar" setiap frame. Kalau script game
+--   menghitung keberhasilan dari overlap visual, reel langsung selesai.
+--   Tidak mengirim remote palsu - server tetap yang menentukan hasil.
+-- ============================================================
+local FastReel = {}
+do
+    local conn = nil
+    local uiMod = nil
+    local uiTried = false
+
+    local function reelNodes()
+        local ok, gui = pcall(function()
+            return LP.PlayerGui:FindFirstChild("FishingHUD")
+        end)
+        if not ok or not gui then return nil end
+        local fight = gui:FindFirstChild("Fight")
+        local water = fight and fight:FindFirstChild("Water")
+        local bar = water and water:FindFirstChild("Bar")
+        local fish = water and water:FindFirstChild("Fish")
+        return bar, fish
+    end
+
+    local function getUI()
+        if uiTried then return uiMod end
+        uiTried = true
+        local ok, mod = pcall(function()
+            local fs = RS:FindFirstChild("FishingSystem")
+            local node = fs and fs:FindFirstChild("UI")
+            if not node then return nil end
+            return require(node)
+        end)
+        if ok and type(mod) == "table" then uiMod = mod end
+        return uiMod
+    end
+
+    function FastReel.start()
+        if conn then return end
+        conn = RunService.RenderStepped:Connect(function()
+            if not shared.fastReelOn then return end
+            local bar, fish = reelNodes()
+            if not bar or not fish or not bar.Parent or not fish.Parent then return end
+            local barCenter = bar.Position.Y.Offset + bar.Size.Y.Offset / 2
+            local halfFish = fish.Size.Y.Offset / 2
+            pcall(function()
+                fish.Position = UDim2.new(
+                    fish.Position.X.Scale, fish.Position.X.Offset,
+                    0, barCenter - halfFish)
+            end)
+            local ui = getUI()
+            if ui and type(ui.Holding) == "function" then
+                pcall(function() ui.Holding(true) end)
+            end
+        end)
+    end
+
+    function FastReel.stop()
+        shared.fastReelOn = false
+        if conn then
+            pcall(function() conn:Disconnect() end)
+            conn = nil
+        end
+        local ui = getUI()
+        if ui and type(ui.Holding) == "function" then
+            pcall(function() ui.Holding(false) end)
+        end
+    end
+end
+
+-- ============================================================
+-- INSTANT FISHING
+--   Versi cepat: tidak memakai kontrol reel. Setelah Cast, langsung
+--   kirim Hook saat server memberi Bite, lalu ulangi Cast/Catch
+--   secepat setting delay. Cocok untuk mengejar JobShiftTasks.
+--   (ini pola yang dulu dipakai di script fishing ZHX: lempar ->
+--   tangkap -> lempar lagi tanpa menunggu animasi selesai)
+-- ============================================================
+local InstFish = {}
+do
+    local IF = {
+        enabled = false,
+        -- Instant Fishing [beta] = Auto Fishing biasa + reel dipaksa cepat.
+        -- Tidak ada slider: jeda mengikuti "Jeda antar cast" milik
+        -- Auto Fishing, dipotong setengah supaya terasa lebih cepat.
+        fastReel = true,
+    }
+    local st = { working = false, spot = nil }
+
+    local function status(s)
+        InstFish.status = s
+        logLine("INSTFISH", s)
+        if InstFish.onStatus then pcall(InstFish.onStatus, s) end
+    end
+    InstFish.status = "Siap"
+
+    local function ev()
+        return JobLib.remote({ "FishingSystem" }, "Event")
+    end
+
+    local function findSpot()
+        local folder = workspace:FindFirstChild("FishingSpots")
+        local c, rp = JobLib.parts()
+        if not folder or not rp then return nil end
+        local cs = game:GetService("CollectionService")
+        local best, bestD = nil, math.huge
+        for _, s in ipairs(folder:GetChildren()) do
+            if s:IsA("BasePart") and cs:HasTag(s, "FishingSpot") then
+                local owner = s:GetAttribute("OwnerUserId")
+                local mine = (type(owner) ~= "number" or owner == 0 or owner == LP.UserId)
+                if mine then
+                    local d = (s.Position - rp.Position).Magnitude
+                    if d < bestD then bestD = d; best = s end
+                end
+            end
+        end
+        return best
+    end
+
+    -- CATATAN: mode ini masih TAHAP AWAL. Untuk benar-benar "blatant"
+    -- (skip minigame) kita perlu tahu remote + argumen yang dipakai server
+    -- saat Bite / Fight / Caught. Tanpa itu, mode ini hanya Cast + Hook
+    -- cepat, dan server tetap menjalankan minigame reel.
+    function InstFish.step()
+        if not IF.enabled then return false end
+        local c, rp, hum = JobLib.parts()
+        if not rp or not hum or hum.Health <= 0 then task.wait(0.5); return true end
+        if Player.needsAttention() then
+            status("Ditahan: Take Care of Myself"); task.wait(0.5); return true
+        end
+
+        local remoteEv = ev()
+        if not remoteEv then status("FishingSystem belum siap"); task.wait(1); return true end
+
+        local shifted, why = JobLib.ensureShift("Fisher", function() return IF.enabled end)
+        if not shifted then
+            status("Clock in Fisher gagal: " .. tostring(why)); task.wait(2); return true
+        end
+
+        st.working = true
+        -- jeda antar cast mengikuti Auto Fishing biasa (tab yang sama),
+        -- tapi sedikit lebih cepat supaya terasa "instant".
+        local baseDelay = (Fishing.cfg() and Fishing.cfg().delay or 0)
+        local castWait = math.max(0.05, baseDelay * 0.5)
+        local catchWait = 2.0
+
+        local spot = (st.spot and st.spot.Parent) and st.spot or findSpot()
+        if not spot then
+            JobLib.invoke("TeleportToWork", "Fisher")
+            task.wait(1.2)
+            spot = findSpot()
+        end
+        if not spot then
+            status("Tidak ada titik mancing"); st.working = false; task.wait(2); return true
+        end
+        st.spot = spot
+        JobLib.safeGo(spot.Position, 1200)
+
+        -- bersihkan sesi lama
+        if LP:GetAttribute("FishingActive") == true then
+            pcall(function() remoteEv:FireServer("Stop") end)
+            task.wait(0.4)
+        end
+
+        local beforeTasks = JobLib.attr("JobShiftTasks", 0)
+
+        -- sambung event dulu (Bite -> langsung Hook)
+        local hooked, caught = false, false
+        local conn = remoteEv.OnClientEvent:Connect(function(name)
+            if typeof(name) ~= "string" then return end
+            if name == "Bite" and not hooked then
+                hooked = true
+                pcall(function() remoteEv:FireServer("Hook") end)
+            elseif name == "Fight" then
+                -- minigame muncul: aktifkan Fast Reel
+                if IF.fastReel then
+                    shared.fastReelOn = true
+                    FastReel.start()
+                end
+            elseif name == "Caught" then
+                caught = true
+            end
+        end)
+
+        pcall(function() remoteEv:FireServer("Start", spot, false) end)
+        local sdl = os.clock() + 5
+        while IF.enabled and os.clock() < sdl do
+            if LP:GetAttribute("FishingActive") == true then break end
+            task.wait(0.1)
+        end
+
+        if LP:GetAttribute("FishingActive") == true then
+            pcall(function() remoteEv:FireServer("Cast", 0.08) end)
+            status("Instant cast")
+
+            -- Hook dikirim saat Bite/Fight muncul (BUKAN langsung setelah
+            -- cast) - hook terlalu cepat membuat ikan lolos.
+            local hdl = os.clock() + 8
+            while IF.enabled and os.clock() < hdl do
+                if hooked then break end
+                local ch2 = JobLib.parts()
+                local fstate = ch2 and ch2:GetAttribute("FishState")
+                if fstate == "Bite" or fstate == "Fight" then
+                    hooked = true
+                    pcall(function() remoteEv:FireServer("Hook") end)
+                    break
+                end
+                task.wait(0.03)
+            end
+
+            -- tunggu hasil; Fast Reel yang mempercepat minigame
+            local dl = os.clock() + 20
+            while IF.enabled and os.clock() < dl do
+                if caught or JobLib.attr("JobShiftTasks", 0) > beforeTasks then break end
+                task.wait(0.05)
+            end
+        end
+
+        pcall(function() conn:Disconnect() end)
+        FastReel.stop()
+        local got = JobLib.attr("JobShiftTasks", 0) > beforeTasks
+        status(got and "Ikan dapat (instant)" or "Gagal, ulangi")
+
+        -- Sesi TIDAK di-Stop tiap siklus (lebih cepat). Stop hanya kalau
+        -- server menyatakan sesi berakhir atau setting keepSession OFF.
+        if LP:GetAttribute("FishingActive") ~= true then
+            pcall(function() remoteEv:FireServer("Stop") end)
+            local stopDl = os.clock() + 1.2
+            while IF.enabled and os.clock() < stopDl do
+                if LP:GetAttribute("FishingActive") ~= true then break end
+                task.wait(0.1)
+            end
+            task.wait(0.2)
+            pcall(function() remoteEv:FireServer("Start", spot, false) end)
+            task.wait(0.35)
+        end
+
+        if baseDelay > 0 then task.wait(baseDelay * 0.5) end
+
+        st.working = false
+        return true
+    end
+
+    function InstFish.setEnabled(on)
+        IF.enabled = on and true or false
+        if not IF.enabled then
+            st.working = false
+            local remoteEv = ev()
+            if remoteEv then pcall(function() remoteEv:FireServer("Stop") end) end
+            status("Instant Fishing OFF")
+        else
+            status("Instant Fishing ON")
+        end
+    end
+    function InstFish.cfg() return IF end
+    function InstFish.isWorking() return st.working end
+end
+
+-- ============================================================
+-- AUTO PAINTING v1
+--   Sumber: roburbia_mod_paint.obf.luau
+--   ReplicatedStorage.PaintingSystem.Remotes.Request
+--     :FireServer(easelModel, "Paint") / :FireServer(easelModel, "Sell")
+--   Easel di lot sendiri: ItemId diawali "SkillEasel" (bukan TT_Easel)
+--     atribut EaselProgress (0..1), EaselValue ($), EaselPainter (userId)
+-- ============================================================
+local Paint = {}
+do
+    local Pa = {
+        enabled = false,
+        autoSell = true,
+        fillAll = false,
+        delay = 0,
+    }
+    local st = { working = false, lastProg = nil, lastProgAt = 0, unstuck = 0 }
+
+    local function status(s)
+        Paint.status = s
+        logLine("PAINT", s)
+        if Paint.onStatus then pcall(Paint.onStatus, s) end
+    end
+    Paint.status = "Siap"
+
+    local function remoteReq()
+        return JobLib.remote({ "PaintingSystem", "Remotes" }, "Request")
+    end
+
+    local function isEasel(m)
+        if not (m and m:IsA("Model")) then return false end
+        local id = tostring(m:GetAttribute("ItemId") or "")
+        if id == "TT_Easel" then return false end
+        return string.sub(id, 1, 10) == "SkillEasel"
+    end
+
+    local function ownLot()
+        local builds = workspace:FindFirstChild("PlayerBuilds")
+        return builds and builds:FindFirstChild("Player_" .. tostring(LP.UserId))
+    end
+
+    local function goHome()
+        local ls = RS:FindFirstChild("LifeSystem")
+        local ret = ls and (ls:FindFirstChild("ReturnToClaimedLot")
+            or (ls:FindFirstChild("Remotes") and ls.Remotes:FindFirstChild("ReturnToClaimedLot")))
+        if not ret then return false end
+        pcall(function()
+            if ret:IsA("RemoteFunction") then ret:InvokeServer() else ret:FireServer() end
+        end)
+        local dl = os.clock() + 8
+        while os.clock() < dl do
+            if #Paint.findEasels() > 0 then return true end
+            task.wait(0.3)
+        end
+        return #Paint.findEasels() > 0
+    end
+
+    function Paint.findEasels()
+        local lot = ownLot()
+        if not lot then return {} end
+        local out = {}
+        local seen = {}
+        -- easel bisa berada di dalam model/grup, jadi pakai descendants
+        for _, m in ipairs(lot:GetDescendants()) do
+            if m:IsA("Model") and not seen[m] and isEasel(m) then
+                seen[m] = true
+                out[#out + 1] = m
+            end
+        end
+        if #out == 0 then
+            local cs = game:GetService("CollectionService")
+            for _, m in ipairs(out) do seen[m] = true end
+            for _, e in ipairs(cs:GetTagged("PaintingEasel")) do
+                if not seen[e] and e:IsDescendantOf(lot) and isEasel(e) then
+                    seen[e] = true
+                    out[#out + 1] = e
+                end
+            end
+        end
+        return out
+    end
+
+    -- ringkasan untuk label UI: "Easels: 2/4 filled | 1 in progress | $250 ready"
+    function Paint.summary()
+        local list = Paint.findEasels()
+        if #list == 0 then return "Easels: 0 (pergi ke lot rumah)" end
+        local filled, partial, blank, readyVal = 0, 0, 0, 0
+        for _, e in ipairs(list) do
+            local p = e:GetAttribute("EaselProgress")
+            if type(p) == "number" and p >= 1 then
+                filled = filled + 1
+                readyVal = readyVal + math.floor(JobLib.num(e:GetAttribute("EaselValue"), 0))
+            elseif type(p) == "number" and p > 0 then
+                partial = partial + 1
+            else
+                blank = blank + 1
+            end
+        end
+        local parts = { string.format("Easels: %d/%d filled", filled, filled + partial + blank) }
+        if partial > 0 then parts[#parts + 1] = partial .. " in progress" end
+        parts[#parts + 1] = "$" .. readyVal .. " ready"
+        return table.concat(parts, " | ")
+    end
+
+    local function countLists()
+        local filled, partial, blank = {}, {}, {}
+        for _, e in ipairs(Paint.findEasels()) do
+            local p = e:GetAttribute("EaselProgress")
+            if type(p) == "number" and p >= 1 then filled[#filled + 1] = e
+            elseif type(p) == "number" and p > 0 then partial[#partial + 1] = e
+            else blank[#blank + 1] = e end
+        end
+        return filled, partial, blank
+    end
+
+    local function standPos(easel)
+        local ok, cf = pcall(function() return easel:GetPivot() end)
+        if not ok or typeof(cf) ~= "CFrame" then return nil end
+        local look = Vector3.new(cf.LookVector.X, 0, cf.LookVector.Z)
+        look = look.Magnitude > 0.01 and look.Unit or Vector3.new(0, 0, -1)
+        local right = Vector3.new(cf.RightVector.X, 0, cf.RightVector.Z)
+        right = right.Magnitude > 0.01 and right.Unit or Vector3.new(1, 0, 0)
+        local pos = Vector3.new(
+            cf.Position.X + look.X * 1.85 + right.X * 0.45,
+            cf.Position.Y + 2.5,
+            cf.Position.Z + look.Z * 1.85 + right.Z * 0.45)
+        return CFrame.lookAt(pos, Vector3.new(cf.Position.X, pos.Y, cf.Position.Z))
+    end
+
+    -- jual semua yang sudah 100%
+    function Paint.sellAllFinished()
+        local req = remoteReq()
+        if not req then return 0 end
+        local filled = select(1, countLists())
+        if #filled == 0 then return 0 end
+        local before = JobLib.num(LP:GetAttribute("EconomyBalance"), 0)
+        for _, e in ipairs(filled) do
+            pcall(function() req:FireServer(e, "Sell") end)
+        end
+        local dl = os.clock() + 3
+        while os.clock() < dl do
+            local still = 0
+            for _, e in ipairs(filled) do
+                if e.Parent and JobLib.num(e:GetAttribute("EaselProgress"), 0) >= 1 then
+                    still = still + 1
+                end
+            end
+            if still == 0 then break end
+            task.wait(0.1)
+        end
+        local after = JobLib.num(LP:GetAttribute("EconomyBalance"), before)
+        local earned = math.max(0, after - before)
+        status(string.format("Jual %d lukisan (+$%d)", #filled, earned))
+        return #filled, earned
+    end
+
+    function Paint.step()
+        if not Pa.enabled then return false end
+        local req = remoteReq()
+        if not req then
+            status("PaintingSystem belum siap"); task.wait(1); return true
+        end
+        local c, rp, hum = JobLib.parts()
+        if not rp or not hum or hum.Health <= 0 then task.wait(0.5); return true end
+        if Player.needsAttention() then
+            status("Ditahan: Take Care of Myself"); task.wait(0.5); return true
+        end
+
+        -- painting bukan job shift: clock out kalau sedang shift
+        local shift = JobLib.attr("JobShift", nil)
+        if shift and shift ~= "" then
+            JobLib.clockOut()
+            task.wait(0.6)
+        end
+
+        local list = Paint.findEasels()
+        if #list == 0 then
+            if not goHome() then
+                status("Tidak ada easel di lot rumah")
+                task.wait(2)
+                return true
+            end
+        end
+
+        st.working = true
+        local filled, partial, blank = countLists()
+
+        -- pilih target
+        local target
+        for _, e in ipairs(list) do
+            if e:GetAttribute("EaselPainter") == LP.UserId then
+                local p = e:GetAttribute("EaselProgress")
+                if not (type(p) == "number" and p >= 1) then target = e; break end
+            end
+        end
+        if not target and not Pa.fillAll and Pa.autoSell and #filled > 0 then
+            target = filled[1]
+        end
+        if not target and #partial > 0 then target = partial[1] end
+        if not target and #blank > 0 then target = blank[1] end
+
+        if not target then
+            if Pa.autoSell then
+                -- semua easel penuh -> jual sekaligus lalu mulai lagi
+                Paint.sellAllFinished()
+            else
+                status(string.format("Semua easel penuh (%d) - isi Auto Sell untuk menjual", #filled))
+            end
+            st.working = false
+            task.wait(0.8)
+            return true
+        end
+
+        local cf = standPos(target)
+        if not cf then st.working = false; task.wait(0.3); return true end
+
+        -- kalau lukisan sudah selesai dan bukan fillAll -> jual
+        local prog = target:GetAttribute("EaselProgress")
+        if not Pa.fillAll and type(prog) == "number" and prog >= 1 then
+            if Pa.autoSell then
+                JobLib.safeGo(cf.Position, 400)
+                local before = JobLib.num(LP:GetAttribute("EconomyBalance"), 0)
+                pcall(function() req:FireServer(target, "Sell") end)
+                local dl = os.clock() + 3
+                while os.clock() < dl do
+                    if target:GetAttribute("EaselProgress") == nil
+                       or JobLib.num(LP:GetAttribute("EconomyBalance"), 0) > before then break end
+                    task.wait(0.08)
+                end
+                status("Lukisan terjual")
+            else
+                status("Lukisan selesai (Auto Sell OFF)")
+                task.wait(0.8)
+            end
+            st.working = false
+            return true
+        end
+
+        -- mulai / lanjut melukis
+        JobLib.safeGo(cf.Position, 400)
+        pcall(function() req:FireServer(target, "Paint") end)
+        status("Mulai melukis")
+
+        local lastProg, lastProgAt = prog, os.clock()
+        local dl = os.clock() + 60
+        while Pa.enabled and os.clock() < dl do
+            if Player.needsAttention() then break end
+            local p = target:GetAttribute("EaselProgress")
+            if type(p) == "number" and p >= 1 then break end
+            if type(p) == "number" and (lastProg == nil or p > lastProg) then
+                lastProg, lastProgAt = p, os.clock()
+                status(string.format("Melukis (%d%%)", math.floor(p * 100 + 0.5)))
+            elseif os.clock() - lastProgAt > 8 then
+                -- macet: teleport balik ke posisi berdiri lalu ulangi
+                st.unstuck = st.unstuck + 1
+                JobLib.safeGo(cf.Position, 400)
+                pcall(function() req:FireServer(target, "Paint") end)
+                lastProgAt = os.clock()
+                if st.unstuck >= 3 then
+                    st.unstuck = 0
+                    goHome()
+                end
+            end
+            task.wait(0.1)
+        end
+
+        st.working = false
+        if Pa.delay > 0 then task.wait(Pa.delay) end
+        return true
+    end
+
+    function Paint.setEnabled(on)
+        Pa.enabled = on and true or false
+        if not Pa.enabled then
+            st.working = false
+            status("Auto Paint OFF")
+        else
+            status("Auto Paint ON")
+        end
+    end
+    function Paint.cfg() return Pa end
+    function Paint.isWorking() return st.working end
+end
+
+-- ============================================================
+-- [3c] SKILLS v1.1
+-- Sumber logika: roburbia_mod_skills.obf.luau (deobfuscated)
+--   Level/XP   : atribut SkillLevel_<skill> dan SkillXP_<skill>
+--                butuh XP next dari ReplicatedStorage.SkillSystem.SkillConfig
+--                -> XPToNext(level)
+--   Sumber xp  : lot sendiri (computer, buku, gym, alat musik, easel,
+--                dapur) dan tempat umum (tag PublicBuild / PublicSeat),
+--                plus ngobrol NPC (tag RoburbiaResident) untuk Charisma
+--   Remote     : <Sistem>.Remotes.Request  (GymSystem, MusicSystem,
+--                PaintingSystem, ComputerSystem, ReadingSystem)
+--                LifeSystem.Remotes.ResidentTalk untuk Charisma
+--
+-- Menghormati Take Care of Myself: kalau Player sedang self care,
+-- auto skill up ditahan dulu, lanjut lagi setelah sesi selesai.
+-- ============================================================
+local Skills = {}
+do
+    local S = {
+        enabled = false,
+        focus = {},            -- kosong = semua skill (lowest first)
+        targetLevel = 10,
+    }
+    local SKILLS_ALL = { "Cooking", "Charisma", "Fitness", "Logic", "Music", "Painting" }
+    local TOPICS = { "Chat", "Joke", "Compliment", "Hobbies", "HowAreYou", "Hello" }
+
+    local st = {
+        working = false,
+        cooldown = {},         -- key sumber -> waktu boleh dipakai lagi
+        talkCooldown = {},     -- npc/topik -> waktu boleh dipakai lagi
+        lotCache = nil,
+        lotAt = 0,
+        gained = {},           -- xp terkumpul per skill
+    }
+    local cachedConfig = nil
+
+    local function status(s)
+        Skills.status = s
+        logLine("SKILLS", s)
+        if Skills.onStatus then pcall(Skills.onStatus, s) end
+    end
+    Skills.status = "Siap"
+
+    local function ch()
+        return LP.Character
+    end
+
+    local function root()
+        local c = ch()
+        return c and c:FindFirstChild("HumanoidRootPart")
+    end
+
+    local function skillConfig()
+        if cachedConfig then return cachedConfig end
+        local ss = RS:FindFirstChild("SkillSystem")
+        local cfg = ss and ss:FindFirstChild("SkillConfig")
+        if not cfg then return nil end
+        local ok, mod = pcall(require, cfg)
+        if ok and type(mod) == "table" then cachedConfig = mod; return mod end
+        return nil
+    end
+
+    function Skills.skillInfo(name)
+        local lv = tonumber(LP:GetAttribute("SkillLevel_" .. name)) or 1
+        local xp = tonumber(LP:GetAttribute("SkillXP_" .. name)) or 0
+        local need = 100
+        local cfg = skillConfig()
+        if cfg and type(cfg.XPToNext) == "function" then
+            local ok, n = pcall(cfg.XPToNext, math.floor(lv))
+            if ok and tonumber(n) and tonumber(n) > 0 then need = tonumber(n) end
+        end
+        return math.floor(lv), xp, need
+    end
+
+    function Skills.gainedOf(name) return st.gained[name] or 0 end
+
+    local function onCooldown(key)
+        local t = st.cooldown[key]
+        return t ~= nil and os.clock() < t
+    end
+
+    local function setCooldown(key, sec)
+        st.cooldown[key] = os.clock() + (sec or 45)
+    end
+
+    local function cleanCooldowns()
+        local now = os.clock()
+        for k, v in pairs(st.cooldown) do
+            if now >= v then st.cooldown[k] = nil end
+        end
+        for k, v in pairs(st.talkCooldown) do
+            if now >= v then st.talkCooldown[k] = nil end
+        end
+    end
+
+    ------------------------------------------------------------
+    -- Teleport dekat titik (pengganti jalan kaki, sama seperti job)
+    ------------------------------------------------------------
+    local function goNear(pos, reach)
+        local rp = root()
+        if not rp then return false end
+        pcall(function() LP:RequestStreamAroundAsync(pos) end)
+        task.wait(0.15)
+        pcall(function()
+            rp.CFrame = CFrame.new(pos + Vector3.new(0, 3, (reach or 4)))
+        end)
+        task.wait(0.3)
+        return true
+    end
+
+    ------------------------------------------------------------
+    -- Lot sendiri: scan sekali, cache 60 detik
+    ------------------------------------------------------------
+    local function ownedLot()
+        local builds = workspace:FindFirstChild("PlayerBuilds")
+        if not builds then return nil end
+        return builds:FindFirstChild("Player_" .. tostring(LP.UserId))
+    end
+
+    local function goHome()
+        local ls = RS:FindFirstChild("LifeSystem")
+        if not ls then return false end
+        local ret = ls:FindFirstChild("ReturnToClaimedLot")
+        if not ret then
+            local rem = ls:FindFirstChild("Remotes")
+            ret = rem and rem:FindFirstChild("ReturnToClaimedLot")
+        end
+        if not ret then return false end
+        pcall(function()
+            if ret:IsA("RemoteFunction") then
+                ret:InvokeServer()
+            else
+                ret:FireServer()
+            end
+        end)
+        local dl = os.clock() + 8
+        while os.clock() < dl do
+            if ownedLot() then return true end
+            task.wait(0.4)
+        end
+        return ownedLot() ~= nil
+    end
+
+    local function scanLot(force)
+        if not force and st.lotCache and os.clock() - st.lotAt < 60 then
+            return st.lotCache
+        end
+        local lot = ownedLot()
+        if not lot then return nil end
+
+        local out = {
+            cook = {}, gym = {}, music = {}, paint = {},
+            comp = {}, book = {}, fridge = nil, seats = {},
+        }
+
+        -- lewati sekali untuk ambil posisi model (kursi butuh ini dulu)
+        local models = {}
+        for _, d in ipairs(lot:GetDescendants()) do
+            if d:IsA("Model") then
+                local okPos, p = pcall(function() return d:GetPivot().Position end)
+                if okPos and p then
+                    models[#models + 1] = { obj = d, pos = p,
+                        key = tostring(d:GetAttribute("ItemId") or d.Name):lower(),
+                        nm = string.lower(d.Name) }
+                end
+            end
+        end
+
+        -- kursi dulu, supaya komputer bisa dicek kedekatannya
+        for _, m in ipairs(models) do
+            local key = m.key
+            if key:find("chair", 1, true) or key:find("stool", 1, true)
+               or key:find("seat", 1, true) then
+                out.seats[#out.seats + 1] = m.pos
+            end
+        end
+
+        for _, m in ipairs(models) do
+            local key, nm, d, pos = m.key, m.nm, m.obj, m.pos
+            local id = tostring(d)
+            if d:GetAttribute("BuildId")
+               and (d:GetAttribute("FunctionalRefrigerator") == true
+                    or nm:find("fridge", 1, true)) then
+                if not out.fridge then
+                    out.fridge = { id = tostring(d:GetAttribute("BuildId")),
+                                   pos = pos, model = d }
+                end
+            end
+            if key:find("fridge", 1, true) or key:find("range", 1, true)
+               or key:find("stove", 1, true) or key:find("oven", 1, true) then
+                out.cook[#out.cook + 1] = { model = d, pos = pos, id = id }
+            elseif key:find("gym", 1, true) then
+                out.gym[#out.gym + 1] = { model = d, pos = pos, id = id }
+            elseif key:find("guitar", 1, true) or key:find("piano", 1, true)
+               or key:find("music", 1, true) or key:find("drum", 1, true)
+               or key:find("violin", 1, true)
+               or d:GetAttribute("MusicProp") == true then
+                out.music[#out.music + 1] = { model = d, pos = pos, id = id }
+            elseif key:find("easel", 1, true) then
+                out.paint[#out.paint + 1] = { model = d, pos = pos, id = id }
+            elseif key:find("computer", 1, true) then
+                -- komputer hanya berguna kalau ada kursi di dekatnya
+                for _, sp in ipairs(out.seats) do
+                    if (sp - pos).Magnitude <= 8 then
+                        out.comp[#out.comp + 1] = { model = d, pos = pos, id = id }
+                        break
+                    end
+                end
+            elseif key:find("bookcase", 1, true) or key:find("bookshelf", 1, true) then
+                out.book[#out.book + 1] = { model = d, pos = pos, id = id }
+            end
+        end
+
+        st.lotCache = out
+        st.lotAt = os.clock()
+        return out
+    end
+
+    ------------------------------------------------------------
+    -- Tempat umum (kalau lot tidak punya alatnya)
+    ------------------------------------------------------------
+    local CS = game:GetService("CollectionService")
+
+    local function publicSpots(prefixes)
+        local out = {}
+        for _, m in ipairs(CS:GetTagged("PublicBuild")) do
+            if m:IsA("Model") then
+                local key = tostring(m:GetAttribute("ItemId") or m.Name):lower()
+                for _, p in ipairs(prefixes) do
+                    if key:find(p, 1, true) then
+                        local ok, pos = pcall(function() return m:GetPivot().Position end)
+                        if ok and pos then
+                            out[#out + 1] = { model = m, pos = pos, id = m.Name }
+                        end
+                        break
+                    end
+                end
+            end
+        end
+        local rp = root()
+        if rp and #out > 1 then
+            table.sort(out, function(a, b)
+                return (a.pos - rp.Position).Magnitude < (b.pos - rp.Position).Magnitude
+            end)
+        end
+        return out
+    end
+
+    ------------------------------------------------------------
+    -- Sumber per skill: dikembalikan berurutan
+    ------------------------------------------------------------
+    local function sourcesFor(skill, level)
+        local cat = scanLot(false)
+        local list = {}
+        local bookTier = level >= 7 and 3 or (level >= 4 and 2 or 1)
+
+        local function add(items, kind, extra)
+            for _, it in ipairs(items or {}) do
+                local s = { kind = kind, model = it.model, pos = it.pos }
+                if extra then
+                    for k, v in pairs(extra) do s[k] = v end
+                end
+                s.key = kind .. ":" .. tostring(it.id)
+                list[#list + 1] = s
+            end
+        end
+
+        local activity = ({
+            Fitness = "ResearchFitness", Logic = "Program",
+            Music = "ResearchMusic", Painting = "ResearchPainting",
+            Cooking = "ResearchCooking",
+        })[skill]
+
+        if skill == "Fitness" then
+            add(cat and cat.gym, "gym")
+            add(publicSpots({ "yogamat", "gym" }), "gym")
+            if #list == 0 then
+                -- alun-alun kota (titik yang dipakai script asli)
+                list[#list + 1] = { kind = "gym", pos = Vector3.new(897, 351, 2942),
+                                    key = "gym:plaza" }
+            end
+        elseif skill == "Charisma" then
+            list[#list + 1] = { kind = "talk", key = "talk:town" }
+        elseif skill == "Logic" then
+            add(cat and cat.comp, "computer", { activity = activity })
+        elseif skill == "Music" then
+            add(cat and cat.music, "music")
+            add(publicSpots({ "music", "piano", "guitar", "drum" }), "music")
+        elseif skill == "Painting" then
+            add(cat and cat.paint, "paint")
+            add(publicSpots({ "easel" }), "paint")
+        elseif skill == "Cooking" then
+            local fridge = cat and cat.fridge
+            if fridge then
+                list[#list + 1] = { kind = "cook", pos = fridge.pos,
+                                    key = "cook:" .. tostring(fridge.id) }
+            end
+        end
+
+        -- Cadangan terakhir (sama seperti script asli): belajar dari buku.
+        -- bookId = <Skill>_<tier>, tier 1/2/3 mengikuti level.
+        if activity and cat then
+            for _, it in ipairs(cat.book or {}) do
+                list[#list + 1] = {
+                    kind = "read", bookId = skill .. "_" .. tostring(bookTier),
+                    model = it.model, pos = it.pos,
+                    key = "read:" .. skill .. ":" .. tostring(it.id),
+                }
+            end
+        end
+        return list
+    end
+
+    local function pickSource(skill, level)
+        for _, s in ipairs(sourcesFor(skill, level)) do
+            if not onCooldown(s.key) then return s end
+        end
+        return nil
+    end
+
+    ------------------------------------------------------------
+    -- Remote per sistem
+    ------------------------------------------------------------
+    local function sysRemote(sys)
+        local root_ = RS:FindFirstChild(sys)
+        local rem = root_ and root_:FindFirstChild("Remotes")
+        return rem and rem:FindFirstChild("Request") or nil
+    end
+
+    local function lifeRemote(name)
+        local ls = RS:FindFirstChild("LifeSystem")
+        local rem = ls and ls:FindFirstChild("Remotes")
+        return rem and rem:FindFirstChild(name) or nil
+    end
+
+    ------------------------------------------------------------
+    -- Tindakan per jenis sumber
+    ------------------------------------------------------------
+    local function startAction(src, skill)
+        if src.kind == "gym" then
+            local r = sysRemote("GymSystem")
+            if not r then return false end
+            r:FireServer(src.model, "Use")
+            return true
+        elseif src.kind == "music" then
+            local r = sysRemote("MusicSystem")
+            if not r then return false end
+            r:FireServer(src.model, "Play")
+            return true
+        elseif src.kind == "paint" then
+            local r = sysRemote("PaintingSystem")
+            if not r then return false end
+            r:FireServer(src.model, "Paint")
+            return true
+        elseif src.kind == "computer" then
+            local r = sysRemote("ComputerSystem")
+            if not r then return false end
+            r:FireServer(src.model, "Use", src.activity or "Program")
+            return true
+        elseif src.kind == "read" then
+            local r = sysRemote("ReadingSystem")
+            if not r then return false end
+            r:FireServer(src.model, "Read", src.bookId)
+            return true
+        end
+        return false
+    end
+
+    ------------------------------------------------------------
+    -- Watchdog: tunggu sampai level/xp naik
+    ------------------------------------------------------------
+    local function watch(skill, targetLevel)
+        local lv0, xp0 = Skills.skillInfo(skill)
+        local gained = false
+        local firstGainAt = nil
+        local start = os.clock()
+        local limit = start + 26
+        while S.enabled and os.clock() < limit do
+            if Player.isBlocked() then break end
+            if Player.needsAttention() then break end
+            local lv, xp = Skills.skillInfo(skill)
+            if lv > lv0 or xp > xp0 + 0.05 then
+                local d = (lv > lv0) and (xp + 100) or (xp - xp0)
+                if d > 0 then
+                    st.gained[skill] = (st.gained[skill] or 0) + d
+                end
+                gained = true
+                firstGainAt = firstGainAt or os.clock()
+                lv0, xp0 = lv, xp
+                if lv >= targetLevel or lv >= 10 then break end
+            end
+            if firstGainAt and os.clock() - firstGainAt > 6.5 then break end
+            task.wait(0.7)
+        end
+        return gained
+    end
+
+    ------------------------------------------------------------
+    -- Cooking: buka resep dari kulkas lalu masak
+    ------------------------------------------------------------
+    local function cookOnce(targetLevel)
+        if not goHome() then return false end
+        local cat = scanLot(true)
+        local fridge = cat and cat.fridge
+        if not fridge then return false end
+
+        local cs = RS:FindFirstChild("CookingSystem")
+        local req = cs and cs:FindFirstChild("Request")
+        if not req then return false end
+
+        local pick, got = nil, false
+        local conn = req.OnClientEvent:Connect(function(data)
+            if type(data) == "table" and data.Event == "Recipes"
+               and type(data.Options) == "table" then
+                for _, o in ipairs(data.Options) do
+                    if type(o) == "table" and o.Available == true and o.Id then
+                        pick = tostring(o.Id)
+                        break
+                    end
+                end
+                got = true
+            end
+        end)
+
+        goNear(fridge.pos, 6)
+        pcall(function()
+            req:FireServer({ Action = "OpenRecipes", FridgeId = fridge.id })
+        end)
+        local dl = os.clock() + 3
+        while not got and os.clock() < dl do task.wait(0.1) end
+        pcall(function() conn:Disconnect() end)
+
+        if not pick then
+            setCooldown("cook:" .. tostring(fridge.id), 60)
+            return false
+        end
+
+        local lv0, xp0 = Skills.skillInfo("Cooking")
+        pcall(function()
+            req:FireServer({ Action = "ChooseRecipe", RecipeId = pick, FridgeId = fridge.id })
+        end)
+
+        local mg = cs:FindFirstChild("Minigame")
+        local until_ = os.clock() + 35
+        local gained = false
+        local firstGainAt = nil
+        while S.enabled and os.clock() < until_ do
+            if Player.isBlocked() then break end
+            if Player.needsAttention() then break end
+            local lv, xp = Skills.skillInfo("Cooking")
+            if lv > lv0 or xp > xp0 + 0.05 then
+                gained = true
+                firstGainAt = firstGainAt or os.clock()
+                lv0, xp0 = lv, xp
+                if lv >= targetLevel or lv >= 10 then break end
+            end
+            -- minigame masak diselesaikan otomatis (sama seperti script asli)
+            if mg then pcall(function() mg:FireServer("Auto") end) end
+            if firstGainAt and os.clock() - firstGainAt > 6.5 then break end
+            task.wait(0.8)
+        end
+        return gained
+    end
+
+    ------------------------------------------------------------
+    -- Charisma: ngobrol NPC (ResidentTalk)
+    ------------------------------------------------------------
+    local function nextTopic(npcId)
+        local now = os.clock()
+        if (st.talkCooldown["npc:" .. npcId] or 0) > now then return nil end
+        for _, topic in ipairs(TOPICS) do
+            local k = npcId .. ":" .. topic
+            if (st.talkCooldown[k] or 0) <= now then return topic end
+        end
+        return nil
+    end
+
+    local function talkOnce(targetLevel)
+        local rtalk = lifeRemote("ResidentTalk")
+        if not rtalk then return false end
+
+        local npcs = {}
+        local rp = root()
+        for _, npc in ipairs(CS:GetTagged("RoburbiaResident")) do
+            if npc:IsA("Model") then
+                local nm = npc.Name
+                if nm:match("^Resident_") or nm:match("^CityHall")
+                   or nm == "BambooSpaClerk" then
+                    local ok, pos = pcall(function() return npc:GetPivot().Position end)
+                    if ok and pos then
+                        local d = rp and (pos - rp.Position).Magnitude or 999
+                        npcs[#npcs + 1] = { model = npc, pos = pos, id = nm, dist = d }
+                    end
+                end
+            end
+        end
+        table.sort(npcs, function(a, b) return a.dist < b.dist end)
+
+        for _, npc in ipairs(npcs) do
+            local topic = nextTopic(npc.id)
+            if topic then
+                if npc.dist > 18 then goNear(npc.pos, 8) end
+                local lv0, xp0 = Skills.skillInfo("Charisma")
+                status("Charisma: ngobrol " .. npc.id .. " (" .. topic .. ")")
+                pcall(function() rtalk:FireServer(npc.model, topic) end)
+                st.talkCooldown["npc:" .. npc.id] = os.clock() + 12
+                st.talkCooldown[npc.id .. ":" .. topic] = os.clock() + 46
+                task.wait(1.3)
+                local lv, xp = Skills.skillInfo("Charisma")
+                if lv > lv0 or xp > xp0 + 0.05 then
+                    st.gained.Charisma = (st.gained.Charisma or 0)
+                        + ((lv > lv0) and (xp + 100 - xp0) or (xp - xp0))
+                    return true
+                end
+            end
+        end
+        return false
+    end
+
+    ------------------------------------------------------------
+    -- Pilih skill berikutnya
+    ------------------------------------------------------------
+    local function focusList()
+        if type(S.focus) == "table" and #S.focus > 0 then
+            local out = {}
+            for _, s in ipairs(S.focus) do
+                if s ~= "All (Lowest First)" then out[#out + 1] = s end
+            end
+            if #out > 0 then return out end
+        end
+        return SKILLS_ALL
+    end
+
+    -- Skill berikutnya: level terendah dulu (sama seperti script asli),
+    -- kalau level sama pakai XP yang paling sedikit.
+    -- Hasil kedua: masih ada skill di bawah target (walau sumbernya
+    -- sedang cooldown) - dipakai supaya toggle tidak mati keliru.
+    local function pickSkill(target)
+        local best, bestLv, bestRatio = nil, math.huge, math.huge
+        local anyBelow = false
+        for _, s in ipairs(focusList()) do
+            local lv, xp, need = Skills.skillInfo(s)
+            if lv < target and lv < 10 then
+                anyBelow = true
+                if not onCooldown("nosrc:" .. s) then
+                    local ratio = need > 0 and (xp / need) or 0
+                    if lv < bestLv or (lv == bestLv and ratio < bestRatio) then
+                        best, bestLv, bestRatio = s, lv, ratio
+                    end
+                end
+            end
+        end
+        return best, anyBelow
+    end
+
+    ------------------------------------------------------------
+    -- Satu siklus: satu sumber, satu skill
+    ------------------------------------------------------------
+    function Skills.step()
+        if not S.enabled then return false end
+        if Player.isBlocked() then
+            status("Ditahan: karakter tidak bisa bergerak")
+            task.wait(1)
+            return true
+        end
+        if Player.needsAttention() then
+            status("Ditahan: Take Care of Myself sedang bekerja")
+            task.wait(0.5)
+            return true
+        end
+
+        cleanCooldowns()
+        local target = math.clamp(math.floor(S.targetLevel or 10), 1, 10)
+        local skill, anyBelow = pickSkill(target)
+        if not skill then
+            if not anyBelow then
+                status("Selesai: semua skill fokus sudah level " .. tostring(target))
+                S.enabled = false
+                if Skills.onAutoStop then pcall(Skills.onAutoStop) end
+                return false
+            end
+            status("Menunggu sumber skill (cooldown)")
+            task.wait(3)
+            return true
+        end
+
+        local src = pickSource(skill, Skills.skillInfo(skill))
+        if not src then
+            setCooldown("nosrc:" .. skill, 45)
+            status("Tidak ada sumber untuk " .. skill .. " (45s)")
+            task.wait(2)
+            return true
+        end
+
+        st.working = true
+        if src.kind == "talk" then
+            status("Charisma: cari NPC")
+            talkOnce(target)
+        elseif src.kind == "cook" then
+            status("Cooking: masak di rumah")
+            cookOnce(target)
+            task.wait(0.4)
+        else
+            -- Buku dan komputer ada di rumah: pastikan sudah di lot dulu.
+            if src.kind == "read" and not ownedLot() then goHome() end
+            if src.pos then goNear(src.pos, 5) end
+
+            -- Gym alun-alun: model belum diketahui, cari setelah tiba.
+            if src.kind == "gym" and not src.model then
+                local mats = publicSpots({ "yogamat", "gym" })
+                if #mats > 0 then
+                    src.model, src.pos = mats[1].model, mats[1].pos
+                    goNear(src.pos, 4)
+                end
+            end
+
+            status(string.format("%s: %s", skill, src.kind))
+            if not startAction(src, skill) then
+                setCooldown(src.key, 45)
+                st.working = false
+                return true
+            end
+            local gained = watch(skill, target)
+            if not gained then setCooldown(src.key, 45) end
+            task.wait(0.4)
+        end
+        st.working = false
+        return true
+    end
+
+    function Skills.cfg() return S end
+    function Skills.setEnabled(on)
+        S.enabled = on and true or false
+        if not S.enabled then
+            st.working = false
+            status("Auto Skill Up OFF")
+        else
+            status("Auto Skill Up ON (target Lv" .. tostring(S.targetLevel) .. ")")
+        end
+    end
+    Skills.skillNames = SKILLS_ALL
+end
+
+-- ============================================================
+-- [3e] WEBHOOK (Discord)
+--   Kirim embed sederhana berisi informasi akun:
+--     - username Roblox
+--     - saldo koin (Ekonomi balance akurat)
+--     - level player (kalau ada atributnya)
+--     - level tiap skill
+--     - job yang sedang aktif
+--   Warna embed: emas (gold). Footer: ZHX ROBURBIA
+--
+--   Kirim otomatis tiap interval (kalau toggle ON) dan bisa
+--   manual lewat tombol "Test Webhook Now".
+-- ============================================================
+local Webhook = {}
+do
+    local W = {
+        enabled = false,
+        url = "",
+        intervalMin = 60,   -- menit (1..720)
+    }
+    local st = { lastSent = 0, thread = nil, lastError = nil }
+
+    local SKILLS = { "Cooking", "Charisma", "Fitness", "Logic", "Music", "Painting" }
+
+    local function num(v, def)
+        local n = tonumber(v)
+        if n == nil then return def end
+        return n
+    end
+
+    -- saldo koin: atribut EconomyBalance di player (akurat, dari server)
+    function Webhook.balance()
+        local ok, v = pcall(function() return LP:GetAttribute("EconomyBalance") end)
+        if ok and v ~= nil then return num(v, 0) end
+        return 0
+    end
+
+    -- level player: coba beberapa sumber yang mungkin ada
+    function Webhook.level()
+        for _, name in ipairs({ "PlayerLevel", "Level", "SimLevel", "HouseLevel" }) do
+            local ok, v = pcall(function() return LP:GetAttribute(name) end)
+            if ok and v ~= nil then return num(v, 0) end
+        end
+        local ok, v = pcall(function()
+            local ls = LP:FindFirstChild("leaderstats")
+            local lv = ls and ls:FindFirstChild("Level")
+            return lv and lv.Value
+        end)
+        if ok and v ~= nil then return num(v, 0) end
+        return nil
+    end
+
+    local NEEDS = { "Hunger", "Energy", "Hygiene", "Bladder", "Fun", "Comfort" }
+
+    -- 100000 -> "100.000" (pemisah ribuan titik)
+    local function fmtNum(n)
+        local num = math.floor(tonumber(n) or 0)
+        local neg = num < 0
+        local str = tostring(math.abs(num))
+        local out = str
+        while true do
+            local replaced
+            out, replaced = string.gsub(out, "^(%d+)(%d%d%d)", "%1.%2")
+            if replaced == 0 then break end
+        end
+        return (neg and "-" or "") .. out
+    end
+    Webhook.fmt = fmtNum
+
+    local function needLine()
+        local out = {}
+        for _, n in ipairs(NEEDS) do
+            local v = tonumber(LP:GetAttribute("Need_" .. n)) or 0
+            out[#out + 1] = string.format("%s **%d%%**", n, math.floor(v + 0.5))
+        end
+        return table.concat(out, " · ")
+    end
+
+    local function skillLine()
+        local out = {}
+        for _, s in ipairs(SKILLS) do
+            local lv = num(LP:GetAttribute("SkillLevel_" .. s), 1)
+            out[#out + 1] = string.format("%s **%d**", s, math.floor(lv))
+        end
+        return table.concat(out, " · ")
+    end
+
+    local function jobLine()
+        local active = {}
+        if Delivery.cfg().enabled then active[#active + 1] = "Delivery" end
+        if Market.cfg().enabled then active[#active + 1] = "Market" end
+        if Cook.cfg().enabled then active[#active + 1] = "Cook" end
+        if Fishing.cfg().enabled then active[#active + 1] = "Fishing" end
+        if Paint.cfg().enabled then active[#active + 1] = "Painting" end
+        if Skills.cfg().enabled then active[#active + 1] = "SkillUp" end
+        local shift = LP:GetAttribute("JobShift")
+        if shift and shift ~= "" then active[#active + 1] = "shift:" .. tostring(shift) end
+        if #active == 0 then return "idle" end
+        return table.concat(active, ", ")
+    end
+
+    function Webhook.buildPayload()
+        local bal = Webhook.balance()
+        local lv = Webhook.level()
+        local fields = {
+            { name = "Username", value = "@" .. LP.Name, inline = true },
+            { name = "Balance", value = "**" .. fmtNum(bal) .. "** koin", inline = true },
+        }
+        if lv then
+            fields[#fields + 1] = { name = "Player Level", value = "**" .. math.floor(lv) .. "**", inline = true }
+        end
+        fields[#fields + 1] = { name = "Needs", value = needLine(), inline = false }
+        fields[#fields + 1] = { name = "Skills", value = skillLine(), inline = false }
+        fields[#fields + 1] = { name = "Aktif", value = jobLine(), inline = false }
+
+        return {
+            username = "ZHX ROBURBIA",
+            embeds = {
+                {
+                    title = "CURRENT INFORMATION",
+                    color = 0xF1C40F,   -- gold
+                    fields = fields,
+                    footer = { text = "ZHX ROBURBIA" },
+                    timestamp = os.date("!%Y-%m-%dT%H:%M:%SZ"),
+                },
+            },
+        }
+    end
+
+    function Webhook.send()
+        if W.url == "" or not string.find(W.url, "https://", 1, true) then
+            st.lastError = "URL webhook belum diisi"
+            return false, st.lastError
+        end
+        local okPayload, body = pcall(function()
+            return game:GetService("HttpService"):JSONEncode(Webhook.buildPayload())
+        end)
+        if not okPayload then
+            st.lastError = "Gagal membuat payload"
+            return false, st.lastError
+        end
+
+        local ok = pcall(function()
+            local req = (syn and syn.request) or (http and http.request)
+                or http_request or request
+            if req then
+                req({
+                    Url = W.url,
+                    Method = "POST",
+                    Headers = { ["Content-Type"] = "application/json" },
+                    Body = body,
+                })
+            else
+                error("request tidak tersedia di executor ini")
+            end
+        end)
+        st.lastSent = os.clock()
+        if ok then
+            st.lastError = nil
+            if Webhook.onStatus then pcall(Webhook.onStatus, "Webhook terkirim") end
+            return true
+        end
+        st.lastError = "Gagal mengirim (executor tidak mendukung request)"
+        if Webhook.onStatus then pcall(Webhook.onStatus, st.lastError) end
+        return false, st.lastError
+    end
+
+    local function startLoop()
+        if st.thread then return end
+        local myGen = (st.gen or 0) + 1
+        st.gen = myGen
+        st.thread = task.spawn(function()
+            while W.enabled and st.gen == myGen do
+                -- hanya lewat INTERVAL, tidak pernah kirim karena koin naik
+                local waitS = math.clamp(num(W.intervalMin, 60), 1, 720) * 60
+                local t0 = os.clock()
+                while W.enabled and st.gen == myGen and os.clock() - t0 < waitS do
+                    task.wait(1)
+                end
+                if not W.enabled or st.gen ~= myGen then break end
+                pcall(Webhook.send)
+            end
+            if st.gen == myGen then st.thread = nil end
+        end)
+    end
+
+    function Webhook.setEnabled(on)
+        W.enabled = on and true or false
+        if W.enabled then
+            startLoop()
+            if Webhook.onStatus then pcall(Webhook.onStatus, string.format("Webhook ON (tiap %d menit = %s)", W.intervalMin, Webhook.hourText(W.intervalMin))) end
+        else
+            st.gen = (st.gen or 0) + 1      -- hentikan loop lama
+            st.thread = nil
+            if Webhook.onStatus then pcall(Webhook.onStatus, "Webhook OFF") end
+        end
+    end
+
+    -- dipanggil saat slider interval berubah: mulai ulang hitungan
+    function Webhook.restart()
+        if not W.enabled then return end
+        st.gen = (st.gen or 0) + 1
+        st.thread = nil
+        startLoop()
+    end
+
+    -- teks konversi menit -> jam, mis. 60 -> "1 jam", 45 -> "0,75 jam"
+    function Webhook.hourText(minutes)
+        local m = math.clamp(tonumber(minutes) or 0, 0, 720)
+        local h = m / 60
+        local s
+        if h == math.floor(h) then
+            s = tostring(math.floor(h))
+        else
+            s = string.format("%.2f", h)
+            s = string.gsub(s, "0+$", "")
+            s = string.gsub(s, "%.$", "")
+            s = string.gsub(s, "%.", ",")
+        end
+        return s .. " jam"
+    end
+
+    function Webhook.cfg() return W end
+    function Webhook.lastError() return st.lastError end
+end
+
+-- ============================================================
+-- [3f] AFK MODE (blank screen / no-render overlay)
+--   Layar ditutup panel hitam penuh, di atas semua UI game.
+--   Isinya: judul ZHX ROBURBIA, garis pemisah, lalu statistik live
+--   (username, koin, level, skill, need, job aktif, status).
+--   UI arod sengaja di DisplayOrder lebih tinggi, jadi panel tetap
+--   bisa dibuka/dipakai walau layar hitam.
+-- ============================================================
+local AfkMode = {}
+do
+    local A = { on = false }
+    local gui, root, titleLbl, hud = nil, nil, nil, nil
+    local rows = {}          -- label per baris statistik
+
+    local function holder()
+        local ok, h = pcall(function() return gethui() end)
+        return (ok and h) or game:GetService("CoreGui")
+    end
+
+    local function fmt(n)
+        if Webhook and Webhook.fmt then return Webhook.fmt(n) end
+        return tostring(math.floor(tonumber(n) or 0))
+    end
+
+    local function safeBalance()
+        if Webhook and type(Webhook.balance) == "function" then
+            local ok, v = pcall(Webhook.balance)
+            if ok and v then return v end
+        end
+        return tonumber(LP:GetAttribute("EconomyBalance")) or 0
+    end
+
+    local function safeLevel()
+        if Webhook and type(Webhook.level) == "function" then
+            local ok, v = pcall(Webhook.level)
+            if ok then return v end
+        end
+        return nil
+    end
+
+    local function addRow(order, size, color, bold)
+        local l = Instance.new("TextLabel")
+        l.Size = UDim2.new(1, 0, 0, 0)
+        l.AutomaticSize = Enum.AutomaticSize.Y
+        l.BackgroundTransparency = 1
+        l.Font = bold and Enum.Font.GothamBold or Enum.Font.Gotham
+        l.TextSize = size
+        l.TextColor3 = color or Color3.fromRGB(225, 255, 230)
+        l.TextXAlignment = Enum.TextXAlignment.Center
+        l.TextYAlignment = Enum.TextYAlignment.Top
+        l.TextWrapped = true
+        l.LayoutOrder = order
+        l.Text = ""
+        l.Parent = hud
+        return l
+    end
+
+    local function build()
+        gui = Instance.new("ScreenGui")
+        gui.Name = "ZHX_AFK_Blank"
+        gui.IgnoreGuiInset = true
+        gui.ResetOnSpawn = false
+        gui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+        gui.DisplayOrder = -1          -- arod = 10, jadi panel tetap di atas
+        gui.Parent = holder()
+
+        -- panel hitam penuh (lebih besar dari layar, tanpa celah)
+        root = Instance.new("Frame")
+        root.Name = "Blank"
+        root.Size = UDim2.new(1, 0, 1, 0)
+        root.Position = UDim2.new(0, 0, 0, 0)
+        root.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+        root.BackgroundTransparency = 0
+        root.BorderSizePixel = 0
+        root.ZIndex = 1
+        root.Parent = gui
+
+        -- kolom tengah yang menampung judul + garis + statistik
+        local col = Instance.new("Frame")
+        col.Name = "Column"
+        col.AnchorPoint = Vector2.new(0.5, 0.5)
+        col.Position = UDim2.new(0.5, 0, 0.5, 0)
+        col.Size = UDim2.new(0.9, 0, 0.9, 0)
+        col.BackgroundTransparency = 1
+        col.ZIndex = 2
+        col.Parent = root
+
+        local layout = Instance.new("UIListLayout")
+        layout.FillDirection = Enum.FillDirection.Vertical
+        layout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+        layout.VerticalAlignment = Enum.VerticalAlignment.Center
+        layout.SortOrder = Enum.SortOrder.LayoutOrder
+        layout.Padding = UDim.new(0, 10)
+        layout.Parent = col
+
+        -- judul
+        titleLbl = Instance.new("TextLabel")
+        titleLbl.Size = UDim2.new(1, 0, 0, 34)
+        titleLbl.BackgroundTransparency = 1
+        titleLbl.Font = Enum.Font.LuckiestGuy
+        titleLbl.TextScaled = true
+        titleLbl.TextColor3 = Color3.fromRGB(225, 255, 230)
+        titleLbl.Text = HUB_TITLE
+        titleLbl.LayoutOrder = 1
+        titleLbl.ZIndex = 2
+        titleLbl.Parent = col
+
+        -- garis pemisah
+        local sep = Instance.new("Frame")
+        sep.Name = "Separator"
+        sep.Size = UDim2.new(0.7, 0, 0, 2)
+        sep.BackgroundColor3 = Color3.fromRGB(57, 255, 20)
+        sep.BorderSizePixel = 0
+        sep.LayoutOrder = 2
+        sep.ZIndex = 2
+        sep.Parent = col
+
+        -- wadah statistik (punya layout sendiri: spasi antar baris)
+        hud = Instance.new("Frame")
+        hud.Name = "Stats"
+        hud.Size = UDim2.new(1, 0, 0, 0)
+        hud.AutomaticSize = Enum.AutomaticSize.Y
+        hud.BackgroundTransparency = 1
+        hud.LayoutOrder = 3
+        hud.ZIndex = 2
+        hud.Parent = col
+
+        local hudLayout = Instance.new("UIListLayout")
+        hudLayout.FillDirection = Enum.FillDirection.Vertical
+        hudLayout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+        hudLayout.SortOrder = Enum.SortOrder.LayoutOrder
+        hudLayout.Padding = UDim.new(0, 14)     -- jarak vertikal antar blok
+        hudLayout.Parent = hud
+
+        -- baris-baris statistik (font besar, tebal untuk judul blok)
+        rows.user = addRow(1, 20, Color3.fromRGB(57, 255, 20), true)
+        rows.coin = addRow(2, 26, Color3.fromRGB(255, 215, 0), true)
+        rows.level = addRow(3, 18, nil, false)
+        rows.skills = addRow(4, 17, nil, false)
+        rows.needs = addRow(5, 17, nil, false)
+        rows.active = addRow(6, 18, Color3.fromRGB(160, 255, 180), true)
+        rows.gain = addRow(7, 17, Color3.fromRGB(255, 215, 0), true)
+    end
+
+    local function refresh()
+        if not A.on or not hud then return end
+        local skills, needs, act = {}, {}, {}
+
+        rows.user.Text = "USER  ·  " .. LP.Name
+        rows.coin.Text = fmt(safeBalance()) .. " COIN"
+
+        local lv = safeLevel()
+        rows.level.Text = lv and ("Level  " .. math.floor(lv)) or ""
+
+        for _, s in ipairs({ "Cooking", "Charisma", "Fitness", "Logic", "Music", "Painting" }) do
+            local v = tonumber(LP:GetAttribute("SkillLevel_" .. s)) or 1
+            skills[#skills + 1] = s .. " " .. math.floor(v)
+        end
+        rows.skills.Text = "SKILL   " .. table.concat(skills, "  ·  ")
+
+        for _, n in ipairs({ "Hunger", "Energy", "Hygiene", "Bladder", "Fun", "Comfort" }) do
+            local v = tonumber(LP:GetAttribute("Need_" .. n)) or 0
+            needs[#needs + 1] = n .. " " .. math.floor(v + 0.5) .. "%"
+        end
+        rows.needs.Text = "NEED    " .. table.concat(needs, "  ·  ")
+
+        if Delivery.cfg().enabled then act[#act + 1] = "Delivery" end
+        if Market.cfg().enabled then act[#act + 1] = "Market" end
+        if Cook.cfg().enabled then act[#act + 1] = "Cook" end
+        if Fishing.cfg().enabled then act[#act + 1] = "Fishing" end
+        if InstFish.cfg().enabled then act[#act + 1] = "InstantFish" end
+        if Paint.cfg().enabled then act[#act + 1] = "Painting" end
+        if Skills.cfg().enabled then act[#act + 1] = "SkillUp" end
+        rows.active.Text = "AKTIF   " .. (#act > 0 and table.concat(act, ", ") or "idle")
+
+        -- baris terakhir: koin terakhir didapat (bukan log tugas)
+        if rows.gain then
+            local g = AfkMode.lastGain()
+            if g and g.amount and g.amount > 0 then
+                rows.gain.Text = "+" .. fmt(g.amount) .. " COIN  ·  " .. tostring(g.reason or "other")
+            else
+                rows.gain.Text = ""
+            end
+        end
+    end
+
+    -- ---- sembunyikan GUI bawaan game selama AFK ----
+    local hidden = {}
+    local conn = nil
+
+    local function shouldHide(g)
+        if not g:IsA("ScreenGui") then return false end
+        -- overlay AFK sendiri, panel hub, dan FPS Monitor tetap terlihat
+        if g.Name == "ZHX_AFK_Blank" or g.Name == "455HubGui"
+            or g.Name == "ZHX_FPS_Monitor" then return false end
+        return true
+    end
+
+    local function hideGuis()
+        hidden = {}
+        local function scan(rootNode)
+            if not rootNode then return end
+            for _, g in ipairs(rootNode:GetChildren()) do
+                if shouldHide(g) then
+                    hidden[#hidden + 1] = { gui = g, was = g.Enabled }
+                    pcall(function() g.Enabled = false end)
+                end
+            end
+        end
+        pcall(function() scan(LP:FindFirstChild("PlayerGui")) end)
+        pcall(function() scan(holder()) end)
+
+        if conn then pcall(function() conn:Disconnect() end); conn = nil end
+        local pg = LP:FindFirstChild("PlayerGui")
+        if pg then
+            conn = pg.ChildAdded:Connect(function(g)
+                if A.on and shouldHide(g) then
+                    pcall(function() g.Enabled = false end)
+                end
+            end)
+        end
+    end
+
+    local function showGuis()
+        if conn then pcall(function() conn:Disconnect() end); conn = nil end
+        for _, rec in ipairs(hidden) do
+            pcall(function()
+                if rec.gui and rec.gui.Parent then
+                    rec.gui.Enabled = rec.was ~= false
+                end
+            end)
+        end
+        hidden = {}
+    end
+
+    -- ---- pelacak koin masuk (dipakai baris paling bawah AFK) ----
+    local gain = { amount = 0, reason = "other", at = 0 }
+
+    function AfkMode.lastGain() return gain end
+
+    -- Dipanggil dari listener EconomyEvent (Delta + Reason dari server)
+    function AfkMode.reportGain(amount, reason)
+        local n = tonumber(amount) or 0
+        if n <= 0 then return end
+        gain = {
+            amount = n,
+            reason = tostring(reason or "other"),
+            at = os.clock(),
+        }
+    end
+
+    function AfkMode.setOn(on)
+        A.on = on and true or false
+        if A.on then
+            if not gui or not root or not root.Parent then pcall(build) end
+            if root then root.Visible = true end
+            pcall(hideGuis)
+            pcall(refresh)
+            AfkMode.loop = task.spawn(function()
+                while A.on do
+                    pcall(refresh)
+                    task.wait(1.5)
+                end
+            end)
+        else
+            if root then root.Visible = false end
+            pcall(showGuis)
+        end
+    end
+
+    function AfkMode.isOn() return A.on end
+    function AfkMode.destroy()
+        A.on = false
+        pcall(showGuis)
+        if gui then pcall(function() gui:Destroy() end) end
+        gui, root, titleLbl, hud, rows = nil, nil, nil, nil, {}
+    end
+end
+
+-- ============================================================
+-- [3h] FPS MONITOR
+-- Kapsul vertikal kecil (neon hijau) berisi FPS, MS, MEM.
+--   - bisa di-drag, default tengah-atas
+--   - warna angka mengikuti kondisi: hijau / kuning / merah
+--   - angka dihaluskan (moving average) + toleransi ambang supaya
+--     tidak berkedip saat nilainya naik-turun tipis
+--   - DisplayOrder tinggi: tetap terlihat walau AFK Mode aktif
+--   - murah: satu koneksi Heartbeat, teks hanya ditulis bila berubah
+-- ============================================================
+local FpsMon = {}
+do
+    local F = {
+        on = false,
+        fpsGood = 50,       -- FPS >= ini = hijau
+        fpsWarn = 25,       -- FPS >= ini = kuning, di bawah = merah
+        msGood  = 80,       -- ping <= ini = hijau
+        msWarn  = 160,      -- ping <= ini = kuning
+        cpuGood = 55,       -- beban CPU <= ini = hijau
+        cpuWarn = 80,       -- beban CPU <= ini = kuning
+        smooth  = 0.18,     -- bobot nilai baru (kecil = lebih halus)
+        window  = 0.5,      -- detik per sampel
+    }
+
+    local gui, pill, dragArea
+    local cells = {}
+    local conn = nil
+    local lastText = {}
+
+    -- Nilai yang sudah dihaluskan
+    local fpsAvg  = 60
+    local pingAvg = 40
+    local cpuAvg  = 45
+
+    -- Nilai yang sedang DITAMPILKAN (untuk deadband anti-kedip)
+    local shown = { ms = -1, cpu = -1, fps = -1 }
+
+    -- state histeresis per metrik: 1=hijau 2=kuning 3=merah
+    local stMs, stCpu, stFps = 1, 1, 1
+
+    local acc, accN = 0, 0
+
+    local NEON   = Color3.fromRGB(57, 255, 20)
+    local YELLOW = Color3.fromRGB(255, 214, 64)
+    local RED    = Color3.fromRGB(255, 70, 70)
+    local DIM    = Color3.fromRGB(120, 190, 140)
+    local BG     = Color3.fromRGB(4, 14, 8)
+
+    local function holder()
+        local ok, h = pcall(function() return gethui() end)
+        return (ok and h) or game:GetService("CoreGui")
+    end
+
+    ------------------------------------------------------------
+    -- Histeresis: ambang naik dan turun dibedakan 12%.
+    -- Tanpa ini, angka yang duduk tepat di ambang akan berkedip
+    -- hijau-kuning setiap kali update.
+    -- higherBetter = true untuk FPS (makin besar makin baik).
+    ------------------------------------------------------------
+    local function stepState(st, v, good, warn, higherBetter)
+        local b = 0.12
+        if higherBetter then
+            if st == 1 then
+                if v < good * (1 - b) then
+                    st = (v >= warn * (1 - b)) and 2 or 3
+                end
+            elseif st == 2 then
+                if v >= good * (1 + b) then st = 1
+                elseif v < warn * (1 - b) then st = 3 end
+            else
+                if v >= warn * (1 + b) then
+                    st = (v >= good * (1 + b)) and 1 or 2
+                end
+            end
+        else
+            if st == 1 then
+                if v > good * (1 + b) then
+                    st = (v <= warn * (1 + b)) and 2 or 3
+                end
+            elseif st == 2 then
+                if v <= good * (1 - b) then st = 1
+                elseif v > warn * (1 + b) then st = 3 end
+            else
+                if v <= warn * (1 - b) then
+                    st = (v <= good * (1 - b)) and 1 or 2
+                end
+            end
+        end
+        return st
+    end
+
+    local function colorOf(st)
+        if st == 1 then return NEON end
+        if st == 2 then return YELLOW end
+        return RED
+    end
+
+    ------------------------------------------------------------
+    -- Data asli dari Stats (bukan tebakan)
+    ------------------------------------------------------------
+    local function readPing()
+        local out = nil
+        pcall(function()
+            local net = game:GetService("Stats").Network
+            local item = net and net.ServerStatsItem["Data Ping"]
+            if item then out = item:GetValue() end
+        end)
+        return out
+    end
+
+    -- Beban CPU: persen dari frame yang dihabiskan untuk kerja CPU.
+    -- Roblox tidak memberi "CPU %" mentah, jadi diambil dari
+    -- PerformanceStats. Kalau tidak tersedia -> nil (ditampilkan "--").
+    local function readCpu()
+        local out = nil
+        pcall(function()
+            local ps = game:GetService("Stats"):FindFirstChild("PerformanceStats")
+            if not ps then return end
+            local total = ps:FindFirstChild("FrameTime")
+            if not total then return end
+            local t = total:GetValue()
+            if not t or t <= 0 then return end
+            local cpu = ps:FindFirstChild("RenderCPUFrameTime")
+                or ps:FindFirstChild("HeartbeatTime")
+            if not cpu then return end
+            local c = cpu:GetValue()
+            if not c then return end
+            out = math.clamp(c / t * 100, 0, 100)
+        end)
+        return out
+    end
+
+    ------------------------------------------------------------
+    -- Bangun kapsul: pipih, horizontal, 3 sel (MS | CPU | FPS)
+    ------------------------------------------------------------
+    local function makeCell(order)
+        local l = Instance.new("TextLabel")
+        l.Size = UDim2.new(0, 46, 1, 0)
+        l.BackgroundTransparency = 1
+        l.Font = Enum.Font.GothamBold
+        l.TextSize = 12
+        l.TextColor3 = DIM
+        l.TextXAlignment = Enum.TextXAlignment.Center
+        l.TextYAlignment = Enum.TextYAlignment.Center
+        l.LayoutOrder = order
+        l.Text = ""
+        l.Parent = pill
+        return l
+    end
+
+    local function build()
+        gui = Instance.new("ScreenGui")
+        gui.Name = "ZHX_FPS_Monitor"
+        gui.IgnoreGuiInset = true
+        gui.ResetOnSpawn = false
+        gui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+        gui.DisplayOrder = 20        -- di atas arod (10) dan AFK (-1)
+        gui.Parent = holder()
+
+        pill = Instance.new("Frame")
+        pill.Name = "Pill"
+        pill.AnchorPoint = Vector2.new(0.5, 0)
+        pill.Position = UDim2.new(0.5, 0, 0, 10)   -- default: tengah atas
+        pill.Size = UDim2.new(0, 154, 0, 26)       -- kecil & pipih
+        pill.BackgroundColor3 = BG
+        pill.BackgroundTransparency = 0.2
+        pill.BorderSizePixel = 0
+        pill.Active = true
+        pill.Parent = gui
+
+        -- radius = tinggi/2 -> bentuk kapsul penuh (bukan kotak)
+        local corner = Instance.new("UICorner")
+        corner.CornerRadius = UDim.new(1, 0)
+        corner.Parent = pill
+
+        local stroke = Instance.new("UIStroke")
+        stroke.Color = NEON
+        stroke.Thickness = 1
+        stroke.Transparency = 0.35
+        stroke.Parent = pill
+
+        local pad = Instance.new("UIPadding")
+        pad.PaddingLeft = UDim.new(0, 8)
+        pad.PaddingRight = UDim.new(0, 8)
+        pad.Parent = pill
+
+        local layout = Instance.new("UIListLayout")
+        layout.FillDirection = Enum.FillDirection.Horizontal
+        layout.SortOrder = Enum.SortOrder.LayoutOrder
+        layout.VerticalAlignment = Enum.VerticalAlignment.Center
+        layout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+        layout.Padding = UDim.new(0, 0)
+        layout.Parent = pill
+
+        cells.ms  = makeCell(1)
+        cells.cpu = makeCell(2)
+        cells.fps = makeCell(3)
+
+        dragArea = pill
+    end
+
+    -- drag: aman di semua executor (tidak memakai AbsoluteSize)
+    local dragging, dragStart, startPos = false, nil, nil
+    local function bindDrag()
+        local input = game:GetService("UserInputService")
+        dragArea.InputBegan:Connect(function(i)
+            if i.UserInputType == Enum.UserInputType.MouseButton1
+                or i.UserInputType == Enum.UserInputType.Touch then
+                dragging = true
+                dragStart = i.Position
+                startPos = pill.Position
+            end
+        end)
+        input.InputChanged:Connect(function(i)
+            if not dragging then return end
+            if i.UserInputType == Enum.UserInputType.MouseMovement
+                or i.UserInputType == Enum.UserInputType.Touch then
+                local d = i.Position - dragStart
+                pill.Position = UDim2.new(
+                    startPos.X.Scale, startPos.X.Offset + d.X,
+                    startPos.Y.Scale, startPos.Y.Offset + d.Y)
+            end
+        end)
+        input.InputEnded:Connect(function(i)
+            if i.UserInputType == Enum.UserInputType.MouseButton1
+                or i.UserInputType == Enum.UserInputType.Touch then
+                dragging = false
+            end
+        end)
+    end
+
+    local function setText(cell, key, txt)
+        if lastText[key] ~= txt then
+            lastText[key] = txt
+            cell.Text = txt
+        end
+    end
+
+    -- Deadband: nilai tampil hanya berubah kalau selisihnya cukup besar.
+    -- Ini yang menghilangkan kedip "naik-turun 1 angka" di layar.
+    local function quantize(prev, cur, dead)
+        if prev < 0 then return cur end
+        if math.abs(cur - prev) >= dead then return cur end
+        return prev
+    end
+
+    local function start()
+        if conn then return end
+        conn = game:GetService("RunService").Heartbeat:Connect(function(dt)
+            acc = acc + dt
+            accN = accN + 1
+            if acc < F.window then return end
+
+            -- FPS dari jumlah frame / waktu (jendela 0.5 dtk, bukan 5 frame)
+            local fpsNow = accN / math.max(acc, 0.0001)
+            acc, accN = 0, 0
+
+            local ping = readPing()
+            local cpu = readCpu()
+
+            local a = F.smooth
+            fpsAvg = fpsAvg + (fpsNow - fpsAvg) * a
+            if ping then pingAvg = pingAvg + (ping - pingAvg) * a end
+            if cpu then cpuAvg = cpuAvg + (cpu - cpuAvg) * a end
+
+            -- ---- MS (ping) ----
+            local msShow = quantize(shown.ms, math.floor(pingAvg + 0.5), 4)
+            shown.ms = msShow
+            setText(cells.ms, "ms", msShow .. " MS")
+            if ping then
+                stMs = stepState(stMs, pingAvg, F.msGood, F.msWarn, false)
+                cells.ms.TextColor3 = colorOf(stMs)
+            else
+                cells.ms.TextColor3 = DIM
+                setText(cells.ms, "ms", "-- MS")
+            end
+
+            -- ---- CPU ----
+            if cpu then
+                local cpuShow = quantize(shown.cpu, math.floor(cpuAvg + 0.5), 3)
+                shown.cpu = cpuShow
+                setText(cells.cpu, "cpu", "CPU " .. cpuShow)
+                stCpu = stepState(stCpu, cpuAvg, F.cpuGood, F.cpuWarn, false)
+                cells.cpu.TextColor3 = colorOf(stCpu)
+            else
+                setText(cells.cpu, "cpu", "CPU --")
+                cells.cpu.TextColor3 = DIM
+            end
+
+            -- ---- FPS ----
+            local fpsShow = quantize(shown.fps, math.floor(fpsAvg + 0.5), 2)
+            shown.fps = fpsShow
+            setText(cells.fps, "fps", fpsShow .. " FPS")
+            stFps = stepState(stFps, fpsAvg, F.fpsGood, F.fpsWarn, true)
+            cells.fps.TextColor3 = colorOf(stFps)
+        end)
+    end
+
+    local function stop()
+        if conn then
+            pcall(function() conn:Disconnect() end)
+            conn = nil
+        end
+    end
+
+    function FpsMon.setOn(on)
+        on = on and true or false
+        if on == F.on then return end
+        F.on = on
+        shared.fpsMonitor = on
+        if on then
+            if not gui or not gui.Parent then
+                pcall(build)
+                pcall(bindDrag)
+            end
+            if gui then gui.Enabled = true end
+            pcall(start)
+        else
+            pcall(stop)
+            if gui then gui.Enabled = false end
+        end
+    end
+
+    function FpsMon.cfg() return F end
+    function FpsMon.isOn() return F.on end
+    function FpsMon.destroy()
+        pcall(stop)
+        if gui then pcall(function() gui:Destroy() end) end
+        gui, pill, dragArea, cells = nil, nil, nil, {}
+    end
+end
+
+-- ============================================================
+-- [4] UI (arod)
+-- ============================================================
+local AROD_URL = "https://raw.githubusercontent.com/Religius-Star/Main/refs/heads/main/ui%20libary/arod.luau"
+
+-- ------------------------------------------------------------
+-- Perbesar UI +20% (permintaan): konstanta tata letak arod
+-- diubah SEBELUM library dimuat. Ini cara paling aman karena
+-- arod tetap menghitung sendiri tinggi tiap baris dan memotong
+-- tinggi window sesuai layar (kalau pakai UIScale, bagian bawah
+-- window bisa keluar layar di HP).
+-- Kalau versi library berubah dan pola tidak cocok, tidak ada
+-- yang berubah - UI hanya tetap di ukuran aslinya.
+-- ------------------------------------------------------------
+local function scaleArodSource(src)
+    -- ganti pola (pertama kali ketemu)
+    local function sub(pat, to)
+        src = string.gsub(src, pat, to, 1)
+    end
+    -- ganti teks persis (semua yang ketemu); pakai ini untuk potongan
+    -- kode yang mengandung karakter khusus pola Lua seperti ( ) .
+    local function lit(from, to)
+        local out, i = {}, 1
+        while true do
+            local a, b = string.find(src, from, i, true)
+            if not a then break end
+            out[#out + 1] = string.sub(src, i, a - 1)
+            out[#out + 1] = to
+            i = b + 1
+        end
+        out[#out + 1] = string.sub(src, i)
+        src = table.concat(out)
+    end
+    sub("WIN_W%s*=%s*200",       "WIN_W = 368")
+    sub("WIN_MIN_W%s*=%s*160",   "WIN_MIN_W = 294")
+    sub("WIN_MAR%s*=%s*12",      "WIN_MAR = 18")
+    sub("WIN_GAP%s*=%s*8",       "WIN_GAP = 13")
+    sub("WIN_Y%s*=%s*8",         "WIN_Y = 13")
+    sub("TITLE_H%s*=%s*36",      "TITLE_H = 48")
+    sub("_ROW_PAD%s*=%s*12",     "_ROW_PAD = 18")
+    sub("_SCROLL_PAD%s*=%s*5",   "_SCROLL_PAD = 8")
+    sub("_FOLDER_PAD%s*=%s*4",   "_FOLDER_PAD = 7")
+    sub("row%s*=%s*{ { size = 12, lines = 4 } }",    "row    = { { size = 18, lines = 4 } }")
+    sub("note%s*=%s*{ { size = 11, lines = 4 } }",   "note   = { { size = 17, lines = 4 } }")
+    sub("header%s*=%s*{ { size = 10, lines = 2 } }", "header = { { size = 15, lines = 2 } }")
+    sub("head%s*=%s*{ { size = 10, lines = 3 } }",   "head   = { { size = 15, lines = 3 } }")
+    sub("path%s*=%s*{ { size = 10, lines = 2 } }",   "path   = { { size = 15, lines = 2 } }")
+    sub("title%s*=%s*{ { size = 15, lines = 1 }, { size = 14, lines = 1 }, { size = 13, lines = 1 }, "
+        .. "{ size = 12, lines = 2 }, { size = 10, lines = 2 } }",
+        "title  = { { size = 23, lines = 1 }, { size = 22, lines = 1 }, { size = 21, lines = 1 }, "
+        .. "{ size = 18, lines = 2 }, { size = 15, lines = 2 } }")
+    sub("maxH%s*=%s*380",        "maxH = 513")
+    sub("minH%s*=%s*70",         "minH = 95")
+
+    -- Tinggi baris (px) ikut naik. Semua nilai di bawah dihitung dari
+    -- nilai ASLI arod (200px) dikali 1.56. Diganti lewat peta placeholder
+    -- supaya hasil satu penggantian tidak tertukar dengan pola lain.
+    local SIZE_MAP = {
+        [1] = { { "UDim2.new(1, 0, 0, 34)", "UDim2.new(1, 0, 0, 53)" },   -- tombol/toggle/row
+                { "UDim2.new(1, 0, 0, 32)", "UDim2.new(1, 0, 0, 50)" },   -- row dalam folder
+                { "UDim2.new(1, 0, 0, 44)", "UDim2.new(1, 0, 0, 69)" },   -- dropdown
+                { "UDim2.new(1, 0, 0, 30)", "UDim2.new(1, 0, 0, 47)" },   -- tab
+                { "UDim2.new(1, 0, 0, 24)", "UDim2.new(1, 0, 0, 37)" },   -- judul section
+                { "UDim2.new(1, 0, 0, 22)", "UDim2.new(1, 0, 0, 34)" },   -- label
+                { "UDim2.new(1, 0, 0, 20)", "UDim2.new(1, 0, 0, 31)" },   -- label dalam folder
+                { "UDim2.new(1, 0, 0, 60)", "UDim2.new(1, 0, 0, 94)" },   -- slider
+                { "UDim2.new(1, 0, 0, 54)", "UDim2.new(1, 0, 0, 84)" },   -- text box
+                { "UDim2.new(1, 0, 0, 28)", "UDim2.new(1, 0, 0, 44)" },   -- opsi dropdown
+                { "UDim2.new(0, 24, 0, 24)", "UDim2.new(0, 37, 0, 37)" }, -- tutup/lipat
+                { "UDim2.new(0, 36, 0, 20)", "UDim2.new(0, 56, 0, 31)" }, -- kotak angka slider
+                { "UDim2.new(0, 44, 0, 22)", "UDim2.new(0, 69, 0, 34)" }, -- tombol keybind
+                { "UDim2.new(0, 22, 0, 22)", "UDim2.new(0, 34, 0, 34)" }, -- clear keybind
+                { "UDim2.new(0, 32, 0, 18)", "UDim2.new(0, 50, 0, 28)" }, -- pill toggle
+                { "UDim2.new(0, 12, 0, 12)", "UDim2.new(0, 19, 0, 19)" }, -- knob toggle
+                { "UDim2.new(1, -16, 0, 22)", "UDim2.new(1, -25, 0, 34)" },
+                { "UDim2.new(1, -60, 0, 20)", "UDim2.new(1, -94, 0, 31)" },
+        },
+        [2] = { { "_rowHeight(th, 34, _ROW_PAD)", "_rowHeight(th, 53, _ROW_PAD)" },
+                { "_rowHeight(th, 32, _ROW_PAD)", "_rowHeight(th, 50, _ROW_PAD)" },
+                { "_rowHeight(th, 30, 10)", "_rowHeight(th, 47, 16)" },
+                { "_rowHeight(th, 24, 10)", "_rowHeight(th, 37, 16)" },
+                { "_rowHeight(th, 22, 10)", "_rowHeight(th, 34, 16)" },
+                { "_rowHeight(th, 22, 6)", "_rowHeight(th, 34, 9)" },
+                { "_rowHeight(th, 20, 6)", "_rowHeight(th, 31, 9)" },
+                { "_rowHeight(th, 20, 2)", "_rowHeight(th, 31, 3)" },
+        },
+    }
+    -- ---- POSISI TOMBOL HEADER ----
+    -- Tombol close/lipat diperbesar (37px) tapi posisinya masih lama
+    -- (-6 dan -34) sehingga saling menimpa dan menutupi judul.
+    -- Di sini posisinya ikut digeser agar tidak bertumpuk.
+    lit("closeBtn.Position           = UDim2.new(1, -6, 0.5, 0)",
+        "closeBtn.Position           = UDim2.new(1, -6, 0.5, 0)")
+    lit("colBtn.Position           = UDim2.new(1, -34, 0.5, 0)",
+        "colBtn.Position           = UDim2.new(1, -48, 0.5, 0)")
+    lit("titleLbl.Size             = UDim2.new(1, -(titleTextX + 64), 1, -4)",
+        "titleLbl.Size             = UDim2.new(1, -(titleTextX + 88), 1, -4)")
+    lit("_fitLabel(titleLbl, w - (titleTextX + 64), _STEPS.title)",
+        "_fitLabel(titleLbl, w - (titleTextX + 88), _STEPS.title)")
+
+    -- ---- MINIMIZE COMPACT ----
+    -- Saat di-minimize, window jadi bar sempit: hanya ikon + "ZHX" +
+    -- tombol + dan X. Saat dibuka lagi, ukuran & judul penuh kembali.
+    local COLLAPSED_W = 150
+    local function patchCollapsed()
+        lit("local collapsed: boolean = false",
+            "local collapsed: boolean = false local ZHX_fullTitle = titleLbl.Text "
+            .. "local function zhxSetCollapsed(on) "
+            .. "if on then titleLbl.Text = \"ZHX\" "
+            .. "titleLbl.Size = UDim2.new(1, -(titleTextX + 88), 1, -4) "
+            .. "titleLbl.TextXAlignment = Enum.TextXAlignment.Left else "
+            .. "titleLbl.Text = ZHX_fullTitle "
+            .. "titleLbl.Size = UDim2.new(1, -(titleTextX + 88), 1, -4) "
+            .. "titleLbl.TextXAlignment = Enum.TextXAlignment.Left end "
+            .. "local okT = pcall(_fitLabel, titleLbl, "
+            .. "(on and " .. tostring(COLLAPSED_W - 40) .. " or (winData.w - (titleTextX + 64))), _STEPS.title) "
+            .. "end")
+        lit("colImage.Image = _icon(\"plus\") or \"\"",
+            "colImage.Image = _icon(\"plus\") or \"\" zhxSetCollapsed(true)")
+        lit("colImage.Image = _icon(\"minus\") or \"\"",
+            "colImage.Image = _icon(\"minus\") or \"\" zhxSetCollapsed(false)")
+        -- lebar saat collapsed (size langsung di place() dan tween di setCollapsed)
+        lit("frame.Size = UDim2.new(0, w, 0, collapsed and T.TITLE_H or fitHeight())",
+            "frame.Size = UDim2.new(0, collapsed and " .. tostring(COLLAPSED_W) .. " or w, "
+            .. "0, collapsed and T.TITLE_H or fitHeight())")
+        lit("twMed(frame, { Size = UDim2.new(0, winData.w, 0, T.TITLE_H) })",
+            "twMed(frame, { Size = UDim2.new(0, " .. tostring(COLLAPSED_W) .. ", 0, T.TITLE_H) })")
+    end
+    local okCollapse = pcall(patchCollapsed)
+
+    -- Tahap 1: ganti teks asli dengan placeholder dulu
+    local tokens = {}
+    for pass = 1, 2 do
+        tokens[pass] = {}
+        for i, entry in ipairs(SIZE_MAP[pass]) do
+            local from, to = entry[1], entry[2]
+            if string.find(src, from, 1, true) then
+                local tok = "@@ZHXSZ" .. pass .. "_" .. i .. "@@"
+                lit(from, tok)
+                tokens[pass][i] = { tok = tok, to = to }
+            end
+        end
+    end
+    -- Tahap 2: placeholder -> ukuran final
+    for pass = 1, 2 do
+        for _, t in pairs(tokens[pass]) do
+            lit(t.tok, t.to)
+        end
+    end
+    return src
+end
+
+local arodSource = game:HttpGet(AROD_URL)
+do
+    local ok, scaled = pcall(scaleArodSource, arodSource)
+    if ok and type(scaled) == "string" and #scaled > 0 then arodSource = scaled end
+end
+local Library = loadstring(arodSource)()
+
+-- Tema neon hijau (custom, sesuai palette arod)
+Library:AddTheme("NeonGreen", {
+    BG         = Color3.fromRGB(4, 14, 8),
+    SURFACE    = Color3.fromRGB(8, 30, 16),
+    SURFACE2   = Color3.fromRGB(14, 52, 28),
+    BORDER     = Color3.fromRGB(30, 120, 60),
+    ACCENT     = Color3.fromRGB(57, 255, 20),
+    ACCENT_DIM = Color3.fromRGB(28, 140, 20),
+    TEXT       = Color3.fromRGB(225, 255, 230),
+    TEXT_DIM   = Color3.fromRGB(120, 190, 140),
+})
+Library:SetTheme("NeonGreen")
+
+-- pastikan panel arod selalu di ATAS overlay AFK
+pcall(function()
+    local ok, h = pcall(function() return gethui() end)
+    local holder = (ok and h) or game:GetService("CoreGui")
+    local g = holder:FindFirstChild("455HubGui")
+    if g then g.DisplayOrder = 10 end
+end)
+
+local Window = Library:CreateWindow(HUB_TITLE, "cpu")
+
+
+-- Pesan singkat di tab Misc kalau ada aksi ditolak (lock silang)
+local noticeLabel
+local function notice(msg)
+    if noticeLabel then noticeLabel:Set(msg) end
+    logLine("ZHX", msg)
+end
+
+-- ------------------------------------------------------------
+-- Lock silang + pause saat Player bekerja
+-- Hanya satu fitur job (Delivery/Market) boleh aktif. Player
+-- boleh aktif bersama, tapi saat Player bekerja, job dihentikan
+-- sementara lalu dilanjutkan setelah Player selesai.
+-- ------------------------------------------------------------
+-- Job yang ditahan saat Player bekerja. Bisa lebih dari satu.
+local pausedList = {}
+local jobsPaused = false
+
+local function setDeliveryEnabled(on)
+    local D = Delivery.cfg()
+    if on then
+        if Market.cfg().enabled then
+            D.enabled = false
+            return false, "Tidak bisa: Auto Market masih ON. Matikan dulu."
+        end
+        D.enabled = true
+        task.spawn(function() pcall(Delivery.start) end)
+    else
+        D.enabled = false
+        task.spawn(function() pcall(Delivery.stop) end)
+    end
+    return true
+end
+
+local function setMarketEnabled(on)
+    local M = Market.cfg()
+    if on then
+        if Delivery.cfg().enabled then
+            M.enabled = false
+            return false, "Tidak bisa: Auto Delivery masih ON. Matikan dulu."
+        end
+        M.enabled = true
+        task.spawn(function() pcall(Market.start) end)
+    else
+        M.enabled = false
+        task.spawn(function() pcall(Market.stop) end)
+    end
+    return true
+end
+
+-- ------------------------------------------------------------
+-- Lock silang semua job / fokus karakter.
+-- Karakter cuma bisa mengerjakan satu hal: job (Delivery/Market)
+-- atau auto job baru atau Skills. Hanya satu yang boleh ON.
+-- ------------------------------------------------------------
+local JOB_REG = {
+    delivery = { label = "Auto Delivery", get = function() return Delivery.cfg() end,
+        on = setDeliveryEnabled },
+    market   = { label = "Auto Market",   get = function() return Market.cfg() end,
+        on = setMarketEnabled },
+    cook     = { label = "Auto Cook",     get = function() return Cook.cfg() end,
+        on = Cook.setEnabled },
+    fishing  = { label = "Auto Fishing",  get = function() return Fishing.cfg() end,
+        on = Fishing.setEnabled },
+    instfish = { label = "Instant Fishing", get = function() return InstFish.cfg() end,
+        on = InstFish.setEnabled },
+    paint    = { label = "Auto Painting", get = function() return Paint.cfg() end,
+        on = Paint.setEnabled },
+    skills   = { label = "Auto Skill Up", get = function() return Skills.cfg() end,
+        on = Skills.setEnabled },
+}
+
+local function activeJobKey()
+    for key, reg in pairs(JOB_REG) do
+        if reg.get().enabled then return key end
+    end
+    return nil
+end
+
+-- Nama fungsi ini dipakai semua toggle job baru.
+-- on=true  -> matikan job lain dulu, baru nyalakan yang ini
+-- on=false -> cukup matikan yang ini
+function setJobEnabled(key, on)
+    local reg = JOB_REG[key]
+    if not reg then return false, "Job tidak dikenal" end
+    if not on then
+        reg.on(false)
+        return true
+    end
+    local cur = activeJobKey()
+    if cur and cur ~= key then
+        local other = JOB_REG[cur]
+        other.on(false)
+        task.wait(0.4)
+    end
+    local ok, why = reg.on(true)
+    if ok == false then return false, why end
+    return true
+end
+
+-- ---------------- TAB: AUTO DELIVERY v6.1 ----------------
+local deliveryFolder = Window:CreateFolder("AUTO DELIVERY v6.2", "truck")
+
+local dStatus = deliveryFolder:Label("Siap")
+
+local dToggle = deliveryFolder:Toggle("Aktifkan Auto Delivery", false, function(on)
+    local ok, why = setJobEnabled("delivery", on)
+    if not ok then
+        dToggle:Set(false)
+        dStatus:Set(why)
+        notice(why)
+    else
+        notice(on and "Auto Delivery ON" or "Auto Delivery OFF")
+    end
+end, "play")
+
+deliveryFolder:Section("Penanganan Titik")
+local dRetry = deliveryFolder:Toggle("Retry saat belum terbaca sampai", true, function(v)
+    Delivery.cfg().retryOn = v
+end, "redo")
+local dStuck = deliveryFolder:Toggle("Stuck detector", true, function(v)
+    Delivery.cfg().stuckOn = v
+end, "alert-triangle")
+local dStuckT = deliveryFolder:Slider("Stuck setelah (detik)", 10, 300, 60, function(v)
+    Delivery.cfg().stuckTimeout = v
+end)
+
+deliveryFolder:Section("Jeda")
+local dPost = deliveryFolder:Slider("Jeda lanjut setelah kirim (0.1s)", 0, 100, 0, function(v)
+    Delivery.cfg().postDelay = v / 10
+end)
+local dRetryI = deliveryFolder:Slider("Jeda antar retry (0.01s)", 0, 500, 0, function(v)
+    Delivery.cfg().retryInterval = v / 100
+end)
+
+-- ---------------- TAB: AUTO MARKET v5.6 ----------------
+local marketFolder = Window:CreateFolder("AUTO MARKET v5.7", "shopping-cart")
+
+local mStatus = marketFolder:Label("Siap")
+
+local mToggle = marketFolder:Toggle("Aktifkan Auto Market", false, function(on)
+    local ok, why = setJobEnabled("market", on)
+    if not ok then
+        mToggle:Set(false)
+        mStatus:Set(why)
+        notice(why)
+    else
+        notice(on and "Auto Market ON" or "Auto Market OFF")
+    end
+end, "play")
+
+marketFolder:Section("Tugas")
+local mCart = marketFolder:Toggle("Kembalikan cart", true, function(v)
+    Market.cfg().autoCart = v
+end, "shopping-bag")
+local mFly = marketFolder:Toggle("Fly Wait (tunggu di langit)", false, function(v)
+    Market.cfg().flyWait = v
+    if not v then Market.leaveSky() end
+end, "cloud")
+
+marketFolder:Section("Jeda")
+local mDelay = marketFolder:Slider("Delay per titik (0.1s)", 0, 300, 0, function(v)
+    Market.cfg().delayPerSpot = v / 10
+end)
+
+-- ---------------- TAB: PLAYER v1.1 ----------------
+local playerFolder = Window:CreateFolder("PLAYER v1.5", "user")
+
+local pStatus = playerFolder:Label("Siap")
+Player.onStatus = function(s) pStatus:Set(s) end
+
+local pRecover = playerFolder:Toggle("Auto Recover", false, function(v)
+    Player.cfg().recoverOn = v
+    Player.toggle()
+end, "heart")
+
+local pAntiFaint = playerFolder:Toggle("Anti-Faint", false, function(v)
+    Player.cfg().antiFaintOn = v
+    Player.toggle()
+end, "moon")
+
+local pSelfCare = playerFolder:Toggle("Take Care of Myself", false, function(v)
+    Player.cfg().selfCareOn = v
+    Player.toggle()
+end, "home")
+
+playerFolder:Section("Need yang dirawat")
+local needKeys = { "Hunger", "Energy", "Hygiene", "Bladder", "Fun", "Comfort" }
+local pNeeds = {}
+for _, n in ipairs(needKeys) do
+    pNeeds[n] = playerFolder:Toggle(n, false, function(v)
+        Player.cfg().needs[n] = v
+    end, "check")
+end
+
+playerFolder:Section("Ambang")
+local pLow = playerFolder:Slider("Low need threshold (%)", 0, 100, 25, function(v)
+    Player.cfg().lowPct = v
+end)
+local pTarget = playerFolder:Slider("Target need level (%)", 0, 100, 90, function(v)
+    Player.cfg().targetPct = v
+end)
+
+playerFolder:Section("Lainnya")
+local pCashFood = playerFolder:Toggle("Allow Cash Food (beli bakery)", false, function(v)
+    Player.cfg().allowCashFood = v
+end, "coffee")
+
+-- ---------------- TAB: SKILLS v1 ----------------
+local skillsFolder = Window:CreateFolder("SKILLS v1.1", "graduation-cap")
+
+local skStatus = skillsFolder:Label("Siap")
+Skills.onStatus = function(s) skStatus:Set(s) end
+
+skillsFolder:Section("Current Skills")
+local skLabels = {}
+for _, name in ipairs(Skills.skillNames) do
+    skLabels[name] = skillsFolder:Label(name .. ": -")
+end
+
+local function refreshSkillLabel()
+    for name, lbl in pairs(skLabels) do
+        local ok, lv, xp, need = pcall(Skills.skillInfo, name)
+        if ok then
+            local gained = Skills.gainedOf(name)
+            lbl:Set(string.format("%s  Lv%d  %.0f/%.0f%s", name, lv, xp, need,
+                gained > 0 and string.format("  (+%.0f)", gained) or ""))
+        end
+    end
+end
+refreshSkillLabel()
+
+skillsFolder:Section("Fokus skill")
+local skSkills = Skills.skillNames
+local skOptions = { "All (Lowest First)" }
+for _, s in ipairs(skSkills) do skOptions[#skOptions + 1] = s end
+
+local skFocus = skillsFolder:Dropdown("Skill fokus (bisa pilih banyak)", skOptions,
+    function(list)
+        local sel = {}
+        if type(list) == "table" then
+            for _, v in ipairs(list) do sel[#sel + 1] = v end
+        elseif type(list) == "string" then
+            sel[1] = list
+        end
+        Skills.cfg().focus = sel
+    end, "target", true, #skOptions)
+skFocus:Set({ "All (Lowest First)" })
+Skills.cfg().focus = { "All (Lowest First)" }
+
+local skTarget = skillsFolder:Slider("Target level skill", 1, 10, 10, function(v)
+    Skills.cfg().targetLevel = v
+end)
+Skills.cfg().targetLevel = 10
+
+skillsFolder:Section("Jalankan")
+local skToggle
+skToggle = skillsFolder:Toggle("Auto Skill Up", false, function(on)
+    local ok, why = setJobEnabled("skills", on)
+    if not ok then
+        skToggle:Set(false)
+        skStatus:Set(why)
+        notice(why)
+    elseif not on then
+        skStatus:Set("Auto Skill Up OFF")
+    end
+end, "play")
+
+Skills.onAutoStop = function()
+    if skToggle then pcall(skToggle.Set, skToggle, false) end
+end
+
+-- ---------------- TAB: AUTO COOK v1 ----------------
+local cookFolder = Window:CreateFolder("AUTO COOK v1.1", "utensils")
+
+local ckStatus = cookFolder:Label("Siap")
+Cook.onStatus = function(s) ckStatus:Set(s) end
+
+local ckToggle = cookFolder:Toggle("Aktifkan Auto Cook", false, function(on)
+    local ok, why = setJobEnabled("cook", on)
+    if not ok then
+        ckToggle:Set(false)
+        ckStatus:Set(why)
+        notice(why)
+    end
+end, "play")
+
+cookFolder:Section("Tugas")
+local ckFly = cookFolder:Toggle("Fly Wait (tunggu di langit)", false, function(v)
+    Cook.cfg().flyWait = v
+    if not v then Cook.unparkSky() end
+end, "cloud")
+
+cookFolder:Section("Jeda")
+local ckDelay = cookFolder:Slider("Jeda antar tugas (0.1s)", 0, 300, 0, function(v)
+    Cook.cfg().delay = v / 10
+end)
+
+-- ---------------- TAB: AUTO FISHING v1 ----------------
+local fishFolder = Window:CreateFolder("AUTO FISHING v1.4", "waves")
+
+local fsStatus = fishFolder:Label("Siap")
+Fishing.onStatus = function(s) fsStatus:Set(s) end
+
+local fsToggle = fishFolder:Toggle("Aktifkan Auto Fishing", false, function(on)
+    local ok, why = setJobEnabled("fishing", on)
+    if not ok then
+        fsToggle:Set(false)
+        fsStatus:Set(why)
+        notice(why)
+    end
+end, "play")
+
+fishFolder:Section("Jeda")
+local fsDelay = fishFolder:Slider("Jeda antar cast (0.1s)", 0, 300, 0, function(v)
+    Fishing.cfg().delay = v / 10
+end)
+
+-- ---- Instant Fishing [beta] ----
+-- Sama seperti Auto Fishing biasa (pakai jeda cast yang sama), tapi
+-- minigame reel dipaksa cepat selesai. Tanpa slider tambahan.
+fishFolder:Section("Instant Fishing [beta]")
+local ifToggle = fishFolder:Toggle("Aktifkan Instant Fishing [beta]", false, function(on)
+    local ok, why = setJobEnabled("instfish", on)
+    if not ok then
+        ifToggle:Set(false)
+        notice(why)
+    end
+end, "play")
+
+-- ---------------- TAB: AUTO PAINTING v1 ----------------
+local paintFolder = Window:CreateFolder("AUTO PAINTING v1", "palette")
+
+local ptStatus = paintFolder:Label("Siap")
+Paint.onStatus = function(s) ptStatus:Set(s) end
+
+paintFolder:Section("Easel")
+local ptSummary = paintFolder:Label("Easels: -")
+
+local function refreshPaintSummary()
+    local ok, s = pcall(Paint.summary)
+    if ok and s then ptSummary:Set(s) end
+end
+refreshPaintSummary()
+
+paintFolder:Section("Tugas")
+local ptToggle = paintFolder:Toggle("Auto Paint", false, function(on)
+    local ok, why = setJobEnabled("paint", on)
+    if not ok then
+        ptToggle:Set(false)
+        ptStatus:Set(why)
+        notice(why)
+    end
+end, "play")
+
+local ptSell = paintFolder:Toggle("Auto Sell", true, function(v)
+    Paint.cfg().autoSell = v
+end, "dollar-sign")
+
+local ptFillAll = paintFolder:Toggle("Fill All Easels First", false, function(v)
+    Paint.cfg().fillAll = v
+end, "layout-grid")
+
+local ptDelay = paintFolder:Slider("Jeda antar tugas (0.1s)", 0, 300, 0, function(v)
+    Paint.cfg().delay = v / 10
+end)
+
+paintFolder:Button("Sell All Finished Now", function()
+    local ok, n, earned = pcall(Paint.sellAllFinished)
+    if ok and n and n > 0 then
+        ptStatus:Set(string.format("Terjual %d lukisan (+$%d)", n, earned or 0))
+    else
+        ptStatus:Set("Tidak ada lukisan selesai")
+    end
+    refreshPaintSummary()
+end, "shopping-cart")
+
+-- ---------------- TAB: WEBHOOK ----------------
+local webhookFolder = Window:CreateFolder("WEBHOOK", "message-circle")
+
+local whStatus = webhookFolder:Label("Siap")
+Webhook.onStatus = function(s) whStatus:Set(s) end
+
+local whRow = webhookFolder:InputRow("URL webhook Discord", "Simpan URL", function(text)
+    Webhook.cfg().url = tostring(text or "")
+    whStatus:Set(#Webhook.cfg().url > 0 and "URL disimpan" or "URL kosong")
+end)
+-- simpan juga saat kotak kehilangan fokus, supaya Save config selalu dapat
+-- URL terbaru walau user tidak menekan tombol "Simpan URL"
+pcall(function()
+    if whRow and whRow.Box then
+        whRow.Box.FocusLost:Connect(function()
+            Webhook.cfg().url = tostring(whRow:Get() or "")
+        end)
+    end
+end)
+whRow:Set(Webhook.cfg().url)
+
+local whToggle = webhookFolder:Toggle("Aktifkan Webhook", false, function(on)
+    Webhook.setEnabled(on)
+end, "send")
+
+local whHour
+
+local whInterval = webhookFolder:Slider("Interval kirim (menit)", 1, 720, 60, function(v)
+    Webhook.cfg().intervalMin = v
+    if whHour then whHour:Set("[" .. Webhook.hourText(v) .. "]") end
+    Webhook.restart()
+end)
+
+-- keterangan konversi jam, tampil tepat di bawah slider
+whHour = webhookFolder:Label("[1 jam]")
+whHour:Set("[" .. Webhook.hourText(whInterval:Get()) .. "]")
+
+webhookFolder:Button("Test Webhook Now", function()
+    local ok, err = Webhook.send()
+    whStatus:Set(ok and "Webhook test terkirim" or ("Gagal: " .. tostring(err)))
+end, "send")
+
+-- ---------------- TAB: MISC ----------------
+local miscFolder = Window:CreateFolder("MISC v1.8", "settings")
+
+local miscStatus = miscFolder:Label("Siap")
+noticeLabel = miscFolder:Label("")
+
+miscFolder:ThemePicker("Tema UI", "palette")
+
+-- FPS Boost: sudah termasuk pembersihan terrain & pemangkasan aksesori.
+-- Satu tombol saja supaya tidak ada kontrol mirip yang saling bentrok.
+local miscBoost = miscFolder:Toggle("FPS Boost (termasuk terrain)", false, function(on)
+    if on then
+        task.spawn(function()
+            Boost.run(function(s) miscStatus:Set(s) end)
+        end)
+    else
+        Boost.stop()
+        miscStatus:Set("FPS Boost OFF")
+    end
+end, "gauge")
+
+local miscAfk = miscFolder:Toggle("Anti-AFK", false, function(on)
+    AntiAFK.setOn(on)
+    miscStatus:Set(on and "Anti-AFK ON" or "Anti-AFK OFF")
+end, "clock")
+
+local miscAfkMode = miscFolder:Toggle("AFK Mode (layar hitam + info)", false, function(on)
+    AfkMode.setOn(on)
+    miscStatus:Set(on and "AFK Mode ON (panel UI tetap di atas)" or "AFK Mode OFF")
+end, "monitor")
+
+local miscCam = miscFolder:Toggle("Cam Lock (kamera diam di langit)", false, function(on)
+    CamLock.setOn(on)
+    miscStatus:Set(on and "Cam Lock ON" or "Cam Lock OFF")
+end, "camera")
+
+-- Anti Lag: blok tekstur/mesh/sound berat, tetap jalan selama ON
+local miscAntiLag = miscFolder:Toggle("Anti Lag (blok tekstur/mesh/sound)", false, function(on)
+    AntiLag.setOn(on, function(s) miscStatus:Set(s) end)
+end, "zap")
+
+local miscAntiAnim = miscFolder:Toggle("Anti Lag: animasi juga", false, function(on)
+    AntiLag.setAnim(on)
+end, "activity")
+
+-- FPS Monitor: kapsul neon kecil, bisa di-drag, selalu paling atas
+local miscFpsMon = miscFolder:Toggle("FPS Monitor (kapsul neon)", false, function(on)
+    FpsMon.setOn(on)
+    miscStatus:Set(on and "FPS Monitor ON" or "FPS Monitor OFF")
+end, "activity")
+
+-- Mode gerak: dropdown seperti theme picker (bisa buka daftar pilihan)
+local modeDrop = miscFolder:Dropdown("Mode gerak", { "INSTANT", "TWEEN" }, function(v)
+    shared.mode = (v == "TWEEN") and "tween" or "instant"
+end, "move")
+modeDrop:Set(shared.mode == "tween" and "TWEEN" or "INSTANT")
+
+local miscSpeed = miscFolder:Slider("Tween speed", 30, 5000, shared.speed, function(v)
+    shared.speed = v
+end)
+
+-- ---------------- TAB: CONFIG ----------------
+local configFolder = Window:CreateFolder("CONFIG", "save")
+local cfgStatus = configFolder:Label("Siap")
+
+local Cfg = Library:CreateConfig("ZHX_Roburbia", "default")
+
+------------------------------------------------------------
+-- Daftarkan semua kontrol supaya bisa disimpan/dimuat
+------------------------------------------------------------
+-- Delivery
+Cfg:Register("delivery_on", dToggle, false)
+Cfg:Register("delivery_retry", dRetry, true)
+Cfg:Register("delivery_stuck", dStuck, true)
+Cfg:Register("delivery_stuck_t", dStuckT, 60)
+Cfg:Register("delivery_post", dPost, 0)
+Cfg:Register("delivery_retry_i", dRetryI, 0)
+-- Market
+Cfg:Register("market_on", mToggle, false)
+Cfg:Register("market_cart", mCart, true)
+Cfg:Register("market_fly", mFly, false)
+Cfg:Register("market_delay", mDelay, 0)
+-- Player
+Cfg:Register("player_recover", pRecover, false)
+Cfg:Register("player_antifaint", pAntiFaint, false)
+Cfg:Register("player_selfcare", pSelfCare, false)
+Cfg:Register("player_low", pLow, 25)
+Cfg:Register("player_target", pTarget, 90)
+Cfg:Register("player_cashfood", pCashFood, false)
+for _, n in ipairs(needKeys) do
+    Cfg:Register("player_need_" .. n, pNeeds[n], false)
+end
+-- Skills
+Cfg:Register("skills_on", skToggle, false)
+Cfg:Register("skills_focus", skFocus, { "All (Lowest First)" })
+Cfg:Register("skills_target", skTarget, 10)
+-- Misc
+Cfg:Register("misc_boost", miscBoost, false)
+Cfg:Register("misc_afk", miscAfk, false)
+Cfg:Register("misc_afkmode", miscAfkMode, false)
+Cfg:Register("instfish_on", ifToggle, false)
+Cfg:Register("misc_cam", miscCam, false)
+Cfg:Register("misc_antilag", miscAntiLag, false)
+Cfg:Register("misc_antianim", miscAntiAnim, false)
+Cfg:Register("misc_fpsmon", miscFpsMon, false)
+Cfg:Register("misc_mode", modeDrop, "INSTANT")
+Cfg:Register("misc_speed", miscSpeed, 200)
+-- Job baru
+Cfg:Register("cook_on", ckToggle, false)
+Cfg:Register("cook_fly", ckFly, false)
+Cfg:Register("cook_delay", ckDelay, 0)
+Cfg:Register("fishing_on", fsToggle, false)
+Cfg:Register("fishing_delay", fsDelay, 0)
+Cfg:Register("paint_on", ptToggle, false)
+Cfg:Register("paint_sell", ptSell, true)
+Cfg:Register("paint_fillall", ptFillAll, false)
+Cfg:Register("paint_delay", ptDelay, 0)
+-- Webhook
+Cfg:Register("webhook_on", whToggle, false)
+Cfg:Register("webhook_url", whRow, "")
+Cfg:Register("webhook_interval_min", whInterval, 60)
+
+------------------------------------------------------------
+-- Setelah cfg dimuat: terapkan nilai ke logic + jalankan
+------------------------------------------------------------
+local function loadDeliveryCfg()
+    local D = Delivery.cfg()
+    D.retryOn = dRetry:Get()
+    D.stuckOn = dStuck:Get()
+    D.stuckTimeout = dStuckT:Get()
+    D.postDelay = dPost:Get() / 10
+    D.retryInterval = dRetryI:Get() / 100
+end
+
+local function loadMarketCfg()
+    local M = Market.cfg()
+    M.autoCart = mCart:Get()
+    M.flyWait = mFly:Get()
+    if not M.flyWait then pcall(Market.leaveSky) end
+    M.delayPerSpot = mDelay:Get() / 10
+end
+
+local function loadPlayerCfg()
+    local Pc = Player.cfg()
+    Pc.selfCareOn = pSelfCare:Get()
+    Pc.antiFaintOn = pAntiFaint:Get()
+    Pc.recoverOn = pRecover:Get()
+    Pc.allowCashFood = pCashFood:Get()
+    Pc.lowPct = pLow:Get()
+    Pc.targetPct = pTarget:Get()
+    for _, n in ipairs(needKeys) do
+        Pc.needs[n] = pNeeds[n]:Get()
+    end
+    Player.toggle()
+end
+
+local function loadSkillsCfg()
+    local Sc = Skills.cfg()
+    local focus = skFocus:Get()
+    if type(focus) == "string" then focus = { focus } end
+    if type(focus) ~= "table" then focus = {} end
+    Sc.focus = focus
+    Sc.targetLevel = skTarget:Get()
+    Skills.setEnabled(skToggle:Get() and true or false)
+    refreshSkillLabel()
+end
+
+local function loadMiscCfg()
+    shared.speed = miscSpeed:Get()
+    shared.mode = (modeDrop:Get() == "TWEEN") and "tween" or "instant"
+    CamLock.setOn(miscCam:Get())
+    AntiAFK.setOn(miscAfk:Get())
+    AfkMode.setOn(miscAfkMode:Get())
+    -- Anti Lag: set anim dulu, baru ON, supaya animasi tidak sempat jalan
+    AntiLag.setAnim(miscAntiAnim:Get())
+    AntiLag.setOn(miscAntiLag:Get(), function(s) miscStatus:Set(s) end)
+    FpsMon.setOn(miscFpsMon:Get())
+end
+
+local function loadJobsCfg()
+    local Ck = Cook.cfg()
+    Ck.flyWait = ckFly:Get()
+    Ck.delay = ckDelay:Get() / 10
+    local Fg = Fishing.cfg()
+    Fg.delay = fsDelay:Get() / 10
+    local Pa = Paint.cfg()
+    Pa.autoSell = ptSell:Get()
+    Pa.fillAll = ptFillAll:Get()
+    Pa.delay = ptDelay:Get() / 10
+    refreshPaintSummary()
+end
+
+local function loadWebhookCfg()
+    local Wh = Webhook.cfg()
+    Wh.url = tostring(whRow:Get() or "")
+    Wh.intervalMin = whInterval:Get()
+    whHour:Set("[" .. Webhook.hourText(Wh.intervalMin) .. "]")
+    Webhook.setEnabled(whToggle:Get() and true or false)
+end
+
+-- Jalankan job sesuai state yang tersimpan.
+-- Lock silang: hanya SATU job/fokus yang boleh jalan. Urutan prioritas
+-- saat config punya beberapa ON: Delivery > Market > Cook >
+-- Fishing > Painting > Skills.
+local function loadJobState()
+    local order = {
+        { "delivery", dToggle, setDeliveryEnabled },
+        { "market",   mToggle, setMarketEnabled },
+        { "cook",     ckToggle, function(v) return setJobEnabled("cook", v) end },
+        { "fishing",  fsToggle, function(v) return setJobEnabled("fishing", v) end },
+        { "instfish", ifToggle, function(v) return setJobEnabled("instfish", v) end },
+        { "paint",    ptToggle, function(v) return setJobEnabled("paint", v) end },
+        { "skills",   skToggle, function(v) return setJobEnabled("skills", v) end },
+    }
+    local started = false
+    for _, ent in ipairs(order) do
+        local tg = ent[2]
+        local setter = ent[3]
+        if tg:Get() and not started then
+            if not setter(true) then tg:Set(false) end
+            started = true
+        elseif tg:Get() then
+            tg:Set(false)          -- lebih dari satu ON: sisanya dimatikan
+            setter(false)
+        else
+            setter(false)
+        end
+    end
+end
+
+-- FPS Boost PALING AKHIR: toggle bisa saja sudah ON dari config,
+-- tapi proses boost tetap harus dijalankan ulang setelah semua
+-- nilai lain diterapkan.
+local function loadBoostCfg()
+    if miscBoost:Get() then
+        task.spawn(function()
+            Boost.run(function(s) miscStatus:Set(s) end)
+        end)
+    else
+        Boost.stop()
+        miscStatus:Set("FPS Boost OFF")
+    end
+end
+
+local function applyLoadedConfig()
+    pcall(loadDeliveryCfg)
+    pcall(loadMarketCfg)
+    pcall(loadPlayerCfg)
+    pcall(loadSkillsCfg)
+    pcall(loadMiscCfg)
+    pcall(loadJobsCfg)
+    pcall(loadWebhookCfg)
+    pcall(loadJobState)
+    pcall(loadBoostCfg)
+end
+
+-- nama input + tombol
+local nameRow = configFolder:InputRow("Nama config baru", "Buat / Simpan", function(text)
+    local ok, res = Cfg:SaveAs(text)
+    if ok then cfgStatus:Set("Tersimpan: " .. tostring(res))
+    else cfgStatus:Set("Gagal: " .. tostring(res)) end
+end)
+
+local cfgList
+cfgList = configFolder:ConfigList("Daftar config", Cfg:List(), {
+    onSelect = function() end,
+    onRename = function(old, new) return Cfg:Rename(old, new) end,
+    onDelete = function(name) return Cfg:Delete(name) end,
+    onRefresh = function() return Cfg:Refresh() end,
+}, "folder")
+
+configFolder:Button("Load config terpilih", function()
+    local sel = cfgList:Get()
+    if not sel then cfgStatus:Set("Pilih config dulu di daftar"); return end
+    local ok, res = Cfg:LoadFrom(sel)
+    if ok then
+        applyLoadedConfig()
+        cfgStatus:Set("Dimuat: " .. tostring(res))
+    else
+        cfgStatus:Set("Gagal load: " .. tostring(res))
+    end
+end, "download")
+
+configFolder:Button("Overwrite / Save ke terpilih", function()
+    local sel = cfgList:Get()
+    if not sel then cfgStatus:Set("Pilih config dulu di daftar"); return end
+    local ok, res = Cfg:SaveAs(sel)
+    if ok then cfgStatus:Set("Ditimpa: " .. tostring(res))
+    else cfgStatus:Set("Gagal: " .. tostring(res)) end
+end, "save")
+
+configFolder:Button("Delete config terpilih", function()
+    local sel = cfgList:Get()
+    if not sel then cfgStatus:Set("Pilih config dulu di daftar"); return end
+    local ok, err = Cfg:Delete(sel)
+    if ok then
+        cfgList:SetItems(Cfg:List())
+        cfgStatus:Set("Dihapus: " .. tostring(sel))
+    else
+        cfgStatus:Set("Gagal hapus: " .. tostring(err))
+    end
+end, "trash-2")
+
+configFolder:Button("Refresh daftar config", function()
+    cfgList:SetItems(Cfg:Refresh())
+    cfgStatus:Set("Daftar di-refresh")
+end, "refresh-cw")
+
+local autoLoadBtn = configFolder:Button("Set Auto Load (pakai terpilih)", function()
+    local sel = cfgList:Get()
+    if not sel then cfgStatus:Set("Pilih config dulu di daftar"); return end
+    Cfg:SetCurrent(sel)
+    local ok, err = Cfg:SetAutoLoad(true)
+    if ok then cfgStatus:Set("Auto load ON: " .. tostring(sel))
+    else cfgStatus:Set("Gagal: " .. tostring(err)) end
+end, "save")
+
+configFolder:Button("Remove Auto Load", function()
+    local ok, err = Cfg:SetAutoLoad(false)
+    if ok then cfgStatus:Set("Auto load OFF")
+    else cfgStatus:Set("Gagal: " .. tostring(err)) end
+end, "refresh-cw")
+
+-- Muat config saat startup (kalau ada autoload, terpakai)
+pcall(function()
+    Cfg:Load()
+    applyLoadedConfig()
+end)
+
+Library:Start()
+
+-- ============================================================
+-- LOOP UTAMA (satu loop untuk semua fitur)
+-- ============================================================
+local _lastD, _lastM, _lastP, _lastS = "", "", "", ""
+
+safe(function()
+    task.spawn(function()
+        while true do
+            local ok, err = pcall(function()
+                -- 1) Apakah Player perlu bekerja? Kalau ya, SEMUA job yang
+                --    butuh gerakan ditahan dulu (delivery, market, cook,
+                --    fishing, painting, skills). Player selalu prioritas.
+                local need = Player.needsAttention()
+
+                if need and not jobsPaused then
+                    -- catat job mana saja yang aktif, lalu matikan semuanya
+                    pausedList = {}
+                    for key, reg in pairs(JOB_REG) do
+                        if reg.get().enabled then
+                            pausedList[#pausedList + 1] = key
+                        end
+                    end
+                    if #pausedList > 0 then
+                        for _, key in ipairs(pausedList) do
+                            local reg = JOB_REG[key]
+                            if reg then pcall(reg.on, false) end
+                        end
+                        logLine("ZHX", "Job ditahan: Player bekerja ("
+                            .. table.concat(pausedList, ", ") .. ")")
+                    end
+                    jobsPaused = true
+                end
+
+                -- 2) Player bekerja (blocking sampai sesi selesai).
+                if need or jobsPaused then
+                    pcall(Player.step)
+                    task.wait(0.1)
+                end
+
+                -- 3) Selesai? nyalakan lagi job yang tadi ditahan.
+                if jobsPaused and not Player.needsAttention() then
+                    for _, key in ipairs(pausedList) do
+                        local reg = JOB_REG[key]
+                        if reg then pcall(reg.on, true) end
+                    end
+                    if #pausedList > 0 then
+                        logLine("ZHX", "Job dilanjutkan setelah Player selesai")
+                    end
+                    pausedList = {}
+                    jobsPaused = false
+                end
+                local working = jobsPaused or Player.isWorking()
+
+                -- 4) Delivery
+                if Delivery.cfg().enabled and not working then
+                    Delivery.step()
+                    local s = Delivery.status or ""
+                    if s ~= _lastD then
+                        _lastD = s
+                        dStatus:Set(s)
+                    end
+                end
+
+                -- 5) Market
+                if Market.cfg().enabled and not working then
+                    Market.step()
+                    local s = Market.status or ""
+                    local wp = Market.waterPct and Market.waterPct() or nil
+                    if wp then s = s .. " | air " .. wp .. "%" end
+                    if s ~= _lastM then
+                        _lastM = s
+                        mStatus:Set(s)
+                    end
+                end
+
+                -- 5b) Job baru (Cook / Fishing / Instant Fishing / Painting)
+                --     Jalan bergantian dengan job lain karena lock silang.
+                if not working and not Player.isWorking() then
+                    -- error TIDAK boleh ditelan diam-diam: tampilkan di status
+                    local jok, jerr = pcall(function()
+                        if Cook.cfg().enabled then
+                            Cook.step()
+                        elseif Fishing.cfg().enabled then
+                            Fishing.step()
+                        elseif InstFish.cfg().enabled then
+                            InstFish.step()
+                        elseif Paint.cfg().enabled then
+                            Paint.step()
+                        end
+                    end)
+                    if not jok then
+                        logLine("ZHX", "job error: " .. tostring(jerr))
+                        local who = Cook.cfg().enabled and Cook
+                            or Fishing.cfg().enabled and Fishing
+                            or Paint.cfg().enabled and Paint
+                        if who then who.status = "ERROR: " .. tostring(jerr) end
+                        task.wait(0.5)
+                    end
+                end
+
+                -- 6) Skills
+                --    Berhenti kalau job jalan (sama-sama menggerakkan
+                --    karakter) atau Take Care of Myself sedang bekerja.
+                if Skills.cfg().enabled then
+                    local jobBusy = Delivery.cfg().enabled or Market.cfg().enabled
+                        or Cook.cfg().enabled
+                        or Fishing.cfg().enabled or InstFish.cfg().enabled
+                        or Paint.cfg().enabled
+                    if Player.isWorking() or Player.needsAttention() then
+                        Skills.status = "Ditahan: Take Care of Myself sedang bekerja"
+                    elseif jobBusy or working then
+                        Skills.status = "Ditahan: job sedang jalan (matikan job dulu)"
+                    else
+                        Skills.step()
+                    end
+                end
+                local skS = Skills.status or ""
+                if skS ~= _lastS then
+                    _lastS = skS
+                    skStatus:Set(skS)
+                end
+
+                -- 7) status Player
+                local ps = Player.status or ""
+                if ps ~= _lastP then
+                    _lastP = ps
+                    pStatus:Set(ps)
+                end
+
+                task.wait(0.05)
+            end)
+            if not ok then
+                logLine("ZHX", "loop: " .. tostring(err))
+                task.wait(0.5)
+            end
+        end
+    end)
+end, "main loop")
+
+-- Statistik skill + easel diperbarui berkala (bukan tiap frame)
+safe(function()
+    task.spawn(function()
+        while true do
+            task.wait(5)
+            pcall(refreshSkillLabel)
+            pcall(refreshPaintSummary)
+        end
+    end)
+end, "label refresh")
+
+-- ============================================================
+-- STUCK DETECTOR (sama seperti Auto Delivery v5.9)
+--   tiap 1 detik: kalau tidak ada progres lebih dari stuckTimeout,
+--   clock out lalu clock in ulang (mulai siklus shift dari awal).
+--   Diabaikan selama Player sedang bekerja.
+-- ============================================================
+safe(function()
+    task.spawn(function()
+        while true do
+            task.wait(1)
+            local D = Delivery.cfg()
+            if D.enabled and D.stuckOn and Delivery.isRunning() and not Player.isWorking() then
+                if tick() - Delivery.lastProgress() > D.stuckTimeout then
+                    logLine("DELIVERY", "STUCK " .. tostring(D.stuckTimeout) .. "s - ulang shift")
+                    pcall(Delivery.stop)
+                    task.wait(2)
+                    if D.enabled then pcall(Delivery.start) end
+                end
+            end
+        end
+    end)
+end, "loop stuck")
+
+-- ============================================================
+-- JOBEVENT -> dua fitur
+-- ============================================================
+-- ============================================================
+-- EKONOMI: koin masuk (untuk indikator AFK)
+--   payload: {Type="Balance", Balance=133645, Delta=44, Reason="JobEarnings"}
+--   Reason dipakai apa adanya. Kalau tidak ada -> "other".
+-- ============================================================
+safe(function()
+    if not EconomyEvent then
+        logLine("ZHX", "EconomyEvent tidak ditemukan (info +coin pakai selisih saldo)")
+        -- fallback: pantau atribut EconomyBalance
+        task.spawn(function()
+            local last = tonumber(LP:GetAttribute("EconomyBalance")) or 0
+            while true do
+                task.wait(1)
+                local now = tonumber(LP:GetAttribute("EconomyBalance")) or last
+                if now > last then
+                    pcall(AfkMode.reportGain, now - last, "other")
+                end
+                last = now
+            end
+        end)
+        return
+    end
+    EconomyEvent.OnClientEvent:Connect(function(data)
+        pcall(function()
+            if type(data) ~= "table" then return end
+            if data.Type ~= "Balance" then return end
+            local delta = tonumber(data.Delta) or 0
+            if delta <= 0 then return end
+            local REASON_ID = {
+                JobEarnings = "job task",
+                Task = "job task",
+                Salary = "salary",
+                Shop = "shop",
+                Tip = "tip",
+                Sell = "sell",
+                LevelUp = "level up",
+                Quest = "quest",
+                Daily = "daily",
+                Gift = "gift",
+                Refund = "refund",
+            }
+            local raw = tostring(data.Reason or "other")
+            AfkMode.reportGain(delta, REASON_ID[raw] or raw)
+        end)
+    end)
+    logLine("ZHX", "EconomyEvent terpasang (info +coin aktif)")
+end, "economy event")
+
+safe(function()
+    if not JobEvent then
+        logLine("ZHX", "JobEvent tidak ditemukan")
+        return
+    end
+    JobEvent.OnClientEvent:Connect(function(data)
+        pcall(function() Delivery.onEvent(data) end)
+        pcall(function() Market.onEvent(data) end)
+    end)
+end, "JobEvent hub")
+
+logLine("ZHX", "ZHX ROBURBIA v2.51 siap - Delivery v6.2 + Market v5.7 + Player v1.5 + Skills v1.1 + Cook/Fishing/Painting + Webhook + AFK + AntiLag + FpsMon")
